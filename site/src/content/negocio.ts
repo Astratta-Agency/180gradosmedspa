@@ -1,6 +1,8 @@
 // Fuente única: pie, contacto, /for-ai, llms.txt y datos para Google leen de aquí.
 export const negocio = {
   "nombre": "180° Med Spa",
+  // Razón social. "180° Med Spa" es el nombre comercial (DBA).
+  "nombreLegal": "180° Beauty Med Spa LLC",
   "url": "https://180gradosmedspa.com",
   "revisado": "2026-12-30",
   "calle": "17430 Campbell Rd, Suite 108",
