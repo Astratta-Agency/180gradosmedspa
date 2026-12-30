@@ -2,18 +2,19 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Inicio } from "@/components/inicio";
 import { Marco } from "@/components/marco";
-import { Contacto, Equipo, Privacidad, Servicios } from "@/components/paginas";
+import { Nosotros } from "@/components/nosotros";
+import { Contacto, Privacidad, Servicios } from "@/components/paginas";
 import { ParaIa } from "@/components/para-ia";
 import { Tratamiento } from "@/components/tratamiento";
 import { negocio } from "@/content/negocio";
 import { paginas, publicados } from "@/content/paginas";
 import type { Idioma } from "@/content/tratamientos";
-import { datosTratamiento } from "./datos-google";
+import { datosNosotros, datosTratamiento } from "./datos-google";
 
 type Params = { params: Promise<{ ruta?: string[] }> };
 
 const base = { es: "", en: "/en" };
-const simples: Record<string, (p: { idioma: Idioma }) => React.ReactNode> = { inicio: Inicio, servicios: Servicios, equipo: Equipo, contacto: Contacto, privacidad: Privacidad, "for-ai": ParaIa };
+const simples: Record<string, (p: { idioma: Idioma }) => React.ReactNode> = { inicio: Inicio, servicios: Servicios, nosotros: Nosotros, contacto: Contacto, privacidad: Privacidad, "for-ai": ParaIa };
 
 // Las mismas páginas se generan en español y en inglés a partir de content/paginas.ts.
 export function crearPagina(idioma: Idioma) {
@@ -43,7 +44,7 @@ export function crearPagina(idioma: Idioma) {
       if (!p) notFound();
       const t = publicados.find((x) => x.id === p.id);
       const Simple = simples[p.id];
-      return <Marco id={p.id} idioma={idioma} datos={t && datosTratamiento(t, idioma)}>{t ? <Tratamiento t={t} idioma={idioma} /> : <Simple idioma={idioma} />}</Marco>;
+      return <Marco id={p.id} idioma={idioma} datos={t ? datosTratamiento(t, idioma) : p.id === "nosotros" ? datosNosotros(p, idioma) : undefined}>{t ? <Tratamiento t={t} idioma={idioma} /> : <Simple idioma={idioma} />}</Marco>;
     },
   };
 }

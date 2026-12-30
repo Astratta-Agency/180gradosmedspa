@@ -1,7 +1,7 @@
 import { negocio } from "@/content/negocio";
 import type { Idioma, Tratamiento } from "@/content/tratamientos";
 import { textos } from "@/content/textos";
-import { ruta } from "@/content/paginas";
+import { ruta, type Pagina } from "@/content/paginas";
 
 const idNegocio = `${negocio.url}/#negocio`;
 
@@ -19,8 +19,20 @@ export const datosNegocio = {
   sameAs: negocio.redes,
 };
 
+const u = (r: string) => `${negocio.url}${r === "/" ? "" : r}`;
+const migas = (pasos: string[][]) => ({ "@type": "BreadcrumbList", itemListElement: pasos.map(([name, r], i) => ({ "@type": "ListItem", position: i + 1, name, item: u(r) })) });
+
+export const datosNosotros = (p: Pagina, idioma: Idioma) => {
+  const t = textos[idioma];
+  const url = u(p.ruta[idioma]);
+  return [
+    { "@type": "AboutPage", "@id": url, url, name: p.seo[idioma].titulo, description: p.seo[idioma].descripcion, inLanguage: idioma, about: { "@id": idNegocio } },
+    ...["Alejandra Torrealba", "Kenamii Larez"].map((name) => ({ "@type": "Person", name, jobTitle: t.equipo.cargo, worksFor: { "@id": idNegocio } })),
+    migas([[t.nav.inicio, ruta("inicio", idioma)], [t.nav.nosotros, p.ruta[idioma]]]),
+  ];
+};
+
 export const datosTratamiento = (t: Tratamiento, idioma: Idioma) => {
-  const u = (r: string) => `${negocio.url}${r === "/" ? "" : r}`;
   const pasos = [
     [textos[idioma].nav.inicio, ruta("inicio", idioma)],
     [textos[idioma].nav.servicios, ruta("servicios", idioma)],
@@ -28,7 +40,7 @@ export const datosTratamiento = (t: Tratamiento, idioma: Idioma) => {
   ];
   return [
     { "@type": "Service", name: t[idioma].nombre, description: t[idioma].queEs, url: u(t.ruta[idioma]), areaServed: "Dallas, TX", provider: { "@id": idNegocio } },
-    { "@type": "BreadcrumbList", itemListElement: pasos.map(([name, r], i) => ({ "@type": "ListItem", position: i + 1, name, item: u(r) })) },
+    migas(pasos),
   ];
 };
 

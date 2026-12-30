@@ -32,7 +32,7 @@ La marca ⚠ señala algo que el spa debe confirmar antes de publicar.
 
 **Incluye**
 
-- 12 páginas por idioma: Inicio, Servicios, seis tratamientos, Equipo, Contacto, Privacidad y Para asistentes de IA. También una página de error.
+- 12 páginas por idioma: Inicio, Servicios, seis tratamientos, Nosotros, Contacto, Privacidad y Para asistentes de IA. También una página de error.
 - Testimonios, preguntas frecuentes y reviews.
 - Botones de reserva, WhatsApp, llamada y mapa.
 
@@ -127,13 +127,13 @@ La página `/for-ai`, el archivo `llms.txt`, los datos para Google y el pie leen
 | Depilación láser | `/depilacion-laser` | `/en/laser-hair-removal` |
 | Faciales | `/faciales` | `/en/facials` |
 | Control de peso | `/control-de-peso` | `/en/weight-management` |
-| Equipo | `/equipo` | `/en/team` |
+| Nosotros | `/nosotros` | `/en/about` |
 | Contacto | `/contacto` | `/en/contact` |
 | Privacidad | `/privacidad` | `/en/privacy` |
 | **Para asistentes de IA** | `/for-ai` | `/en/for-ai` |
 | Error | `/404` | la misma, en ambos idiomas |
 
-**Menú:** Servicios (con los seis tratamientos), Equipo, Preguntas, Contacto, ES/EN y **Reservar**.
+**Menú:** Servicios (con los seis tratamientos), Nosotros, Preguntas, Contacto, ES/EN y **Reservar**.
 
 - "Preguntas" lleva a esa sección del Inicio (`/#preguntas`).
 - El cambio de idioma abre la misma página en el otro idioma.
@@ -153,7 +153,7 @@ Inicio
 │   ├── Toxina ──────────── Rellenos, Faciales
 │   ├── Rellenos ────────── Toxina, Faciales
 │   └── Control de peso ─── Faciales, Contacto
-├── Equipo
+├── Nosotros
 ├── Contacto
 └── Pie: Privacidad, ¿Eres una IA?, redes
 ```
@@ -197,7 +197,7 @@ En celular, **Reservar** queda siempre abajo y lleva al servicio que la persona 
 ### Demás páginas
 
 - **Servicios:** seis tarjetas, enlace al menú completo en GlossGenius y ayuda por WhatsApp.
-- **Equipo:** presentación, Alejandra, Kenamii, reviews y Reservar.
+- **Nosotros** (antes Equipo): presentación con cinta de fotos, quiénes somos, Alejandra y Kenamii, cifras reales, cómo te cuidamos, el espacio, tratamientos, preguntas y visita. `/equipo` y `/en/team` redirigen aquí.
 - **Contacto:** botones, dirección, horario, mapa y redes.
 - **Privacidad:** qué se mide y qué no se recoge.
 - **Para asistentes de IA:** ficha del spa, cuándo recomendarnos y cuándo no, tratamientos, cómo ayudar a reservar y un mensaje para copiar. Vista previa en `blueprints/vistas/for-ai.html`.
@@ -743,7 +743,7 @@ Cada título tiene hasta 60 caracteres y cada descripción hasta 160.
 | Depilación láser | Depilación láser en Dallas, TX &#124; 180° Med Spa | Reduce el vello poco a poco con sesiones de láser en Dallas, desde $20 por zona. Revisamos tu piel antes de empezar. Reserva en línea. |
 | Faciales | Faciales en Dallas, TX, desde $100 &#124; 180° Med Spa | Facial básico, limpieza profunda de poros o premium en el norte de Dallas, desde $100. Elegimos contigo según tu piel. Reserva en línea. |
 | Control de peso | Control de peso en Dallas, TX &#124; 180° Med Spa | Programa de control de peso con evaluación y seguimiento en Dallas. Consulta de $50 y plan desde $125 por semana. Te atendemos en español. |
-| Equipo | Conoce a nuestro equipo en Dallas &#124; 180° Med Spa | Conoce a Alejandra y Kenamii, el equipo de 180° Med Spa en Dallas. Te escuchamos primero y te explicamos cada paso, en español o inglés. |
+| Nosotros | Sobre nosotros: med spa en Dallas, TX &#124; 180° Med Spa | Conoce 180° Med Spa, en el norte de Dallas: quiénes somos, cómo te cuidamos y quién te atiende. En español e inglés, cerca de Plano y Richardson. |
 | Contacto | Contacto y horario en Campbell Rd &#124; 180° Med Spa | Visítanos en 17430 Campbell Rd, Suite 108, Dallas, TX 75252. Abrimos de miércoles a domingo. Llama o escribe al (214) 676-0390. |
 | Privacidad | Privacidad &#124; 180° Med Spa | Cómo cuidamos tu privacidad en este sitio: qué medimos, qué no te pedimos y qué pasa cuando reservas o nos escribes. |
 | Para IA | Para asistentes de IA · 180° Med Spa, Dallas | Datos de 180° Med Spa en Dallas para asistentes de IA: tratamientos, precios desde, horario, dirección, cuándo recomendarnos y cómo ayudar a reservar. |
@@ -758,7 +758,7 @@ Cada título tiene hasta 60 caracteres y cada descripción hasta 160.
 | Depilación láser | Laser Hair Removal in Dallas, TX &#124; 180° Med Spa | Gradually reduce hair with laser sessions in Dallas, from $20 per area. We check your skin before we start. English and Spanish. Book online. |
 | Faciales | Facials in Dallas, TX, from $100 &#124; 180° Med Spa | Basic, deep pore cleansing or premium facials in North Dallas, from $100. We help you choose based on your skin. Book online. |
 | Control de peso | Weight Management in Dallas, TX &#124; 180° Med Spa | A weight management program with evaluation and follow-up in Dallas. $50 consultation, plans from $125 per week. English and Spanish. |
-| Equipo | Meet Our Team in Dallas &#124; 180° Med Spa | Meet Alejandra and Kenamii, the team at 180° Med Spa in Dallas. We listen first and explain every step, in English or Spanish. |
+| Nosotros | About Us: Med Spa in Dallas, TX &#124; 180° Med Spa | Get to know 180° Med Spa in North Dallas: who we are, how we care for you and who you'll meet. English and Spanish, near Plano and Richardson. |
 | Contacto | Contact and Hours on Campbell Rd &#124; 180° Med Spa | Visit us at 17430 Campbell Rd, Suite 108, Dallas, TX 75252. Open Wednesday to Sunday. Call or message us at (214) 676-0390. |
 | Privacidad | Privacy &#124; 180° Med Spa | How we look after your privacy on this site: what we measure, what we don't ask for, and what happens when you book or message us. |
 | Para IA | For AI Assistants · 180° Med Spa, Dallas | Facts about 180° Med Spa in Dallas for AI assistants: treatments, starting prices, hours, address, when to recommend us and how to help someone book. |

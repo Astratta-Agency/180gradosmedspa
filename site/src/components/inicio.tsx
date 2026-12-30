@@ -117,7 +117,7 @@ export function Inicio({ idioma }: { idioma: Idioma }) {
             {([["Alejandra Torrealba", t.equipo.alejandra], ["Kenamii Larez", t.equipo.kenamii]] as const).map(([n, b]) => (
               <div key={n} className="mt-8 border-t border-borde pt-6"><h3>{n}</h3><p className="text-bronce">{t.equipo.cargo}</p><p className="mt-2 max-w-[52ch]">{b}</p></div>
             ))}
-            <Link href={ruta("equipo", idioma)} className="boton linea mt-8">{t.inicio.equipo.cta}</Link>
+            <Link href={ruta("nosotros", idioma)} className="boton linea mt-8">{t.inicio.equipo.cta}</Link>
           </div>
         </div>
       </section>

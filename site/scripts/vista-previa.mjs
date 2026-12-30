@@ -60,7 +60,7 @@ await writeFile(`${salida}/index.html`, `<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <title>180° Med Spa · Vista previa</title>
-<meta name="claude:search" content="Vista previa privada del sitio web de 180° Med Spa, en español e inglés. Permite recorrer las páginas de tratamientos, equipo, contacto, privacidad y la página para IA. Diseño negro, hueso y dorado con fotos del spa.">
+<meta name="claude:search" content="Vista previa privada del sitio web de 180° Med Spa, en español e inglés. Permite recorrer las páginas de tratamientos, nosotros, contacto, privacidad y la página para IA. Diseño negro, hueso y dorado con fotos del spa.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" href="sitio.css">
 </head>

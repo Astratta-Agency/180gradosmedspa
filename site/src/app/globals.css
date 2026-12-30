@@ -67,6 +67,12 @@
     .arco { width: 268px; height: 134px; margin-left: -134px; border-radius: 134px 134px 0 0; padding: 0 44px 24px; font-size: 16px; gap: 10px; }
   }
 
+  /* Cinta de fotos que avanza sola */
+  .cinta { overflow-x: clip; mask-image: linear-gradient(to right, transparent, #000 7%, #000 93%, transparent); }
+  .cinta > div { animation: avanzar 50s linear infinite; }
+  .cinta > div:hover, .pausada .cinta > div { animation-play-state: paused; }
+  @keyframes avanzar { to { transform: translateX(-50%); } }
+
   /* Entradas: suben 80px y crecen, como en la referencia */
   .entra { animation: entrar 1.8s var(--salida) 0.2s backwards; }
   @keyframes entrar { from { opacity: 0; transform: translateY(80px) scale(0.9); } }
@@ -96,4 +102,6 @@
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .lectura, .lectura > div { min-height: 0; }
   [data-pausa] { display: none !important; }
+  .cinta { overflow-x: auto; }
+  .cinta ul + ul { display: none; }
 }

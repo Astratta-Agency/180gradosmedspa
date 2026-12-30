@@ -24,7 +24,7 @@ export function Marco({ id, idioma, datos = [], children }: { id: string; idioma
   const tratamiento = publicados.find((x) => x.id === id);
   const servicios = publicados.map((x) => ({ texto: x[idioma].nombre, href: x.ruta[idioma] }));
   const enlaces = [
-    { texto: t.nav.equipo, href: ruta("equipo", idioma) },
+    { texto: t.nav.nosotros, href: ruta("nosotros", idioma) },
     { texto: t.nav.preguntas, href: `${inicio}#preguntas` },
     { texto: t.nav.contacto, href: ruta("contacto", idioma) },
   ];

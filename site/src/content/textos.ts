@@ -1,7 +1,7 @@
 import type { Idioma } from "./tratamientos";
 
 type Texto = {
-  nav: { servicios: string; equipo: string; preguntas: string; contacto: string; inicio: string; todos: string; menu: string; cerrar: string; otroIdioma: string; saltar: string; principal: string };
+  nav: { servicios: string; nosotros: string; preguntas: string; contacto: string; inicio: string; todos: string; menu: string; cerrar: string; otroIdioma: string; saltar: string; principal: string };
   reservar: string; reservarCita: string; whatsapp: string; llamar: string; comoLlegar: string; ver: string; en: string;
   inicio: {
     titulo: [string, string]; sub: string; explorar: string; pausar: string; bienvenida: string; calificacion: string;
@@ -17,7 +17,7 @@ type Texto = {
   horario: [string, string][];
   trat: { queEs: string; paraQuien: string; precio: string; idiomas: string; idiomasV: string; opciones: string; cita: string; cuidados: string; quien: string; preguntas: string; relacionados: string; cierre: string; nota: string };
   servicios: { h: string; p: string; menu: string; duda: [string, string] };
-  equipo: { h: string; p: string; cargo: string; alejandra: string; kenamii: string };
+  equipo: { cargo: string; alejandra: string; kenamii: string };
   contacto: { h: string; p: string; redes: string };
   privacidad: { h: string; bloques: [string, string][] };
   error: { h: string; volver: string };
@@ -27,7 +27,7 @@ type Texto = {
 
 export const textos: Record<Idioma, Texto> = {
   es: {
-    nav: { servicios: "Servicios", equipo: "Equipo", preguntas: "Preguntas", contacto: "Contacto", inicio: "Inicio", todos: "Ver todos los servicios", menu: "Abrir menú", cerrar: "Cerrar menú", otroIdioma: "English", saltar: "Ir al contenido", principal: "Principal" },
+    nav: { servicios: "Servicios", nosotros: "Nosotros", preguntas: "Preguntas", contacto: "Contacto", inicio: "Inicio", todos: "Ver todos los servicios", menu: "Abrir menú", cerrar: "Cerrar menú", otroIdioma: "English", saltar: "Ir al contenido", principal: "Principal" },
     reservar: "Reservar", reservarCita: "Reservar mi cita", whatsapp: "Escríbenos por WhatsApp", llamar: "Llamar", comoLlegar: "Cómo llegar", ver: "Ver", en: "en Dallas",
     inicio: {
       titulo: ["Salud primero,", "belleza después"],
@@ -37,7 +37,7 @@ export const textos: Record<Idioma, Texto> = {
       bienvenida: "180° Med Spa es un med spa en el norte de Dallas donde te atendemos en español e inglés. Aquí encuentras pedicure clínico, faciales, depilación láser, toxina, rellenos y control de peso.",
       calificacion: "en Google, con 48 reseñas",
       trat: { h: "¿Qué te gustaría cuidar hoy?", p: "Si no lo tienes claro, no pasa nada. Cuéntanos y te orientamos." },
-      equipo: { h: "Aquí te conocemos por tu nombre", p: "Queremos que te sientas como en casa desde que abres la puerta.", cta: "Conoce al equipo" },
+      equipo: { h: "Aquí te conocemos por tu nombre", p: "Queremos que te sientas como en casa desde que abres la puerta.", cta: "Conócenos" },
       mosaico: { h: "Un lugar para sentirte a gusto", decides: ["Tú decides", "Te explicamos opciones, cuidados y precio antes de comenzar."], idioma: ["En tu idioma", "Te atendemos en español e inglés. Usa el que te quede más cómodo."], pausa: ["Tu pausa empieza al llegar", "Siéntate, respira y tómate tu tiempo."], lugar: ["En Campbell Rd", "Suite 108, en el norte de Dallas."] },
       visita: { h: "Así de fácil es empezar", pasos: [["Reserva en línea", "Elige el día y la hora que te queden bien."], ["Conversamos", "Nos cuentas qué buscas y resolvemos tus dudas."], ["Tú decides", "Te explicamos opciones, cuidados y precio antes de comenzar."]] },
       testimonios: { h: "Historias de nuestra gente", p: "Nadie lo cuenta mejor que quien ya vino.", nota: "Cada experiencia es personal. Los resultados pueden variar." },
@@ -60,7 +60,7 @@ export const textos: Record<Idioma, Texto> = {
     horario: [["Miércoles a viernes", "10 a. m. a 7 p. m."], ["Sábado", "10 a. m. a 6 p. m."], ["Domingo", "11 a. m. a 4 p. m."], ["Lunes y martes", "Cerrado"]],
     trat: { queEs: "Qué es", paraQuien: "Para quién es", precio: "Precio", idiomas: "Idiomas", idiomasV: "Español e inglés", opciones: "Opciones", cita: "Cómo es tu cita", cuidados: "Antes y después", quien: "Quién te atiende", preguntas: "Preguntas frecuentes", relacionados: "También te puede interesar", cierre: "Cuando quieras, aquí te esperamos.", nota: "Esta información es general y no reemplaza una consulta médica. Los resultados pueden variar." },
     servicios: { h: "Todo lo que hacemos, explicado fácil", p: "Elige por dónde empezar. Si quieres ver cada opción y precio, pasa a nuestro menú de reservas.", menu: "Ver el menú completo", duda: ["¿No sabes cuál elegir?", "Cuéntanos qué te gustaría lograr y te orientamos."] },
-    equipo: { h: "Hola, somos tu equipo", p: "Nos gusta escuchar primero y explicar bien después.", cargo: "Esteticista licenciada", alejandra: "Alejandra cree que cuidarse empieza por sentirse escuchada. Le gusta explicar cada paso y resolver tus dudas sin prisa.", kenamii: "Kenamii recibe a cada persona con calma y atención a los detalles. Su meta es que te sientas a gusto desde el primer minuto." },
+    equipo: { cargo: "Esteticista licenciada", alejandra: "Alejandra cree que cuidarse empieza por sentirse escuchada. Le gusta explicar cada paso y resolver tus dudas sin prisa.", kenamii: "Kenamii recibe a cada persona con calma y atención a los detalles. Su meta es que te sientas a gusto desde el primer minuto." },
     contacto: { h: "¿Hablamos?", p: "Escríbenos, llámanos o ven a visitarnos.", redes: "Síguenos" },
     privacidad: { h: "Tu privacidad", bloques: [["Qué medimos", "Contamos visitas y toques en botones sin usar cookies. No guardamos tu nombre, tu teléfono ni lo que escribes."], ["Qué no te pedimos", "No te pedimos datos de salud aquí. Este sitio no tiene formularios."], ["Cuando reservas o nos escribes", "Si reservas o nos escribes, aplican también las políticas de GlossGenius y WhatsApp."]] },
     error: { h: "Esta página se tomó un descanso", volver: "Volver al inicio" },
@@ -68,7 +68,7 @@ export const textos: Record<Idioma, Texto> = {
     mensaje: "¡Hola! Vi su página y me gustaría saber más.", mensajeDe: "¡Hola! Vi su página y me gustaría saber más sobre",
   },
   en: {
-    nav: { servicios: "Services", equipo: "Team", preguntas: "FAQ", contacto: "Contact", inicio: "Home", todos: "See all services", menu: "Open menu", cerrar: "Close menu", otroIdioma: "Español", saltar: "Skip to content", principal: "Main" },
+    nav: { servicios: "Services", nosotros: "About us", preguntas: "FAQ", contacto: "Contact", inicio: "Home", todos: "See all services", menu: "Open menu", cerrar: "Close menu", otroIdioma: "Español", saltar: "Skip to content", principal: "Main" },
     reservar: "Book", reservarCita: "Book my visit", whatsapp: "Message us on WhatsApp", llamar: "Call", comoLlegar: "Get directions", ver: "See", en: "in Dallas",
     inicio: {
       titulo: ["Health first,", "beauty second"],
@@ -78,7 +78,7 @@ export const textos: Record<Idioma, Texto> = {
       bienvenida: "180° Med Spa is a med spa in North Dallas where we care for you in English and Spanish. You'll find clinical pedicures, facials, laser hair removal, wrinkle relaxers, dermal fillers and weight management.",
       calificacion: "on Google, from 48 reviews",
       trat: { h: "What would you like to take care of today?", p: "Not sure yet? That's okay. Tell us what's on your mind and we'll point you in the right direction." },
-      equipo: { h: "Here, we know you by name", p: "We want you to feel at home from the moment you walk in.", cta: "Meet the team" },
+      equipo: { h: "Here, we know you by name", p: "We want you to feel at home from the moment you walk in.", cta: "More about us" },
       mosaico: { h: "A place to feel at ease", decides: ["You decide", "We go over options, aftercare and price before we begin."], idioma: ["In your language", "We speak English and Spanish. Use whichever feels most comfortable."], pausa: ["Your pause starts at the door", "Have a seat, breathe and take your time."], lugar: ["On Campbell Rd", "Suite 108, in North Dallas."] },
       visita: { h: "Getting started is easy", pasos: [["Book online", "Pick a day and time that work for you."], ["Let's talk", "Tell us what you're hoping for and ask us anything."], ["You decide", "We go over options, aftercare and price before we begin."]] },
       testimonios: { h: "Stories from our people", p: "Nobody tells it better than someone who's been here.", nota: "Every experience is personal. Results may vary." },
@@ -101,7 +101,7 @@ export const textos: Record<Idioma, Texto> = {
     horario: [["Wednesday to Friday", "10 a.m. to 7 p.m."], ["Saturday", "10 a.m. to 6 p.m."], ["Sunday", "11 a.m. to 4 p.m."], ["Monday and Tuesday", "Closed"]],
     trat: { queEs: "What it is", paraQuien: "Who it's for", precio: "Price", idiomas: "Languages", idiomasV: "English and Spanish", opciones: "Options", cita: "What your visit is like", cuidados: "Before and after", quien: "Who you'll see", preguntas: "Common questions", relacionados: "You might also like", cierre: "We're here whenever you're ready.", nota: "This information is general and doesn't replace a medical consultation. Results may vary." },
     servicios: { h: "Everything we do, made simple", p: "Pick a place to start. For every option and price, head to our booking menu.", menu: "See the full menu", duda: ["Not sure which to choose?", "Tell us what you'd like to achieve and we'll point you in the right direction."] },
-    equipo: { h: "Hi, we're your team", p: "We like to listen first and explain things well.", cargo: "Licensed Esthetician", alejandra: "Alejandra believes self-care starts with feeling heard, and enjoys explaining each step without rushing.", kenamii: "Kenamii welcomes everyone with calm and an eye for detail. The goal: that you feel at ease from the first minute." },
+    equipo: { cargo: "Licensed Esthetician", alejandra: "Alejandra believes self-care starts with feeling heard, and enjoys explaining each step without rushing.", kenamii: "Kenamii welcomes everyone with calm and an eye for detail. The goal: that you feel at ease from the first minute." },
     contacto: { h: "Let's talk", p: "Message us, call us or come see us.", redes: "Follow us" },
     privacidad: { h: "Your privacy", bloques: [["What we measure", "We count visits and button taps without cookies. We don't store your name, your phone number or anything you type."], ["What we don't ask for", "We don't ask for health information here. This site has no forms."], ["When you book or message us", "If you book or message us, the GlossGenius and WhatsApp policies also apply."]] },
     error: { h: "This page is taking a break", volver: "Back to home" },

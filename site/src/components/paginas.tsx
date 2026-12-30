@@ -5,7 +5,7 @@ import type { Idioma } from "@/content/tratamientos";
 import { llamar, mapa, mayuscula, reservar, whatsapp } from "@/lib/enlaces";
 import { Foto } from "./foto";
 import { Redes } from "./marco";
-import { Ayuda, Reviews, Visitanos } from "./piezas";
+import { Ayuda, Visitanos } from "./piezas";
 
 export function Titular({ h, p }: { h: string; p?: string }) {
   return <div className="caja pt-14 pb-10 lg:pt-24 lg:pb-14"><h1 className="entra max-w-[16ch]">{h}</h1>{p && <p className="mt-5 max-w-[52ch] text-lg">{p}</p>}</div>;
@@ -32,23 +32,6 @@ export function Servicios({ idioma }: { idioma: Idioma }) {
         <Ayuda idioma={idioma} titulo={t.servicios.duda[0]} texto={t.servicios.duda[1]} />
         <a href={reservar()} className="boton oro justify-self-start">{t.servicios.menu}</a>
       </div>
-    </>
-  );
-}
-
-export function Equipo({ idioma }: { idioma: Idioma }) {
-  const t = textos[idioma];
-  return (
-    <>
-      <Titular h={t.equipo.h} p={t.equipo.p} />
-      <section className="caja grid gap-10 lg:grid-cols-[1.1fr_1fr] lg:gap-16">
-        <div data-a="izq" className="relative h-[440px] overflow-hidden rounded-[200px_200px_32px_32px] lg:h-[680px]"><Foto id="alejandra-torrealba" idioma={idioma} principal sizes="(min-width: 1024px) 600px, 92vw" /></div>
-        <div data-a="der" className="flex flex-col justify-between gap-10">
-          <div className="lg:pt-10"><h2>Alejandra Torrealba</h2><p className="mt-1 text-bronce">{t.equipo.cargo}</p><p className="mt-5 max-w-[48ch] text-lg">{t.equipo.alejandra}</p></div>
-          <div className="rounded-[4px_32px_32px_32px] bg-arena p-8 lg:p-10"><h2>Kenamii Larez</h2><p className="mt-1 text-bronce">{t.equipo.cargo}</p><p className="mt-5 max-w-[48ch] text-lg">{t.equipo.kenamii}</p></div>
-        </div>
-      </section>
-      <section className="caja seccion"><Reviews idioma={idioma} /></section>
     </>
   );
 }

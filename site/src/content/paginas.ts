@@ -38,19 +38,19 @@ const fijas: Pagina[] = [
     }
   },
   {
-    "id": "equipo",
+    "id": "nosotros",
     "ruta": {
-      "es": "/equipo",
-      "en": "/en/team"
+      "es": "/nosotros",
+      "en": "/en/about"
     },
     "seo": {
       "es": {
-        "titulo": "Conoce a nuestro equipo en Dallas | 180° Med Spa",
-        "descripcion": "Conoce a Alejandra y Kenamii, el equipo de 180° Med Spa en Dallas. Te escuchamos primero y te explicamos cada paso, en español o inglés."
+        "titulo": "Sobre nosotros: med spa en Dallas, TX | 180° Med Spa",
+        "descripcion": "Conoce 180° Med Spa, en el norte de Dallas: quiénes somos, cómo te cuidamos y quién te atiende. En español e inglés, cerca de Plano y Richardson."
       },
       "en": {
-        "titulo": "Meet Our Team in Dallas | 180° Med Spa",
-        "descripcion": "Meet Alejandra and Kenamii, the team at 180° Med Spa in Dallas. We listen first and explain every step, in English or Spanish."
+        "titulo": "About Us: Med Spa in Dallas, TX | 180° Med Spa",
+        "descripcion": "Get to know 180° Med Spa in North Dallas: who we are, how we care for you and who you'll meet. English and Spanish, near Plano and Richardson."
       }
     }
   },
