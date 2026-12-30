@@ -65,7 +65,7 @@ export const nosotros: Record<Idioma, Nosotros> = {
       parrafos: [
         "That idea guides everything we do. Before we talk about a treatment, we want to know how you are, what's on your mind and what you'd like to achieve.",
         "180° Med Spa brings aesthetic care like facials, laser hair removal and clinical pedicures together with treatments that start with a medical evaluation, such as wrinkle relaxers, dermal fillers and weight management.",
-        "We opened in Dallas in July 2023 and have already cared for more than 100 cases. It's led by Alejandra Torrealba, owner and lead esthetician, with more than 23 years of experience.",
+        "We opened in Dallas in July 2023 and have already treated more than 100 cases. It's led by Alejandra Torrealba, owner and lead esthetician, with more than 23 years of experience.",
         "Everyone is welcome here. Come with questions, in a hurry or a little nervous. We'll explain things in plain words, and you decide.",
       ],
       cta: "See treatments and prices",
@@ -74,7 +74,7 @@ export const nosotros: Record<Idioma, Nosotros> = {
       h: "The person behind 180° Med Spa", p: "Alejandra is a licensed esthetician who runs the spa with one clear idea: care that's calm and never pushy.",
       datos: ["More than 23 years of experience", "Listens before recommending", "Explains every step", "Takes time for your questions"],
     },
-    cifras: { h: "180° Med Spa in numbers", anos: "years of experience, Alejandra", abiertos: "open in Dallas since July", casos: "cases cared for", google: "out of 5 on Google, from 48 reviews", fecha: "Rating and reviews as of December 30, 2026.", leer: "Read the reviews" },
+    cifras: { h: "180° Med Spa in numbers", anos: "years of experience, Alejandra", abiertos: "open in Dallas since July", casos: "cases treated", google: "out of 5 on Google, from 48 reviews", fecha: "Rating and reviews as of December 30, 2026.", leer: "Read the reviews" },
     cuidado: {
       h: "How we care for you", p: "Four things you can expect at every visit.",
       puntos: [

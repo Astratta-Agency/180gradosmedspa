@@ -10,7 +10,7 @@ export const colaboradora: Colaboradora | null = {
   nombre: "Kenamii Larez",
   foto,
   textos: {
-    es: { cargo: "Esteticista licenciada y técnico en láser", bio: "Kenamii recibe a cada persona con calma y atención a los detalles. Su meta es que te sientas a gusto desde el primer minuto.", alt: "Retrato de Kenamii Larez, esteticista en 180° Med Spa" },
+    es: { cargo: "Esteticista licenciada y técnica en láser", bio: "Kenamii recibe a cada persona con calma y atención a los detalles. Su meta es que te sientas a gusto desde el primer minuto.", alt: "Retrato de Kenamii Larez, esteticista en 180° Med Spa" },
     en: { cargo: "Licensed Esthetician and Laser Technician", bio: "Kenamii welcomes everyone with calm and an eye for detail. The goal: that you feel at ease from the first minute.", alt: "Portrait of Kenamii Larez, esthetician at 180° Med Spa" },
   },
 };

@@ -254,6 +254,10 @@ export const tratamientos: Tratamiento[] = [
       "frase": "Tu expresión, más descansada. Sigues siendo tú.",
       "preguntas": [
         {
+          "p": "¿La evaluación médica está incluida?",
+          "r": "No. Cuesta $35 y se cobra aparte del tratamiento."
+        },
+        {
           "p": "¿Es lo mismo que Botox?",
           "r": "Botox es una marca de toxina botulínica. Pregúntanos qué marca usamos y te la explicamos en tu cita."
         },
@@ -276,7 +280,8 @@ export const tratamientos: Tratamiento[] = [
       ],
       "queEs": "inyecciones que relajan de forma temporal ciertos músculos y suavizan las líneas de expresión.",
       "paraQuien": "para ti si quieres suavizar frente, entrecejo o contorno de ojos y conservar tus gestos.",
-      "cita": "primero va una evaluación médica. Si es para ti, definimos zonas y cantidad antes de aplicar.",
+      "opciones": "unidad desde $10 · evaluación médica $35, se cobra aparte.",
+      "cita": "primero va una evaluación médica, que cuesta $35. Si es para ti, definimos zonas y cantidad antes de aplicar.",
       "cuidados": "cuéntanos qué medicinas tomas y si estás en embarazo o lactancia. Te damos por escrito los cuidados y posibles efectos.",
       "seo": {
         "titulo": "Toxina botulínica en Dallas, TX | 180° Med Spa",
@@ -288,6 +293,10 @@ export const tratamientos: Tratamiento[] = [
       "precio": "from $10 per unit",
       "frase": "A more rested look. Still you.",
       "preguntas": [
+        {
+          "p": "Is the medical evaluation included?",
+          "r": "No. It costs $35 and is charged separately from the treatment."
+        },
         {
           "p": "Is this the same as Botox?",
           "r": "Botox is one brand of botulinum toxin. Ask us which brand we use and we'll walk you through it at your visit."
@@ -311,7 +320,8 @@ export const tratamientos: Tratamiento[] = [
       ],
       "queEs": "injections that temporarily relax certain muscles and soften expression lines.",
       "paraQuien": "you, if you'd like to soften your forehead, frown lines or crow's feet and keep your expressions.",
-      "cita": "a medical evaluation comes first. If it's right for you, we agree on areas and amount before treating.",
+      "opciones": "units from $10 · medical evaluation $35, charged separately.",
+      "cita": "a medical evaluation comes first, for $35. If it's right for you, we agree on areas and amount before treating.",
       "cuidados": "tell us about your medications and if you're pregnant or nursing. You'll get written aftercare and possible side effects.",
       "seo": {
         "titulo": "Wrinkle Relaxers in Dallas, TX | 180° Med Spa",
@@ -337,6 +347,10 @@ export const tratamientos: Tratamiento[] = [
       "frase": "Un toque de armonía, a tu manera.",
       "preguntas": [
         {
+          "p": "¿La evaluación médica está incluida?",
+          "r": "No. Cuesta $35 y se cobra aparte del tratamiento."
+        },
+        {
           "p": "¿Se verá natural?",
           "r": "Partimos de tus rasgos y de lo que te gusta. Podemos ir poco a poco."
         },
@@ -355,11 +369,12 @@ export const tratamientos: Tratamiento[] = [
       ],
       "queEs": "inyecciones que aportan volumen o definición en zonas como labios, mentón o pómulos.",
       "paraQuien": "para ti si buscas un cambio sutil o más definición, con expectativas claras.",
-      "cita": "empezamos con una evaluación médica. Hablamos de opciones, riesgos y precio, y tú decides con calma.",
+      "opciones": "mentón $350 · pómulos $350 · mandíbula $350 · labios $550 · evaluación médica $35, se cobra aparte.",
+      "cita": "empezamos con una evaluación médica, que cuesta $35. Hablamos de opciones, riesgos y precio, y tú decides con calma.",
       "cuidados": "puede haber inflamación o moretones. Te explicamos los cuidados y las señales por las que debes llamar de inmediato.",
       "seo": {
         "titulo": "Rellenos faciales en Dallas, TX | 180° Med Spa",
-        "descripcion": "Rellenos para labios, mentón o pómulos en Dallas, desde $350. Primero va una evaluación médica y tú decides con calma. Reserva en línea."
+        "descripcion": "Rellenos en Dallas: mentón o pómulos desde $350 y labios por $550. Primero va una evaluación médica y tú decides con calma. Reserva en línea."
       }
     },
     "en": {
@@ -367,6 +382,10 @@ export const tratamientos: Tratamiento[] = [
       "precio": "from $350",
       "frase": "A touch of balance, your way.",
       "preguntas": [
+        {
+          "p": "Is the medical evaluation included?",
+          "r": "No. It costs $35 and is charged separately from the treatment."
+        },
         {
           "p": "Will it look natural?",
           "r": "We start with your features and what you like. We can go little by little."
@@ -386,11 +405,12 @@ export const tratamientos: Tratamiento[] = [
       ],
       "queEs": "injections that add volume or definition to areas such as lips, chin or cheeks.",
       "paraQuien": "you, if you want a subtle change or more definition, with clear expectations.",
-      "cita": "we begin with a medical evaluation. We go over options, risks and price, and you take your time deciding.",
+      "opciones": "chin $350 · cheeks $350 · jawline $350 · lips $550 · medical evaluation $35, charged separately.",
+      "cita": "we begin with a medical evaluation, for $35. We go over options, risks and price, and you take your time deciding.",
       "cuidados": "swelling or bruising can happen. We'll explain aftercare and the signs that mean you should call right away.",
       "seo": {
         "titulo": "Dermal Fillers in Dallas, TX | 180° Med Spa",
-        "descripcion": "Fillers for lips, chin or cheeks in Dallas, from $350. A medical evaluation comes first, and you take your time deciding. Book online."
+        "descripcion": "Dermal fillers in Dallas: chin or cheeks from $350, lips $550. A medical evaluation comes first, and you take your time deciding. Book online."
       }
     }
   },
