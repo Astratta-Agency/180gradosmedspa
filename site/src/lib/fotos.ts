@@ -10,7 +10,6 @@ import certificados from "@/fotos/alejandra-torrealba-certificados-med-spa-dalla
 import cabina from "@/fotos/cabina-med-spa-dallas.webp";
 import facial from "@/fotos/facial-med-spa-dallas.webp";
 import letrero from "@/fotos/recepcion-180-med-spa-dallas.webp";
-import pasillo from "@/fotos/sala-de-espera-med-spa-dallas.webp";
 import visita from "@/fotos/visita-180-med-spa-dallas.webp";
 import pedicure from "@/fotos/pedicure-clinico-dallas.webp";
 import portada from "@/fotos/med-spa-dallas-consulta.webp";
@@ -25,7 +24,6 @@ export const fotos: Record<string, Foto> = {
   "letrero-recepcion": { src: letrero, pos: "60% 50%", alt: { es: "Letrero dorado e iluminado de 180° Med Spa en la recepción", en: "Illuminated gold 180° Med Spa sign in the lobby" } },
   "rincon-cafe": { src: cafe, pos: "50% 29%", alt: { es: "Rincón de café del spa con un letrero de luz que dice This is our happy place", en: "The spa's coffee corner with a neon sign that reads This is our happy place" } },
   cabina: { src: cabina, pos: "50% 60%", alt: { es: "Cabina de tratamiento con el logo de 180° Med Spa en la pared", en: "Treatment room with the 180° Med Spa logo on the wall" } },
-  pasillo: { src: pasillo, pos: "50% 32%", alt: { es: "Pasillo y sala de espera de 180° Med Spa", en: "Hallway and waiting area at 180° Med Spa" } },
   visita: { src: visita, pos: "50% 42%", alt: { es: "Sala de espera de 180° Med Spa con sofá y sillas negras y el letrero dorado iluminado al fondo", en: "180° Med Spa waiting area with a black sofa and chairs and the illuminated gold sign on the back wall" } },
   "pedicure-clinico": { src: pedicure, pos: "50% 45%", alt: { es: "Alejandra sonríe mientras cuida el pie de una persona durante un pedicure clínico", en: "Alejandra smiling while caring for a client's foot during a clinical pedicure" } },
   "cuidado-facial": { src: facial, pos: "50% 45%", alt: { es: "Clienta relajada durante un facial con Alejandra", en: "Client relaxing during a facial with Alejandra" } },
