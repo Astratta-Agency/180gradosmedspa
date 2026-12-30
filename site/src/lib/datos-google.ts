@@ -14,6 +14,7 @@ export const datosNegocio = {
   "@type": ["LocalBusiness", "HealthAndBeautyBusiness"],
   "@id": idNegocio,
   name: negocio.nombre,
+  legalName: negocio.nombreLegal,
   url: negocio.url,
   image: `${negocio.url}/redes.jpg`,
   logo: `${negocio.url}/icon.png`,

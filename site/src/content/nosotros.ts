@@ -37,7 +37,7 @@ export const nosotros: Record<Idioma, Nosotros> = {
       h: "Así te cuidamos", p: "Cuatro cosas que puedes esperar en cada visita.",
       puntos: [
         ["Un plan para ti", "Partimos de tu piel, tu rutina y lo que quieres lograr. No hay una receta igual para todos."],
-        ["Tu salud va primero", "Te preguntamos por tu salud antes de empezar. Toxina, rellenos y control de peso comienzan con una evaluación médica."],
+        ["Tu salud va primero", "Te preguntamos por tu salud antes de empezar. Toxina, rellenos y control de peso comienzan con una evaluación médica. Antes de un inyectable, la hace un Nurse Practitioner."],
         ["Precios claros", "Sabes las opciones, los cuidados y el precio antes de comenzar. Sin sorpresas."],
         ["En tu idioma", "Te atendemos en español o inglés, con el que te sientas más a gusto."],
       ],
@@ -79,7 +79,7 @@ export const nosotros: Record<Idioma, Nosotros> = {
       h: "How we care for you", p: "Four things you can expect at every visit.",
       puntos: [
         ["A plan for you", "We start with your skin, your routine and what you want to achieve. There's no one-size-fits-all."],
-        ["Your health comes first", "We ask about your health before we begin. Wrinkle relaxers, fillers and weight management start with a medical evaluation."],
+        ["Your health comes first", "We ask about your health before we begin. Wrinkle relaxers, fillers and weight management start with a medical evaluation. Before an injectable, it's done by a Nurse Practitioner."],
         ["Clear prices", "You'll know your options, aftercare and price before we begin. No surprises."],
         ["In your language", "We speak English and Spanish. Use whichever feels most comfortable."],
       ],

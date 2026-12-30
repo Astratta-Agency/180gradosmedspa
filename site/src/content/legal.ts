@@ -9,7 +9,7 @@ export const legal: Record<"privacidad" | "terminos", Record<Idioma, Legal>> = {
       h: "Política de privacidad",
       p: "Aquí te contamos qué pasa con tus datos cuando visitas este sitio, reservas una cita o nos escribes.",
       bloques: [
-        ["Quiénes somos", ["Este sitio es de 180° Med Spa, en 17430 Campbell Rd, Suite 108, Dallas, TX 75252. Esta política cubre 180gradosmedspa.com."]],
+        ["Quiénes somos", ["Este sitio es de 180° Med Spa, nombre comercial (DBA) de 180° Beauty Med Spa LLC, en 17430 Campbell Rd, Suite 108, Dallas, TX 75252. Esta política cubre 180gradosmedspa.com."]],
         ["Qué datos recoge este sitio", ["Este sitio no tiene formularios, no crea cuentas y no te pide nombre, teléfono ni datos de salud. Tampoco usa cookies de publicidad ni herramientas para medir visitas.", "La empresa que aloja el sitio, Vercel, procesa datos técnicos para mostrarlo y protegerlo. Por ejemplo, tu dirección IP, el tipo de navegador y la página que pides."]],
         ["Qué se guarda en tu dispositivo", ["Si cierras el aviso para IA, tu navegador lo recuerda para no mostrarlo otra vez. Ese dato se queda en tu dispositivo y no te identifica. Puedes borrarlo desde los ajustes del navegador."]],
         ["Cuando reservas una cita", ["Las citas se reservan en GlossGenius, un servicio aparte. Allí das los datos que te pida para tu cita, y se aplica su política de privacidad. Nosotros recibimos esos datos para atenderte, confirmar tu cita y enviarte recordatorios por WhatsApp o mensaje de texto."]],
@@ -25,7 +25,7 @@ export const legal: Record<"privacidad" | "terminos", Record<Idioma, Legal>> = {
       h: "Privacy Policy",
       p: "Here's what happens with your information when you visit this site, book a visit or message us.",
       bloques: [
-        ["Who we are", ["This site belongs to 180° Med Spa, at 17430 Campbell Rd, Suite 108, Dallas, TX 75252. This policy covers 180gradosmedspa.com."]],
+        ["Who we are", ["This site belongs to 180° Med Spa, the business name (DBA) of 180° Beauty Med Spa LLC, at 17430 Campbell Rd, Suite 108, Dallas, TX 75252. This policy covers 180gradosmedspa.com."]],
         ["What this site collects", ["This site has no forms, creates no accounts and doesn't ask for your name, phone number or health information. It doesn't use advertising cookies or visitor tracking tools either.", "Vercel, the company that hosts the site, processes technical data to deliver and protect it. Examples are your IP address, your browser type and the page you request."]],
         ["What's saved on your device", ["If you close the notice for AI, your browser remembers it so it doesn't show again. That stays on your device and doesn't identify you. You can clear it in your browser settings."]],
         ["When you book a visit", ["Visits are booked through GlossGenius, a separate service. You give the details it asks for there, and its privacy policy applies. We receive those details to care for you, confirm your visit and send you reminders by WhatsApp or text message."]],
@@ -43,9 +43,9 @@ export const legal: Record<"privacidad" | "terminos", Record<Idioma, Legal>> = {
       h: "Términos y condiciones",
       p: "Estas son las reglas para usar este sitio y reservar con nosotros, explicadas de forma sencilla.",
       bloques: [
-        ["Al usar este sitio", ["Al navegar por 180gradosmedspa.com o reservar una cita con 180° Med Spa, aceptas estos términos. Si algo no te queda claro, pregúntanos antes de reservar."]],
+        ["Al usar este sitio", ["Al navegar por 180gradosmedspa.com o reservar una cita con 180° Med Spa, nombre comercial (DBA) de 180° Beauty Med Spa LLC, aceptas estos términos. Si algo no te queda claro, pregúntanos antes de reservar."]],
         ["Información general, no consejo médico", ["Lo que lees aquí es informativo y no reemplaza una consulta con un profesional de la salud. En una urgencia médica, llama al 911.", "Cada persona es distinta. Los resultados pueden variar y no los garantizamos."]],
-        ["Evaluación antes del tratamiento", ["La toxina, los rellenos y el control de peso requieren una evaluación previa. Cuesta $35 y se cobra aparte. Después de evaluarte, es posible que te recomendemos otra opción, esperar o consultar a tu médico.", "Cuéntanos con honestidad sobre tu salud, alergias, medicamentos, embarazo o heridas. Lo necesitamos para cuidarte bien."]],
+        ["Evaluación antes del tratamiento", ["La toxina, los rellenos y el control de peso requieren una evaluación previa. Cuesta $35 y se cobra aparte. Antes de un inyectable, esa evaluación es un examen de buena fe (Good Faith Exam) con un Nurse Practitioner. Después de evaluarte, es posible que te recomendemos otra opción, esperar o consultar a tu médico.", "Cuéntanos con honestidad sobre tu salud, alergias, medicamentos, embarazo o heridas. Lo necesitamos para cuidarte bien."]],
         ["Citas", ["Las citas se reservan en línea en GlossGenius, que tiene sus propios términos. Te enviamos un recordatorio 24 horas antes por WhatsApp o mensaje de texto."]],
         ["Cambios y cancelaciones", ["Puedes cambiar o cancelar sin costo si nos avisas con 72 horas o más de anticipación.", "Si cancelas con menos de 72 horas o no asistes, se cobra el 60 % del valor de la cita. Si tuviste una emergencia, cuéntanos y revisamos tu caso.", "Para avisarnos, escríbenos por WhatsApp o llámanos."]],
         ["Precios y pagos", ["Los precios del sitio son en dólares y son precios iniciales. El total depende del servicio y te lo confirmamos antes de comenzar. Los precios pueden cambiar.", "Si ves un cobro que no entiendes, escríbenos y lo revisamos contigo."]],
@@ -60,9 +60,9 @@ export const legal: Record<"privacidad" | "terminos", Record<Idioma, Legal>> = {
       h: "Terms and Conditions",
       p: "These are the rules for using this site and booking with us, in plain words.",
       bloques: [
-        ["Using this site", ["By browsing 180gradosmedspa.com or booking a visit with 180° Med Spa, you accept these terms. If something isn't clear, ask us before you book."]],
+        ["Using this site", ["By browsing 180gradosmedspa.com or booking a visit with 180° Med Spa, the business name (DBA) of 180° Beauty Med Spa LLC, you accept these terms. If something isn't clear, ask us before you book."]],
         ["General information, not medical advice", ["What you read here is informational and doesn't replace a consultation with a health professional. In a medical emergency, call 911.", "Everyone is different. Results may vary and we don't guarantee them."]],
-        ["Evaluation before treatment", ["Wrinkle relaxers, fillers and weight management require an evaluation first. It costs $35 and is charged separately. Once we've evaluated you, we may recommend another option, waiting or seeing your doctor.", "Please be honest about your health, allergies, medications, pregnancy or wounds. We need it to care for you well."]],
+        ["Evaluation before treatment", ["Wrinkle relaxers, fillers and weight management require an evaluation first. It costs $35 and is charged separately. Before an injectable, that evaluation is a Good Faith Exam with a Nurse Practitioner. Once we've evaluated you, we may recommend another option, waiting or seeing your doctor.", "Please be honest about your health, allergies, medications, pregnancy or wounds. We need it to care for you well."]],
         ["Visits", ["Visits are booked online through GlossGenius, which has its own terms. We send you a reminder 24 hours before by WhatsApp or text message."]],
         ["Changes and cancellations", ["You can change or cancel at no cost if you tell us 72 hours or more in advance.", "If you cancel with less than 72 hours' notice or don't show up, we charge 60% of the value of the visit. If you had an emergency, tell us and we'll review your case.", "To let us know, message us on WhatsApp or call us."]],
         ["Prices and payments", ["Prices on this site are in US dollars and are starting prices. The total depends on the service, and we confirm it before we begin. Prices may change.", "If you see a charge you don't understand, message us and we'll go over it with you."]],

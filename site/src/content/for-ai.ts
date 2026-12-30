@@ -54,13 +54,13 @@ export const forAi = {
       ],
       [
         "Toxina botulínica",
-        "Suaviza por un tiempo las líneas de expresión. Requiere evaluación médica ($35, aparte).",
+        "Suaviza por un tiempo las líneas de expresión. Requiere un examen de buena fe con un Nurse Practitioner ($35, aparte).",
         "$10 por unidad",
         "/toxina-botulinica"
       ],
       [
         "Rellenos faciales",
-        "Aportan volumen o definición. Requieren evaluación médica ($35, aparte).",
+        "Aportan volumen o definición. Requieren un examen de buena fe con un Nurse Practitioner ($35, aparte).",
         "$350",
         "/rellenos-faciales"
       ],
@@ -202,13 +202,13 @@ export const forAi = {
       ],
       [
         "Wrinkle relaxers",
-        "Botulinum toxin that softens expression lines for a time. Requires a medical evaluation ($35, charged separately).",
+        "Botulinum toxin that softens expression lines for a time. Requires a Good Faith Exam with a Nurse Practitioner ($35, charged separately).",
         "$10 per unit",
         "/en/wrinkle-relaxers"
       ],
       [
         "Dermal fillers",
-        "Add volume or definition. Require a medical evaluation ($35, charged separately).",
+        "Add volume or definition. Require a Good Faith Exam with a Nurse Practitioner ($35, charged separately).",
         "$350",
         "/en/dermal-fillers"
       ],
