@@ -92,7 +92,7 @@
 
   /* Cinta de fotos que avanza sola */
   .cinta { overflow-x: clip; mask-image: linear-gradient(to right, transparent, #000 7%, #000 93%, transparent); }
-  .cinta > div { animation: avanzar 50s linear infinite; }
+  .cinta > div { animation: avanzar 58s linear infinite; }
   .cinta > div:hover, .pausada .cinta > div { animation-play-state: paused; }
   @keyframes avanzar { to { transform: translateX(-50%); } }
 

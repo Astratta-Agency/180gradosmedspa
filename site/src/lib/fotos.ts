@@ -7,6 +7,7 @@ import consultaRellenos from "@/fotos/rellenos-faciales-consulta-dallas.webp";
 import consultaToxina from "@/fotos/toxina-botulinica-consulta-dallas.webp";
 import alejandra from "@/fotos/alejandra-torrealba-esteticista-dallas.webp";
 import certificados from "@/fotos/alejandra-torrealba-certificados-med-spa-dallas.webp";
+import analisis from "@/fotos/analisis-de-piel-med-spa-dallas.webp";
 import cabina from "@/fotos/cabina-med-spa-dallas.webp";
 import facial from "@/fotos/facial-med-spa-dallas.webp";
 import letrero from "@/fotos/recepcion-180-med-spa-dallas.webp";
@@ -21,6 +22,7 @@ export const fotos: Record<string, Foto> = {
   portada: { src: portada, pos: "15% 40%", alt: { es: "Alejandra marca la frente de una clienta con un lápiz mientras ella se mira en un espejo, en 180° Med Spa", en: "Alejandra marks a client's forehead with a pencil while she looks in a mirror at 180° Med Spa" } },
   "alejandra-torrealba": { src: alejandra, pos: "50% 40%", alt: { es: "Alejandra Torrealba sonríe en su cabina de 180° Med Spa", en: "Alejandra Torrealba smiling in her treatment room at 180° Med Spa" } },
   "alejandra-certificados": { src: certificados, pos: "45% 50%", alt: { es: "Alejandra Torrealba sonríe con los brazos abiertos frente a la pared con sus certificados en 180° Med Spa", en: "Alejandra Torrealba smiling with open arms in front of her wall of certificates at 180° Med Spa" } },
+  "analisis-piel": { src: analisis, pos: "50% 60%", alt: { es: "Especialista de 180° Med Spa, de espaldas, revisa en una pantalla la foto del rostro de una clienta junto a un equipo de análisis de piel", en: "180° Med Spa specialist, seen from behind, reviewing a photo of a client's face on a screen next to a skin analysis device" } },
   "letrero-recepcion": { src: letrero, pos: "60% 50%", alt: { es: "Letrero dorado e iluminado de 180° Med Spa en la recepción", en: "Illuminated gold 180° Med Spa sign in the lobby" } },
   "rincon-cafe": { src: cafe, pos: "50% 29%", alt: { es: "Rincón de café del spa con un letrero de luz que dice This is our happy place", en: "The spa's coffee corner with a neon sign that reads This is our happy place" } },
   cabina: { src: cabina, pos: "50% 60%", alt: { es: "Cabina de tratamiento con el logo de 180° Med Spa en la pared", en: "Treatment room with the 180° Med Spa logo on the wall" } },
