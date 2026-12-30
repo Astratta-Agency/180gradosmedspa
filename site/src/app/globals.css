@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+  --color-hueso: #fbfaf7;
+  --color-crema: #f6f2ea;
+  --color-arena: #ede7dc;
+  --color-champagne: #f3e1b4;
+  --color-oro: #c9a24e;
+  --color-bronce: #7a5c17;
+  --color-suave: #6f6a63;
+  --color-tinta: #1a1a1a;
+  --color-negro: #0d0d0d;
+  --color-borde: #e3dcd0;
+  --color-humo: #b9b2a6;
+  --font-sans: var(--font-poppins), sans-serif;
+  --font-serif: var(--font-playfair), serif;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; scroll-padding-top: 24px; }
+  body { background: var(--color-hueso); color: var(--color-tinta); font-size: 16px; line-height: 1.65; -webkit-font-smoothing: antialiased; -webkit-tap-highlight-color: transparent; }
+  h1, h2, h3 { font-family: var(--font-serif); font-weight: 500; letter-spacing: -0.01em; text-wrap: balance; }
+  h1 { font-size: clamp(2.5rem, 5.2vw, 4.25rem); line-height: 1.08; }
+  h2 { font-size: clamp(1.9rem, 3.6vw, 2.9rem); line-height: 1.15; }
+  h3 { font-size: 1.55rem; line-height: 1.25; }
+  p, li { text-wrap: pretty; }
+  :focus-visible { outline: 3px solid var(--color-bronce); outline-offset: 3px; }
+  .oscuro :focus-visible { outline-color: var(--color-champagne); }
+  summary { cursor: pointer; list-style: none; }
+  summary::-webkit-details-marker { display: none; }
+}
+
+@layer components {
+  .caja { width: 100%; max-width: 1240px; margin-inline: auto; padding-inline: clamp(16px, 3.4vw, 40px); }
+  .seccion { padding-block: clamp(56px, 8vw, 104px); }
+  .boton { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 0 28px; border-radius: 99px; font-weight: 500; text-align: center; line-height: 1.2; transition: transform 160ms var(--ease-out), background-color 200ms var(--ease-out); }
+  .boton:active { transform: scale(0.97); }
+  .oro { background: linear-gradient(135deg, #f3e1b4 0%, #e0c179 34%, #c9a24e 62%, #a07c2c 100%); color: #241b08; }
+  .linea { border: 1px solid currentColor; }
+  .enlace { display: inline-flex; align-items: center; min-height: 44px; font-weight: 500; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 5px; }
+
+  .mas { position: relative; flex: none; width: 44px; height: 44px; border-radius: 50%; background: var(--color-negro); color: var(--color-champagne); transition: transform 240ms var(--ease-out); }
+  .mas::before, .mas::after { content: ""; position: absolute; inset: 50% auto auto 50%; width: 14px; height: 1.5px; background: currentColor; transform: translate(-50%, -50%); }
+  .mas::after { transform: translate(-50%, -50%) rotate(90deg); }
+  details[open] > summary .mas { transform: rotate(45deg); }
+
+  /* Abanico de tratamientos: gira alrededor del arco de Reservar */
+  .abanico { --r: 94px; --l: 92px; --g: 38px; position: absolute; left: 50%; bottom: 0; width: 0; height: 0; }
+  .abanico li { position: absolute; left: 0; bottom: calc(var(--g) / -2); width: var(--l); height: var(--g); transform-origin: 0 50%; transform: rotate(calc(var(--a) - 90deg)) translateX(var(--r)); animation: abrir 760ms var(--ease-out) backwards; animation-delay: calc(var(--i) * 45ms + 120ms); }
+  .abanico a { display: flex; align-items: center; justify-content: center; gap: 12px; width: 100%; height: 100%; border-radius: 99px; border: 1px solid rgb(243 225 180 / 0.5); background: rgb(13 13 13 / 0.82); color: var(--color-hueso); font-size: 13px; font-weight: 500; line-height: 1.15; white-space: nowrap; transition: background-color 200ms var(--ease-out), border-color 200ms var(--ease-out), color 200ms var(--ease-out); }
+  .abanico .izq a { transform: rotate(180deg); }
+  .abanico img { display: none; }
+  .arco { position: absolute; left: 50%; bottom: -1px; width: 172px; height: 86px; margin-left: -86px; border-radius: 86px 86px 0 0; background: var(--color-hueso); display: flex; align-items: flex-end; justify-content: center; }
+  .arco .boton { min-height: 46px; padding: 0 16px; font-size: 14px; white-space: nowrap; }
+  @keyframes abrir { from { opacity: 0; transform: rotate(calc(var(--a) * 0.15 - 90deg)) translateX(calc(var(--r) * 0.72)); } }
+
+  @media (min-width: 900px) {
+    .abanico { --r: 152px; --l: 188px; --g: 58px; left: 27%; }
+    .abanico a { justify-content: flex-start; font-size: 15px; padding: 0 7px; }
+    .abanico .der a { flex-direction: row-reverse; }
+    .abanico img { display: block; width: 44px; height: 44px; border-radius: 50%; object-fit: cover; }
+    .abanico .izq img { transform: rotate(0deg); }
+    .arco { left: 27%; width: 276px; height: 130px; margin-left: -138px; border-radius: 138px 138px 0 0; padding-bottom: 12px; }
+    .arco .boton { min-height: 52px; padding: 0 28px; font-size: 16px; }
+  }
+}
+
+@media (hover: hover) {
+  .boton.oro:hover { filter: brightness(1.05); }
+  .boton.linea:hover { background: rgb(201 162 78 / 0.14); }
+  .abanico a:hover { background: var(--color-champagne); border-color: var(--color-champagne); color: #241b08; }
+  .enlace:hover { text-decoration-thickness: 2px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

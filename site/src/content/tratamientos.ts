@@ -243,7 +243,7 @@ export const tratamientos: Tratamiento[] = [
       "es": "/toxina-botulinica",
       "en": "/en/wrinkle-relaxers"
     },
-    "foto": "alejandra-torrealba",
+    "foto": "pasillo",
     "relacionados": [
       "rellenos-faciales",
       "faciales"

@@ -1,6 +1,6 @@
 # 180° Med Spa · Blueprint del sitio web
 
-Versión 3 · 29 de diciembre de 2026 · **Pendiente de tu aprobación**
+Versión 4 · 30 de diciembre de 2026 · **Aprobado y construido en `site/`. Sin publicar.**
 
 **Cambios de esta versión**
 
@@ -61,13 +61,11 @@ Elegiste Next.js con Webkit. Versiones consultadas en npm el 29 de diciembre de 
 | Base visual | React | 19.3.1 | La usa Next.js |
 | Lenguaje | TypeScript | 7.1.2 | Detecta errores en los contenidos |
 | Diseño | Tailwind CSS | 4.3.5 | Aplica colores, letras y espacios de la marca |
-| Componentes | shadcn/ui | 4.24.1 | Botones, menú y preguntas que funcionan con teclado |
-| Movimiento | Motion | 15.0.3 | Animación del abanico |
-| Iconos | Lucide | 1.96.0 | Iconos sencillos |
+| Componentes, movimiento e iconos | HTML, CSS y SVG propios | n/a | No hizo falta instalar shadcn/ui, Motion ni Lucide: la página carga menos |
 | Pruebas ⚠ | `@playwright/test` y `@axe-core/playwright` | 1.66.1 y 4.14.1 | Prueban botones, idiomas y accesibilidad |
 | Publicación | Vercel | — | Vista previa y sitio final |
 
-**Autorizado:** Next.js, Tailwind, shadcn/ui, Motion y Lucide, dentro del proyecto. ⚠ Las dos herramientas de pruebas se consultan antes de instalarlas. Si TypeScript 7 no funciona con Next.js, se usa la última versión compatible.
+**Instalado:** solo Next.js y Tailwind, dentro de `site/`. ⚠ Las dos herramientas de pruebas se consultan antes de instalarlas. Si TypeScript 7 no funciona con Next.js, se usa la última versión compatible.
 
 ## 4. Base de datos
 
@@ -876,4 +874,4 @@ Si algo falla, se vuelve a la versión anterior desde Vercel.
 - [ ] Acceso al dominio nuevo y al anterior, `180beautymedspa.com`
 - [ ] Aprobación del plan de Vercel
 
-**Estado:** nada se ha construido. La construcción empieza cuando apruebes este plano.
+**Estado:** construido en `site/`, 12 páginas por idioma. Falta: aprobar la vista previa, confirmar los datos marcados con ⚠, conectar la medición sin cookies y publicar.
