@@ -79,12 +79,29 @@ const fijas: Pagina[] = [
     },
     "seo": {
       "es": {
-        "titulo": "Privacidad | 180° Med Spa",
-        "descripcion": "Cómo cuidamos tu privacidad en este sitio: qué medimos, qué no te pedimos y qué pasa cuando reservas o nos escribes."
+        "titulo": "Política de privacidad | 180° Med Spa",
+        "descripcion": "Cómo cuidamos tu privacidad en este sitio: qué datos se usan, qué no te pedimos y qué pasa cuando reservas o nos escribes."
       },
       "en": {
-        "titulo": "Privacy | 180° Med Spa",
-        "descripcion": "How we look after your privacy on this site: what we measure, what we don't ask for, and what happens when you book or message us."
+        "titulo": "Privacy Policy | 180° Med Spa",
+        "descripcion": "How we look after your privacy on this site: what data is used, what we don't ask for, and what happens when you book or message us."
+      }
+    }
+  },
+  {
+    "id": "terminos",
+    "ruta": {
+      "es": "/terminos-y-condiciones",
+      "en": "/en/terms"
+    },
+    "seo": {
+      "es": {
+        "titulo": "Términos y condiciones | 180° Med Spa",
+        "descripcion": "Reglas para usar este sitio y reservar en 180° Med Spa, en Dallas: citas, cambios, cancelaciones, precios y evaluación antes del tratamiento."
+      },
+      "en": {
+        "titulo": "Terms and Conditions | 180° Med Spa",
+        "descripcion": "Rules for using this site and booking with 180° Med Spa in Dallas: visits, changes, cancellations, prices and evaluation before treatment."
       }
     }
   },

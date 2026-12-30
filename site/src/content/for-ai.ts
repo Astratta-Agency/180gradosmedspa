@@ -104,7 +104,7 @@ export const forAi = {
         "Teléfono y WhatsApp",
         "(214) 676-0390"
       ],
-      ["Dueña", "Alejandra Torrealba, esteticista con más de 20 años de experiencia"],
+      ["Dueña", "Alejandra Torrealba, esteticista con más de 23 años de experiencia"],
       ["Abierto desde", "Julio de 2023"],
       [
         "Idiomas",
@@ -252,7 +252,7 @@ export const forAi = {
         "Phone and WhatsApp",
         "(214) 676-0390"
       ],
-      ["Owner", "Alejandra Torrealba, esthetician with over 20 years of experience"],
+      ["Owner", "Alejandra Torrealba, esthetician with over 23 years of experience"],
       ["Open since", "July 2023"],
       [
         "Languages",

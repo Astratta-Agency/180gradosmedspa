@@ -16,7 +16,7 @@ const cinta = ["portada", "letrero-recepcion", "pedicure-clinico", "rincon-cafe"
 export function Nosotros({ idioma }: { idioma: Idioma }) {
   const t = textos[idioma];
   const n = nosotros[idioma];
-  const cifras = [["20+", n.cifras.anos], [2023, n.cifras.abiertos], ["100+", n.cifras.casos], [negocio.google.calificacion, n.cifras.google]];
+  const cifras = [["23+", n.cifras.anos], [2023, n.cifras.abiertos], ["100+", n.cifras.casos], [negocio.google.calificacion, n.cifras.google]];
   const punto = ([h, p]: [string, string]) => <div key={h}><h3>{h}</h3><p className="mt-2 text-suave">{p}</p></div>;
 
   return (
