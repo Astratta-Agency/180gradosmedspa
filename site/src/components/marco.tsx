@@ -99,7 +99,7 @@ export function Marco({ id, idioma, datos = [], children }: { id: string; idioma
         <p className="caja relative mt-14 text-sm text-suave">{t.pie.aviso}</p>
         <div className="caja relative mt-6 pb-10">
           <div className="flex flex-col items-center gap-5 border-t border-borde pt-8 text-center lg:grid lg:grid-cols-[1fr_auto_1fr] lg:text-left">
-            <p lang="en">Developed by <span className="font-medium">Astratta Agency</span></p>
+            <p lang="en">Developed by <a href="https://astrattaagency.com" className="enlace">Astratta Agency</a></p>
             <Redes idioma={idioma} />
             <p className="lg:text-right">© {new Date().getFullYear()} {negocio.nombre}. {t.pie.derechos}</p>
           </div>
