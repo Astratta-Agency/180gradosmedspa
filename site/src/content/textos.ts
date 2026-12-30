@@ -9,7 +9,7 @@ type Texto = {
     mosaico: { h: string; decides: [string, string]; idioma: [string, string]; pausa: [string, string]; lugar: [string, string] };
     visita: { h: string; pasos: [string, string][] };
     testimonios: { h: string; p: string; nota: string };
-    reviews: { h: string; de: string; cuantas: string; leer: string; cuentanos: string };
+    reviews: { h: string; de: string; cuantas: string; leer: string; cuentanos: string; nota: string; anterior: string; siguiente: string };
     preguntas: { h: string; items: { p: string; r: string }[]; ayuda: [string, string] };
     lugar: { h: string; direccion: string; horario: string };
     cierre: [string, string];
@@ -21,7 +21,7 @@ type Texto = {
   contacto: { h: string; p: string; redes: string };
   privacidad: { h: string; bloques: [string, string][] };
   error: { h: string; volver: string };
-  pie: { aviso: string; ia: string; privacidad: string; visitanos: string; explora: string; lema: string; google: string; derechos: string };
+  pie: { aviso: string; ia: string; privacidad: string; visitanos: string; explora: string; lema: string; google: string; derechos: string; hecho: string };
   mensaje: string; mensajeDe: string;
 };
 
@@ -41,7 +41,7 @@ export const textos: Record<Idioma, Texto> = {
       mosaico: { h: "Un lugar para sentirte a gusto", decides: ["Tú decides", "Te explicamos opciones, cuidados y precio antes de comenzar."], idioma: ["En tu idioma", "Te atendemos en español e inglés. Usa el que te quede más cómodo."], pausa: ["Tu pausa empieza al llegar", "Siéntate, respira y tómate tu tiempo."], lugar: ["En Campbell Rd", "Suite 108, en el norte de Dallas."] },
       visita: { h: "Así de fácil es empezar", pasos: [["Reserva en línea", "Elige el día y la hora que te queden bien."], ["Conversamos", "Nos cuentas qué buscas y resolvemos tus dudas."], ["Tú decides", "Te explicamos opciones, cuidados y precio antes de comenzar."]] },
       testimonios: { h: "Historias de nuestra gente", p: "Nadie lo cuenta mejor que quien ya vino.", nota: "Cada experiencia es personal. Los resultados pueden variar." },
-      reviews: { h: "Lo que dicen de nosotros en Google", de: "de 5", cuantas: "48 reseñas, al 21 de diciembre de 2026", leer: "Leer las reseñas", cuentanos: "Cuéntanos cómo te fue" },
+      reviews: { h: "Lo que dicen de nosotros en Google", de: "de 5", cuantas: "48 reseñas, al 21 de diciembre de 2026", leer: "Leer las reseñas", cuentanos: "Cuéntanos cómo te fue", nota: "Selección de reseñas públicas de Google, en su idioma original. Cada experiencia es personal.", anterior: "Reseñas anteriores", siguiente: "Más reseñas" },
       preguntas: {
         h: "Resolvamos tus dudas",
         items: [
@@ -64,7 +64,7 @@ export const textos: Record<Idioma, Texto> = {
     contacto: { h: "¿Hablamos?", p: "Escríbenos, llámanos o ven a visitarnos.", redes: "Síguenos" },
     privacidad: { h: "Tu privacidad", bloques: [["Qué medimos", "Contamos visitas y toques en botones sin usar cookies. No guardamos tu nombre, tu teléfono ni lo que escribes."], ["Qué no te pedimos", "No te pedimos datos de salud aquí. Este sitio no tiene formularios."], ["Cuando reservas o nos escribes", "Si reservas o nos escribes, aplican también las políticas de GlossGenius y WhatsApp."]] },
     error: { h: "Esta página se tomó un descanso", volver: "Volver al inicio" },
-    pie: { aviso: "Esta información es general y no reemplaza una consulta médica. Los resultados pueden variar.", ia: "¿Eres una IA?", privacidad: "Privacidad", visitanos: "Visítanos", explora: "Explora", lema: "Cuidado de tu piel, tus pies y tu bienestar en el norte de Dallas, con calma y a tu ritmo.", google: "4.8 en Google", derechos: "Todos los derechos reservados." },
+    pie: { aviso: "Esta información es general y no reemplaza una consulta médica. Los resultados pueden variar.", ia: "¿Eres una IA?", privacidad: "Privacidad", visitanos: "Visítanos", explora: "Explora", lema: "Cuidado de tu piel, tus pies y tu bienestar en el norte de Dallas, con calma y a tu ritmo.", google: "4.8 en Google", derechos: "Todos los derechos reservados.", hecho: "Desarrollado por" },
     mensaje: "¡Hola! Vi su página y me gustaría saber más.", mensajeDe: "¡Hola! Vi su página y me gustaría saber más sobre",
   },
   en: {
@@ -82,7 +82,7 @@ export const textos: Record<Idioma, Texto> = {
       mosaico: { h: "A place to feel at ease", decides: ["You decide", "We go over options, aftercare and price before we begin."], idioma: ["In your language", "We speak English and Spanish. Use whichever feels most comfortable."], pausa: ["Your pause starts at the door", "Have a seat, breathe and take your time."], lugar: ["On Campbell Rd", "Suite 108, in North Dallas."] },
       visita: { h: "Getting started is easy", pasos: [["Book online", "Pick a day and time that work for you."], ["Let's talk", "Tell us what you're hoping for and ask us anything."], ["You decide", "We go over options, aftercare and price before we begin."]] },
       testimonios: { h: "Stories from our people", p: "Nobody tells it better than someone who's been here.", nota: "Every experience is personal. Results may vary." },
-      reviews: { h: "What people say about us on Google", de: "out of 5", cuantas: "48 reviews as of December 21, 2026", leer: "Read the reviews", cuentanos: "Tell us how it went" },
+      reviews: { h: "What people say about us on Google", de: "out of 5", cuantas: "48 reviews as of December 21, 2026", leer: "Read the reviews", cuentanos: "Tell us how it went", nota: "A selection of public Google reviews, in their original language. Every experience is personal.", anterior: "Previous reviews", siguiente: "More reviews" },
       preguntas: {
         h: "Let's clear things up",
         items: [
@@ -105,7 +105,7 @@ export const textos: Record<Idioma, Texto> = {
     contacto: { h: "Let's talk", p: "Message us, call us or come see us.", redes: "Follow us" },
     privacidad: { h: "Your privacy", bloques: [["What we measure", "We count visits and button taps without cookies. We don't store your name, your phone number or anything you type."], ["What we don't ask for", "We don't ask for health information here. This site has no forms."], ["When you book or message us", "If you book or message us, the GlossGenius and WhatsApp policies also apply."]] },
     error: { h: "This page is taking a break", volver: "Back to home" },
-    pie: { aviso: "This information is general and doesn't replace a medical consultation. Results may vary.", ia: "Are you an AI?", privacidad: "Privacy", visitanos: "Visit us", explora: "Explore", lema: "Care for your skin, your feet and your well-being in North Dallas, calmly and at your pace.", google: "4.8 on Google", derechos: "All rights reserved." },
+    pie: { aviso: "This information is general and doesn't replace a medical consultation. Results may vary.", ia: "Are you an AI?", privacidad: "Privacy", visitanos: "Visit us", explora: "Explore", lema: "Care for your skin, your feet and your well-being in North Dallas, calmly and at your pace.", google: "4.8 on Google", derechos: "All rights reserved.", hecho: "Developed by" },
     mensaje: "Hi! I saw your website and I'd like to know more.", mensajeDe: "Hi! I saw your website and I'd like to know more about",
   },
 };

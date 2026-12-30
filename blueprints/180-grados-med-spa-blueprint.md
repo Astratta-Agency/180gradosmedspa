@@ -645,7 +645,7 @@ These are starting prices in US dollars. The final price depends on the service 
 | Fondo de página | Hueso `#FBFAF7` |
 | Fondos suaves | Crema `#F6F2EA` y arena `#EDE7DC` |
 | Texto | `#1A1A1A` y suave `#6F6A63` |
-| Pie | Foto del letrero que se funde con el fondo, columnas, iconos de redes, "Developed by Astratta Agency" y copyright, como en Dermato |
+| Pie | Foto del letrero que se funde con el fondo, columnas, iconos de redes, "Desarrollado por / Developed by Astratta Agency" y copyright, como en Dermato |
 | Menú y cierre | Arena `#EDE7DC`; el menú y las tarjetas sobre fotos, en vidrio blanco translúcido |
 | Acentos | Oro `#C9A24E` y champagne `#F3E1B4` |
 | Botón Reservar | Degradado `#F3E1B4 → #E0C179 → #C9A24E → #A07C2C`, texto `#241B08` |
@@ -658,6 +658,7 @@ These are starting prices in US dollars. The final price depends on the service 
 - **Movimiento:** suave, de 0.25 s. Se apaga si la persona lo prefiere así en su equipo.
 - **Contraste:** el dorado nunca va en texto pequeño sobre fondo claro. El logo dorado se oscurece un poco para leerse sobre arena.
 - **Testimonios:** tarjetas crema con comillas doradas. Sin carrusel automático.
+- **Reseñas de Google (inicio):** tarjetas blancas con flechas y foto con la calificación sobre vidrio, como Dermato. Texto literal en `content/resenas.ts`, con nombre público, mes y aviso de que es una selección.
 - **Reviews:** foto del spa con overlay claro y una tarjeta de vidrio con la calificación grande en bronce.
 - **Preguntas:** líneas finas y texto amplio. Una respuesta se abre con un toque.
 

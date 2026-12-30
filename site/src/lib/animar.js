@@ -8,6 +8,21 @@ export function animar() {
   boton?.addEventListener("click", () => {
     boton.setAttribute("aria-pressed", String(boton.parentElement.classList.toggle("pausada")));
   }, opciones);
+  for (const carrusel of document.querySelectorAll("[data-carrusel]")) {
+    const pista = carrusel.querySelector("[data-pista]");
+    const flechas = carrusel.querySelectorAll("[data-mover]");
+    const marcar = () => {
+      const resto = pista.scrollWidth - pista.clientWidth - pista.scrollLeft;
+      flechas.forEach((f) => f.setAttribute("aria-disabled", String(f.dataset.mover < 0 ? pista.scrollLeft < 4 : resto < 4)));
+    };
+    flechas.forEach((f) => f.addEventListener("click", () => {
+      const paso = pista.children[1].offsetLeft - pista.children[0].offsetLeft;
+      pista.scrollBy({ left: paso * f.dataset.mover, behavior: quieto ? "auto" : "smooth" });
+    }, opciones));
+    pista.addEventListener("scroll", marcar, opciones);
+    addEventListener("resize", marcar, opciones);
+    marcar();
+  }
   if (quieto) return () => fin.abort();
 
   const vista = new IntersectionObserver((entradas) => {
