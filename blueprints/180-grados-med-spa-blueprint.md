@@ -658,6 +658,8 @@ These are starting prices in US dollars. The final price depends on the service 
 - **Movimiento:** suave, de 0.25 s. Se apaga si la persona lo prefiere así en su equipo.
 - **Contraste:** el dorado nunca va en texto pequeño sobre fondo claro. El logo dorado se oscurece un poco para leerse sobre arena.
 - **Testimonios:** tarjetas crema con comillas doradas. Sin carrusel automático.
+- **Aviso para IA:** barra champagne sobre el menú, en todas las páginas menos `/for-ai`. Se puede cerrar y el navegador lo recuerda. No queda fija al bajar.
+- **Lectura por IA:** cada tratamiento abre con "¿Qué es…?" y una respuesta completa (`content/definiciones.ts`), fecha visible (`negocio.revisado`), datos de preguntas y precio, y `/pricing.md` además de `/llms.txt`. Al cambiar un precio, revisar también `definiciones.ts` y `for-ai.ts`.
 - **Reseñas de Google (inicio):** tarjetas blancas con flechas y foto con la calificación sobre vidrio, como Dermato. Texto literal en `content/resenas.ts`, con nombre público, mes y aviso de que es una selección.
 - **Reviews:** foto del spa con overlay claro y una tarjeta de vidrio con la calificación grande en bronce.
 - **Preguntas:** líneas finas y texto amplio. Una respuesta se abre con un toque.

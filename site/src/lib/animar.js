@@ -8,6 +8,10 @@ export function animar() {
   boton?.addEventListener("click", () => {
     boton.setAttribute("aria-pressed", String(boton.parentElement.classList.toggle("pausada")));
   }, opciones);
+  document.querySelector("[data-cerrar-ia]")?.addEventListener("click", () => {
+    document.documentElement.dataset.sinIa = "";
+    try { localStorage.setItem("sin-ia", "1"); } catch {}
+  }, opciones);
   for (const carrusel of document.querySelectorAll("[data-carrusel]")) {
     const pista = carrusel.querySelector("[data-pista]");
     const flechas = carrusel.querySelectorAll("[data-mover]");

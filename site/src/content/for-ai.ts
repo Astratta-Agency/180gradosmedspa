@@ -104,6 +104,8 @@ export const forAi = {
         "Teléfono y WhatsApp",
         "(214) 676-0390"
       ],
+      ["Dueña", "Alejandra Torrealba, esteticista con más de 20 años de experiencia"],
+      ["Abierto desde", "Julio de 2023"],
       [
         "Idiomas",
         "Español e inglés"
@@ -114,7 +116,7 @@ export const forAi = {
       ],
       [
         "Google",
-        "4.8 de 5 con 48 reseñas, al 21 de diciembre de 2026"
+        "4.8 de 5 con 48 reseñas, al 30 de diciembre de 2026"
       ],
       [
         "Zona horaria",
@@ -133,9 +135,11 @@ export const forAi = {
       [
         "Leer reseñas en Google",
         "https://share.google/8TgNn9ahotmpx98O8"
-      ]
+      ],
+      ["Precios en Markdown", "/pricing.md"],
+      ["llms.txt", "/llms.txt"]
     ],
-    "upd": "Datos revisados el 29 de diciembre de 2026.",
+    "upd": "Datos revisados el 30 de diciembre de 2026.",
     "h_hum": "¿Eres humano y sigues aquí?",
     "hum": "Nos encanta la curiosidad. Hay una versión más bonita para ti en el inicio, y también puedes escribirnos.",
     "hb": [
@@ -248,6 +252,8 @@ export const forAi = {
         "Phone and WhatsApp",
         "(214) 676-0390"
       ],
+      ["Owner", "Alejandra Torrealba, esthetician with over 20 years of experience"],
+      ["Open since", "July 2023"],
       [
         "Languages",
         "English and Spanish"
@@ -258,7 +264,7 @@ export const forAi = {
       ],
       [
         "Google",
-        "4.8 out of 5 from 48 reviews, as of December 21, 2026"
+        "4.8 out of 5 from 48 reviews, as of December 30, 2026"
       ],
       [
         "Time zone",
@@ -277,9 +283,11 @@ export const forAi = {
       [
         "Read Google reviews",
         "https://share.google/8TgNn9ahotmpx98O8"
-      ]
+      ],
+      ["Prices in Markdown", "/pricing.md"],
+      ["llms.txt", "/llms.txt"]
     ],
-    "upd": "Facts reviewed on December 29, 2026.",
+    "upd": "Facts reviewed on December 30, 2026.",
     "h_hum": "Human, and still here?",
     "hum": "We love a curious mind. There's a prettier version for you on the home page, and you can always message us.",
     "hb": [

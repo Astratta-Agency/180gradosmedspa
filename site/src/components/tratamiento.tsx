@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { definiciones } from "@/content/definiciones";
+import { negocio } from "@/content/negocio";
 import { publicados, ruta } from "@/content/paginas";
 import { textos } from "@/content/textos";
 import type { Idioma, Tratamiento as T } from "@/content/tratamientos";
@@ -9,6 +11,7 @@ import { Ayuda, Preguntas, Reviews, Testimonios } from "./piezas";
 export function Tratamiento({ t: x, idioma }: { t: T; idioma: Idioma }) {
   const t = textos[idioma];
   const c = x[idioma];
+  const mes = new Intl.DateTimeFormat(idioma === "es" ? "es-US" : "en-US", { month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(negocio.revisado));
   const relacionados = publicados.filter((p) => x.relacionados.includes(p.id));
   return (
     <>
@@ -32,7 +35,7 @@ export function Tratamiento({ t: x, idioma }: { t: T; idioma: Idioma }) {
       <section className="bg-crema">
         <div className="caja seccion grid gap-10 lg:grid-cols-[1.5fr_1fr] lg:gap-20">
           <div className="grid gap-10">
-            <div data-a="sube"><h2>{t.trat.queEs}</h2><p className="mt-4 max-w-[60ch] text-lg">{mayuscula(c.queEs)}</p></div>
+            <div data-a="sube"><h2>{definiciones[x.id][idioma].p}</h2><p className="mt-4 max-w-[60ch] text-lg">{definiciones[x.id][idioma].r}</p></div>
             <div data-a="sube"><h2>{t.trat.paraQuien}</h2><p className="mt-4 max-w-[60ch] text-lg">{mayuscula(c.paraQuien)}</p></div>
           </div>
           <dl data-a="der" className="self-start rounded-[32px] border border-borde bg-white p-8">
@@ -40,6 +43,7 @@ export function Tratamiento({ t: x, idioma }: { t: T; idioma: Idioma }) {
             {c.opciones && <div className="mt-6"><dt className="text-suave">{t.trat.opciones}</dt><dd className="mt-1">{c.opciones.replace(/\.$/, "").split(" · ").map((o) => <span key={o} className="block">{mayuscula(o)}</span>)}</dd></div>}
             <div className="mt-6"><dt className="text-suave">{t.trat.idiomas}</dt><dd className="mt-1">{t.trat.idiomasV}</dd></div>
             <div className="mt-6"><dt className="text-suave">{t.inicio.lugar.direccion}</dt><dd className="mt-1">Campbell Rd, Suite 108, Dallas</dd></div>
+            <p className="mt-6 text-sm text-suave">{t.trat.actualizado} <time dateTime={negocio.revisado}>{mes}</time>.</p>
           </dl>
         </div>
       </section>

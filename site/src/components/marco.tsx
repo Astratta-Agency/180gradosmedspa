@@ -9,6 +9,7 @@ import logo from "@/fotos/logo-180.png";
 import { aJson, datosNegocio } from "@/lib/datos-google";
 import { llamar, mapa, reservar, whatsapp } from "@/lib/enlaces";
 import { Animaciones } from "./animaciones";
+import { BarraIa } from "./barra-ia";
 import { Encabezado } from "./encabezado";
 import { Foto } from "./foto";
 import { Icono, type NombreIcono } from "./iconos";
@@ -45,6 +46,7 @@ export function Marco({ id, idioma, datos = [], children }: { id: string; idioma
     <>
       <a href="#contenido" className="boton oro absolute left-4 top-3 z-50 -translate-y-24 focus:translate-y-0">{t.nav.saltar}</a>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: aJson([datosNegocio, ...datos]) }} />
+      {id !== "for-ai" && <BarraIa idioma={idioma} />}
       <Encabezado inicio={inicio} reservar={{ texto: t.reservar, href: reservar(id) }} otro={{ texto: t.nav.otroIdioma, href: pagina.ruta[otro], lang: otro }} servicios={[...servicios, { texto: t.nav.todos, href: ruta("servicios", idioma) }]} enlaces={enlaces} t={t.nav} />
       <Animaciones key={`${idioma}-${id}`} />
       <main id="contenido" tabIndex={-1} className="overflow-x-clip outline-none">{children}</main>
