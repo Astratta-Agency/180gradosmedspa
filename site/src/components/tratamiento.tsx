@@ -5,12 +5,14 @@ import { publicados, ruta } from "@/content/paginas";
 import { textos } from "@/content/textos";
 import type { Idioma, Tratamiento as T } from "@/content/tratamientos";
 import { mayuscula, reservar, whatsapp } from "@/lib/enlaces";
+import { fotos } from "@/lib/fotos";
 import { Foto } from "./foto";
 import { Ayuda, Preguntas, Reviews, Testimonios } from "./piezas";
 
 export function Tratamiento({ t: x, idioma }: { t: T; idioma: Idioma }) {
   const t = textos[idioma];
   const c = x[idioma];
+  const { src } = fotos[x.foto];
   const mes = new Intl.DateTimeFormat(idioma === "es" ? "es-US" : "en-US", { month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(negocio.revisado));
   const relacionados = publicados.filter((p) => x.relacionados.includes(p.id));
   return (
@@ -29,7 +31,7 @@ export function Tratamiento({ t: x, idioma }: { t: T; idioma: Idioma }) {
           <p className="mt-5 text-lg font-medium">{mayuscula(c.precio)}</p>
           <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-2"><a href={reservar(x.id)} className="boton oro">{t.reservarCita}</a><a href={whatsapp(idioma, c.nombre)} className="enlace">{t.whatsapp}</a></div>
         </div>
-        <div className="entra relative h-[400px] overflow-hidden rounded-[200px_200px_32px_32px] lg:h-[560px]"><Foto id={x.foto} idioma={idioma} principal sizes="(min-width: 1024px) 560px, 92vw" /></div>
+        <div className={`entra relative overflow-hidden rounded-[200px_200px_32px_32px] ${src.height > src.width ? "h-[480px] lg:h-[660px]" : "h-[400px] lg:h-[560px]"}`}><Foto id={x.foto} idioma={idioma} principal sizes="(min-width: 1024px) 560px, 92vw" /></div>
       </section>
 
       <section className="bg-crema">

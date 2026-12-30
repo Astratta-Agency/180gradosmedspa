@@ -92,7 +92,7 @@ export const tratamientos: Tratamiento[] = [
       "es": "/faciales",
       "en": "/en/facials"
     },
-    "foto": "cuidado-facial",
+    "foto": "facial-alta-frecuencia",
     "relacionados": [
       "toxina-botulinica",
       "depilacion-laser"
@@ -169,7 +169,7 @@ export const tratamientos: Tratamiento[] = [
       "es": "/depilacion-laser",
       "en": "/en/laser-hair-removal"
     },
-    "foto": "cabina",
+    "foto": "laser",
     "relacionados": [
       "faciales"
     ],
@@ -243,7 +243,7 @@ export const tratamientos: Tratamiento[] = [
       "es": "/toxina-botulinica",
       "en": "/en/wrinkle-relaxers"
     },
-    "foto": "pasillo",
+    "foto": "consulta-toxina",
     "relacionados": [
       "rellenos-faciales",
       "faciales"
@@ -326,7 +326,7 @@ export const tratamientos: Tratamiento[] = [
       "es": "/rellenos-faciales",
       "en": "/en/dermal-fillers"
     },
-    "foto": "letrero-recepcion",
+    "foto": "consulta-rellenos",
     "relacionados": [
       "toxina-botulinica",
       "faciales"
@@ -401,7 +401,7 @@ export const tratamientos: Tratamiento[] = [
       "es": "/control-de-peso",
       "en": "/en/weight-management"
     },
-    "foto": "rincon-cafe",
+    "foto": "consulta-peso",
     "relacionados": [
       "faciales"
     ],

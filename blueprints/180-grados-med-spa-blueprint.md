@@ -670,7 +670,7 @@ These are starting prices in US dollars. The final price depends on the service 
 - Alejandra: hay retrato profesional listo. El uniforme muestra el nombre anterior, "Beauty Med Spa".
 - Spa: hay fotos de la recepción con el letrero.
 - Pedicure clínico: hay muchas fotos por elegir. Las de clientes requieren permiso.
-- Kenamii: retrato sacado de un post, con el fondo en arena. ⚠ Conviene la foto original. Faltan fotos de toxina y rellenos.
+- Kenamii: retrato sacado de un post, con el fondo en arena. ⚠ Conviene la foto original. Las seis páginas de tratamiento ya tienen foto propia.
 - Si falta una foto, se usa una del spa. No se generan fotos falsas de resultados ni de personas.
 
 ## 11. Reservas, WhatsApp y medición
