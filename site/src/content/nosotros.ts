@@ -32,7 +32,7 @@ export const nosotros: Record<Idioma, Nosotros> = {
       h: "La persona detrás de 180° Med Spa", p: "Alejandra es esteticista licenciada y dirige el spa con una idea clara: cuidar con calma y sin presión.",
       datos: ["Más de 20 años de experiencia", "Te escucha antes de recomendar", "Te explica cada paso", "Resuelve tus dudas sin prisa"],
     },
-    cifras: { h: "180° Med Spa en números", anos: "años de experiencia de Alejandra", abiertos: "abiertos en Dallas desde julio", casos: "casos atendidos", google: "de 5 en Google, con 48 reseñas", fecha: "Calificación y reseñas al 21 de diciembre de 2026.", leer: "Leer las reseñas" },
+    cifras: { h: "180° Med Spa en números", anos: "años de experiencia de Alejandra", abiertos: "abiertos en Dallas desde julio", casos: "casos atendidos", google: "de 5 en Google, con 48 reseñas", fecha: "Calificación y reseñas al 30 de diciembre de 2026.", leer: "Leer las reseñas" },
     cuidado: {
       h: "Así te cuidamos", p: "Cuatro cosas que puedes esperar en cada visita.",
       puntos: [
@@ -74,7 +74,7 @@ export const nosotros: Record<Idioma, Nosotros> = {
       h: "The person behind 180° Med Spa", p: "Alejandra is a licensed esthetician who runs the spa with one clear idea: care that's calm and never pushy.",
       datos: ["More than 20 years of experience", "Listens before recommending", "Explains every step", "Takes time for your questions"],
     },
-    cifras: { h: "180° Med Spa in numbers", anos: "years of experience, Alejandra", abiertos: "open in Dallas since July", casos: "cases cared for", google: "out of 5 on Google, from 48 reviews", fecha: "Rating and reviews as of December 21, 2026.", leer: "Read the reviews" },
+    cifras: { h: "180° Med Spa in numbers", anos: "years of experience, Alejandra", abiertos: "open in Dallas since July", casos: "cases cared for", google: "out of 5 on Google, from 48 reviews", fecha: "Rating and reviews as of December 30, 2026.", leer: "Read the reviews" },
     cuidado: {
       h: "How we care for you", p: "Four things you can expect at every visit.",
       puntos: [

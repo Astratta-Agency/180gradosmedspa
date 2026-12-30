@@ -8,6 +8,10 @@ export function animar() {
   boton?.addEventListener("click", () => {
     boton.setAttribute("aria-pressed", String(boton.parentElement.classList.toggle("pausada")));
   }, opciones);
+  document.querySelector("[data-cerrar-ia]")?.addEventListener("click", () => {
+    document.documentElement.dataset.sinIa = "";
+    try { localStorage.setItem("sin-ia", "1"); } catch {}
+  }, opciones);
   for (const carrusel of document.querySelectorAll("[data-carrusel]")) {
     const pista = carrusel.querySelector("[data-pista]");
     const flechas = carrusel.querySelectorAll("[data-mover]");
@@ -46,7 +50,8 @@ export function animar() {
       pedido = 0;
       const { top, height } = lectura.getBoundingClientRect();
       const avance = (innerHeight * 0.35 - top) / (height - innerHeight * 0.75);
-      palabras.forEach((p, i) => { p.style.opacity = String(Math.min(1, Math.max(0.16, avance * (palabras.length + 4) - i))); });
+      const onda = 9;
+      palabras.forEach((p, i) => { p.style.setProperty("--luz", Math.min(1, Math.max(0.16, (avance * (palabras.length + onda) - i) / onda)).toFixed(3)); });
     };
     addEventListener("scroll", () => { pedido ||= requestAnimationFrame(pintar); }, opciones);
     addEventListener("resize", pintar, opciones);

@@ -58,11 +58,11 @@ export function Encabezado({ inicio, reservar, otro, servicios, enlaces, t }: Pr
           {enlaces.map((e) => <Link key={e.href} href={e.href} className="flex min-h-11 items-center hover:text-bronce">{e.texto}</Link>)}
         </nav>
 
-        <Link href={inicio} className="flex min-h-11 shrink-0 items-center"><Image src={logo} alt="180° Med Spa" sizes="184px" preload className="logo h-auto w-[128px] lg:w-[156px] xl:w-[184px]" /></Link>
+        <Link href={inicio} className="flex min-h-11 shrink-0 items-center"><Image src={logo} alt="180° Med Spa" sizes="184px" preload className="logo h-auto w-[112px] min-[360px]:w-[128px] lg:w-[156px] xl:w-[184px]" /></Link>
 
         <div className="flex items-center gap-3 lg:justify-end lg:gap-6">
           <a href={otro.href} lang={otro.lang} hrefLang={otro.lang} className="hidden min-h-11 items-center underline decoration-1 underline-offset-4 hover:text-bronce lg:flex">{otro.texto}</a>
-          <a href={reservar.href} className="boton oro !min-h-[46px] !px-6">{reservar.texto}</a>
+          <a href={reservar.href} className="boton oro !min-h-[46px] !px-4 min-[360px]:!px-6">{reservar.texto}</a>
           <button ref={botonMenu} type="button" aria-expanded={menu} aria-controls="menu-celular" aria-label={menu ? t.cerrar : t.menu} onClick={() => setMenu(!menu)} className="grid size-[46px] cursor-pointer place-items-center rounded-full border border-bronce/50 text-bronce lg:hidden">
             <svg width="18" height="12" viewBox="0 0 18 12" aria-hidden="true" stroke="currentColor" strokeWidth="1.6">{menu ? <path d="M3 0l12 12M15 0L3 12" /> : <path d="M0 2h18M0 10h18" />}</svg>
           </button>

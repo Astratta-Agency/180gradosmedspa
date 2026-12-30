@@ -2,6 +2,7 @@
 export const negocio = {
   "nombre": "180° Med Spa",
   "url": "https://180gradosmedspa.com",
+  "revisado": "2026-12-30",
   "calle": "17430 Campbell Rd, Suite 108",
   "ciudad": "Dallas",
   "estado": "TX",
@@ -36,7 +37,7 @@ export const negocio = {
   "google": {
     "calificacion": 4.8,
     "resenas": 48,
-    "fecha": "2026-12-21",
+    "fecha": "2026-12-30",
     "enlace": "https://share.google/8TgNn9ahotmpx98O8"
   },
   "whatsapp": "https://wa.me/12146760390",

@@ -1,6 +1,8 @@
 import { colaboradora } from "@/content/colaboradora";
 import { negocio } from "@/content/negocio";
 import type { Idioma, Tratamiento } from "@/content/tratamientos";
+import { definiciones } from "@/content/definiciones";
+import { mapa } from "@/lib/enlaces";
 import { textos } from "@/content/textos";
 import { ruta, type Pagina } from "@/content/paginas";
 
@@ -16,6 +18,10 @@ export const datosNegocio = {
   telephone: negocio.telefonoE164,
   address: { "@type": "PostalAddress", streetAddress: negocio.calle, addressLocality: negocio.ciudad, addressRegion: negocio.estado, postalCode: negocio.cp, addressCountry: "US" },
   foundingDate: "2023-07",
+  founder: { "@type": "Person", name: "Alejandra Torrealba" },
+  hasMap: mapa,
+  areaServed: { "@type": "City", name: "Dallas" },
+  currenciesAccepted: "USD",
   knowsLanguage: ["es", "en"],
   openingHoursSpecification: negocio.horario.map((h) => ({ "@type": "OpeningHoursSpecification", dayOfWeek: h.dias, opens: h.abre, closes: h.cierra })),
   sameAs: negocio.redes,
@@ -23,6 +29,11 @@ export const datosNegocio = {
 
 const u = (r: string) => `${negocio.url}${r === "/" ? "" : r}`;
 const migas = (pasos: string[][]) => ({ "@type": "BreadcrumbList", itemListElement: pasos.map(([name, r], i) => ({ "@type": "ListItem", position: i + 1, name, item: u(r) })) });
+
+export const datosPreguntas = (items: { p: string; r: string }[]) => ({ "@type": "FAQPage", mainEntity: items.map((x) => ({ "@type": "Question", name: x.p, acceptedAnswer: { "@type": "Answer", text: x.r } })) });
+
+// El precio "desde" es el menor que se muestra en la página.
+const desde = (texto: string) => Math.min(...[...texto.matchAll(/\$(\d+)/g)].map((m) => Number(m[1])));
 
 const persona = (name: string, jobTitle: string) => ({ "@type": "Person", name, jobTitle, worksFor: { "@id": idNegocio } });
 
@@ -44,7 +55,9 @@ export const datosTratamiento = (t: Tratamiento, idioma: Idioma) => {
     [t[idioma].nombre, t.ruta[idioma]],
   ];
   return [
-    { "@type": "Service", name: t[idioma].nombre, description: t[idioma].queEs, url: u(t.ruta[idioma]), areaServed: "Dallas, TX", provider: { "@id": idNegocio } },
+    { "@type": "Service", name: t[idioma].nombre, description: definiciones[t.id][idioma].r, url: u(t.ruta[idioma]), areaServed: "Dallas, TX", provider: { "@id": idNegocio }, offers: { "@type": "Offer", description: t[idioma].precio, url: u(t.ruta[idioma]), priceSpecification: { "@type": "PriceSpecification", minPrice: desde(t[idioma].precio), priceCurrency: "USD" } } },
+    { "@type": "WebPage", "@id": u(t.ruta[idioma]), url: u(t.ruta[idioma]), name: t[idioma].seo.titulo, inLanguage: idioma, dateModified: negocio.revisado, about: { "@id": idNegocio } },
+    datosPreguntas(t[idioma].preguntas),
     migas(pasos),
   ];
 };
