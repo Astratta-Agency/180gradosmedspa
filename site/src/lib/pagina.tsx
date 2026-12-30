@@ -10,7 +10,7 @@ import { negocio } from "@/content/negocio";
 import { paginas, publicados } from "@/content/paginas";
 import { textos } from "@/content/textos";
 import type { Idioma } from "@/content/tratamientos";
-import { datosNosotros, datosPreguntas, datosTratamiento } from "./datos-google";
+import { datosNosotros, datosPagina, datosPreguntas, datosTratamiento } from "./datos-google";
 
 type Params = { params: Promise<{ ruta?: string[] }> };
 
@@ -36,7 +36,7 @@ export function crearPagina(idioma: Idioma) {
         title: titulo,
         description: descripcion,
         alternates: { canonical: p.ruta[idioma], languages: { es: p.ruta.es, en: p.ruta.en, "x-default": p.ruta.es }, types: { "text/plain": "/llms.txt", "text/markdown": "/pricing.md" } },
-        openGraph: { title: titulo, description: descripcion, url: p.ruta[idioma], siteName: negocio.nombre, locale: idioma === "es" ? "es_US" : "en_US", type: "website", images: [{ url: "/redes.jpg", width: 1200, height: 630, alt: negocio.nombre }] },
+        openGraph: { title: titulo, description: descripcion, url: p.ruta[idioma], siteName: negocio.nombre, locale: idioma === "es" ? "es_US" : "en_US", alternateLocale: idioma === "es" ? "en_US" : "es_US", type: "website", images: [{ url: "/redes.jpg", width: 1200, height: 630, alt: negocio.nombre }] },
         twitter: { card: "summary_large_image" },
       };
     },
@@ -45,7 +45,7 @@ export function crearPagina(idioma: Idioma) {
       if (!p) notFound();
       const t = publicados.find((x) => x.id === p.id);
       const Simple = simples[p.id];
-      return <Marco id={p.id} idioma={idioma} datos={t ? datosTratamiento(t, idioma) : p.id === "nosotros" ? datosNosotros(p, idioma) : p.id === "inicio" ? [datosPreguntas(textos[idioma].inicio.preguntas.items)] : undefined}>{t ? <Tratamiento t={t} idioma={idioma} /> : <Simple idioma={idioma} />}</Marco>;
+      return <Marco id={p.id} idioma={idioma} datos={t ? datosTratamiento(t, idioma) : p.id === "nosotros" ? datosNosotros(p, idioma) : p.id === "inicio" ? [datosPreguntas(textos[idioma].inicio.preguntas.items)] : datosPagina(p, idioma)}>{t ? <Tratamiento t={t} idioma={idioma} /> : <Simple idioma={idioma} />}</Marco>;
     },
   };
 }
