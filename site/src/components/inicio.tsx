@@ -125,9 +125,9 @@ export function Inicio({ idioma }: { idioma: Idioma }) {
 
       <section className="caja seccion">
         <h2 data-a="sube" className="max-w-[16ch]">{m.h}</h2>
-        <div className="mt-10 grid gap-4 lg:grid-cols-12 lg:grid-rows-[300px_300px]">
+        <div className="mt-10 grid gap-4 lg:grid-cols-12 lg:grid-rows-[390px_300px]">
           <div data-a="izq" className="relative h-72 overflow-hidden rounded-[32px] lg:col-span-7 lg:h-auto"><Foto id="letrero-recepcion" idioma={idioma} sizes="(min-width: 1024px) 680px, 92vw" /></div>
-          <div data-a="der" className="relative flex min-h-80 items-end overflow-hidden rounded-[32px] p-4 lg:col-span-5 lg:min-h-0"><Foto id="cuidado-facial" idioma={idioma} sizes="(min-width: 1024px) 500px, 92vw" /><div className="vidrio relative w-full rounded-[20px] px-6 py-5"><h3>{m.decides[0]}</h3><p className="mt-1">{m.decides[1]}</p></div></div>
+          <div data-a="der" className="relative flex min-h-[440px] items-end overflow-hidden rounded-[32px] p-4 lg:col-span-5 lg:min-h-0"><Foto id="alejandra-certificados" idioma={idioma} sizes="(min-width: 1024px) 940px, (min-width: 640px) 92vw, 130vw" /><div className="vidrio relative w-full rounded-[20px] px-6 py-5"><h3>{m.decides[0]}</h3><p className="mt-1">{m.decides[1]}</p></div></div>
           <div data-a="izq" className="flex flex-col justify-end rounded-[4px_32px_32px_32px] bg-arena p-8 lg:col-span-4"><h3>{m.idioma[0]}</h3><p className="mt-3">{m.idioma[1]}</p></div>
           <div data-a="der" className="relative flex min-h-80 flex-col justify-end overflow-hidden rounded-[32px] p-4 lg:col-span-8 lg:min-h-0">
             <Foto id="rincon-cafe" idioma={idioma} sizes="(min-width: 1024px) 780px, 92vw" />
@@ -158,7 +158,7 @@ export function Inicio({ idioma }: { idioma: Idioma }) {
 
       <section className="bg-crema">
         <div className="caja seccion grid gap-10 lg:grid-cols-[1fr_1.4fr] lg:items-center lg:gap-20">
-          <div data-a="izq" className="relative h-80 overflow-hidden rounded-[32px] lg:h-[480px]"><Foto id="pasillo" idioma={idioma} sizes="(min-width: 1024px) 460px, 92vw" /></div>
+          <div data-a="izq" className="relative h-80 overflow-hidden rounded-[32px] lg:h-[480px]"><Foto id="visita" idioma={idioma} sizes="(min-width: 1024px) 460px, 92vw" /></div>
           <div data-a="der"><h2 className="mb-10">{t.inicio.lugar.h}</h2><Visitanos idioma={idioma} /></div>
         </div>
       </section>
