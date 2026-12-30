@@ -63,6 +63,12 @@
   .punto { animation: latir 2.4s ease-in-out infinite; }
   @keyframes latir { 50% { opacity: 0.35; } }
 
+  /* Volver arriba. En celular va encima de la barra de reservar */
+  .subir { position: fixed; right: 16px; bottom: calc(90px + env(safe-area-inset-bottom)); z-index: 20; display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; color: var(--color-bronce); cursor: pointer; visibility: hidden; opacity: 0; transform: translateY(12px); transition: opacity 200ms var(--ease-out), transform 200ms var(--ease-out), visibility 200ms; }
+  .subir.visible { visibility: visible; opacity: 1; transform: none; }
+  .subir.visible:active { transform: scale(0.95); }
+  @media (min-width: 1024px) { .subir { right: 24px; bottom: 24px; } }
+
   /* Portada */
   @media (min-width: 900px) { .portada { min-height: max(700px, min(860px, 100svh - 124px - var(--ia))); } }
   .rueda { --r: 97px; --l: 142px; --g: 36px; position: absolute; left: 50%; bottom: 0; width: 0; height: 0; animation: girar 80s linear infinite; }
@@ -128,6 +134,7 @@
   .boton.oro:hover { filter: brightness(1.05); }
   .boton.linea:hover { background: rgb(201 162 78 / 0.14); }
   .rueda a:hover { background: var(--color-champagne); border-color: var(--color-champagne); color: #241b08; }
+  .subir:hover { background: var(--color-champagne); color: #4a370c; }
   .red:hover { background: var(--color-champagne); color: #4a370c; }
   .enlace:hover { text-decoration-thickness: 2px; }
 }
