@@ -12,6 +12,16 @@ export function animar() {
     document.documentElement.dataset.sinIa = "";
     try { localStorage.setItem("sin-ia", "1"); } catch {}
   }, opciones);
+  const subir = document.querySelector("[data-subir]");
+  if (subir) {
+    const mostrar = () => subir.classList.toggle("visible", scrollY > innerHeight);
+    subir.addEventListener("click", () => {
+      document.getElementById("contenido").focus({ preventScroll: true });
+      scrollTo({ top: 0, behavior: quieto ? "auto" : "smooth" });
+    }, opciones);
+    addEventListener("scroll", mostrar, opciones);
+    mostrar();
+  }
   for (const carrusel of document.querySelectorAll("[data-carrusel]")) {
     const pista = carrusel.querySelector("[data-pista]");
     const flechas = carrusel.querySelectorAll("[data-mover]");

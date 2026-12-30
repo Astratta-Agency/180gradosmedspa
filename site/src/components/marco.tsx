@@ -109,6 +109,10 @@ export function Marco({ id, idioma, datos = [], children }: { id: string; idioma
         </div>
       </footer>
 
+      <button type="button" data-subir aria-label={t.nav.subir} title={t.nav.subir} className="subir vidrio denso">
+        <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><path d="M9 15V3M4 8l5-5 5 5" /></svg>
+      </button>
+
       <div className="vidrio denso fixed inset-x-0 bottom-0 z-20 flex gap-2 px-4 pt-3 pb-[calc(12px+env(safe-area-inset-bottom))] lg:hidden">
         <a href={reservar(id)} className="boton oro flex-1">{t.reservar}</a>
         <a href={whatsapp(idioma, tratamiento?.[idioma].nombre)} className="boton linea flex-1">WhatsApp</a>

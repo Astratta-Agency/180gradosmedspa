@@ -1,7 +1,7 @@
 import type { Idioma } from "./tratamientos";
 
 type Texto = {
-  nav: { servicios: string; nosotros: string; preguntas: string; contacto: string; inicio: string; todos: string; menu: string; cerrar: string; otroIdioma: string; saltar: string; principal: string };
+  nav: { servicios: string; nosotros: string; preguntas: string; contacto: string; inicio: string; todos: string; menu: string; cerrar: string; otroIdioma: string; saltar: string; principal: string; subir: string };
   reservar: string; reservarCita: string; whatsapp: string; llamar: string; comoLlegar: string; ver: string; en: string;
   inicio: {
     titulo: [string, string]; sub: string; explorar: string; pausar: string; bienvenida: string; calificacion: string;
@@ -28,7 +28,7 @@ type Texto = {
 
 export const textos: Record<Idioma, Texto> = {
   es: {
-    nav: { servicios: "Servicios", nosotros: "Nosotros", preguntas: "Preguntas", contacto: "Contacto", inicio: "Inicio", todos: "Ver todos los servicios", menu: "Abrir menú", cerrar: "Cerrar menú", otroIdioma: "English", saltar: "Ir al contenido", principal: "Principal" },
+    nav: { servicios: "Servicios", nosotros: "Nosotros", preguntas: "Preguntas", contacto: "Contacto", inicio: "Inicio", todos: "Ver todos los servicios", menu: "Abrir menú", cerrar: "Cerrar menú", otroIdioma: "English", saltar: "Ir al contenido", subir: "Volver arriba", principal: "Principal" },
     reservar: "Reservar", reservarCita: "Reservar mi cita", whatsapp: "Escríbenos por WhatsApp", llamar: "Llamar", comoLlegar: "Cómo llegar", ver: "Ver", en: "en Dallas",
     inicio: {
       titulo: ["Salud primero,", "belleza después"],
@@ -70,7 +70,7 @@ export const textos: Record<Idioma, Texto> = {
     mensaje: "¡Hola! Vi su página y me gustaría saber más.", mensajeDe: "¡Hola! Vi su página y me gustaría saber más sobre",
   },
   en: {
-    nav: { servicios: "Services", nosotros: "About us", preguntas: "FAQ", contacto: "Contact", inicio: "Home", todos: "See all services", menu: "Open menu", cerrar: "Close menu", otroIdioma: "Español", saltar: "Skip to content", principal: "Main" },
+    nav: { servicios: "Services", nosotros: "About us", preguntas: "FAQ", contacto: "Contact", inicio: "Home", todos: "See all services", menu: "Open menu", cerrar: "Close menu", otroIdioma: "Español", saltar: "Skip to content", subir: "Back to top", principal: "Main" },
     reservar: "Book", reservarCita: "Book my visit", whatsapp: "Message us on WhatsApp", llamar: "Call", comoLlegar: "Get directions", ver: "See", en: "in Dallas",
     inicio: {
       titulo: ["Health first,", "beauty second"],
