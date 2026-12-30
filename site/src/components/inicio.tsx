@@ -8,7 +8,8 @@ import type { Idioma } from "@/content/tratamientos";
 import { mapa, mayuscula, reservar, whatsapp } from "@/lib/enlaces";
 import { fotos } from "@/lib/fotos";
 import { Foto } from "./foto";
-import { Ayuda, Preguntas, Reviews, Testimonios, Visitanos } from "./piezas";
+import { Ayuda, Preguntas, Testimonios, Visitanos } from "./piezas";
+import { Resenas } from "./resenas";
 
 const cortos: Record<string, Record<Idioma, string>> = {
   "depilacion-laser": { es: "Láser", en: "Laser" },
@@ -147,7 +148,7 @@ export function Inicio({ idioma }: { idioma: Idioma }) {
         </div>
       </section>
 
-      <section className="caja seccion"><Testimonios idioma={idioma} /><Reviews idioma={idioma} /></section>
+      <section className="caja seccion"><Testimonios idioma={idioma} /><Resenas idioma={idioma} /></section>
 
       <section id="preguntas" className="caja grid gap-10 pb-[clamp(56px,8vw,104px)] lg:grid-cols-[1fr_1.7fr] lg:gap-20">
         <div data-a="izq"><h2>{t.inicio.preguntas.h}</h2><div className="mt-8 hidden lg:block"><Ayuda idioma={idioma} titulo={t.inicio.preguntas.ayuda[0]} texto={t.inicio.preguntas.ayuda[1]} /></div></div>

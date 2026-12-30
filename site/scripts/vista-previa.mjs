@@ -89,7 +89,7 @@ addEventListener("click", (e) => {
   if (!e.target.closest("#menu-celular, #sub-servicios") || e.target.closest("a")) cierra();
   const saltar = e.target.closest('a[href="#contenido"]');
   if (saltar) { e.preventDefault(); document.getElementById("contenido").focus(); return; }
-  const copiar = e.target.closest("main button:not([data-pausa])");
+  const copiar = e.target.closest("main button:not([data-pausa], [data-mover])");
   if (copiar) navigator.clipboard.writeText(document.querySelector("main blockquote").textContent).then(() => { copiar.nextElementSibling.textContent = document.documentElement.lang === "es" ? "Copiado" : "Copied"; }, () => {});
 });
 </script>

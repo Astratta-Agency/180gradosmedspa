@@ -9,7 +9,7 @@ type Texto = {
     mosaico: { h: string; decides: [string, string]; idioma: [string, string]; pausa: [string, string]; lugar: [string, string] };
     visita: { h: string; pasos: [string, string][] };
     testimonios: { h: string; p: string; nota: string };
-    reviews: { h: string; de: string; cuantas: string; leer: string; cuentanos: string };
+    reviews: { h: string; de: string; cuantas: string; leer: string; cuentanos: string; nota: string; anterior: string; siguiente: string };
     preguntas: { h: string; items: { p: string; r: string }[]; ayuda: [string, string] };
     lugar: { h: string; direccion: string; horario: string };
     cierre: [string, string];
@@ -41,7 +41,7 @@ export const textos: Record<Idioma, Texto> = {
       mosaico: { h: "Un lugar para sentirte a gusto", decides: ["Tú decides", "Te explicamos opciones, cuidados y precio antes de comenzar."], idioma: ["En tu idioma", "Te atendemos en español e inglés. Usa el que te quede más cómodo."], pausa: ["Tu pausa empieza al llegar", "Siéntate, respira y tómate tu tiempo."], lugar: ["En Campbell Rd", "Suite 108, en el norte de Dallas."] },
       visita: { h: "Así de fácil es empezar", pasos: [["Reserva en línea", "Elige el día y la hora que te queden bien."], ["Conversamos", "Nos cuentas qué buscas y resolvemos tus dudas."], ["Tú decides", "Te explicamos opciones, cuidados y precio antes de comenzar."]] },
       testimonios: { h: "Historias de nuestra gente", p: "Nadie lo cuenta mejor que quien ya vino.", nota: "Cada experiencia es personal. Los resultados pueden variar." },
-      reviews: { h: "Lo que dicen de nosotros en Google", de: "de 5", cuantas: "48 reseñas, al 21 de diciembre de 2026", leer: "Leer las reseñas", cuentanos: "Cuéntanos cómo te fue" },
+      reviews: { h: "Lo que dicen de nosotros en Google", de: "de 5", cuantas: "48 reseñas, al 21 de diciembre de 2026", leer: "Leer las reseñas", cuentanos: "Cuéntanos cómo te fue", nota: "Selección de reseñas públicas de Google, en su idioma original. Cada experiencia es personal.", anterior: "Reseñas anteriores", siguiente: "Más reseñas" },
       preguntas: {
         h: "Resolvamos tus dudas",
         items: [
@@ -82,7 +82,7 @@ export const textos: Record<Idioma, Texto> = {
       mosaico: { h: "A place to feel at ease", decides: ["You decide", "We go over options, aftercare and price before we begin."], idioma: ["In your language", "We speak English and Spanish. Use whichever feels most comfortable."], pausa: ["Your pause starts at the door", "Have a seat, breathe and take your time."], lugar: ["On Campbell Rd", "Suite 108, in North Dallas."] },
       visita: { h: "Getting started is easy", pasos: [["Book online", "Pick a day and time that work for you."], ["Let's talk", "Tell us what you're hoping for and ask us anything."], ["You decide", "We go over options, aftercare and price before we begin."]] },
       testimonios: { h: "Stories from our people", p: "Nobody tells it better than someone who's been here.", nota: "Every experience is personal. Results may vary." },
-      reviews: { h: "What people say about us on Google", de: "out of 5", cuantas: "48 reviews as of December 21, 2026", leer: "Read the reviews", cuentanos: "Tell us how it went" },
+      reviews: { h: "What people say about us on Google", de: "out of 5", cuantas: "48 reviews as of December 21, 2026", leer: "Read the reviews", cuentanos: "Tell us how it went", nota: "A selection of public Google reviews, in their original language. Every experience is personal.", anterior: "Previous reviews", siguiente: "More reviews" },
       preguntas: {
         h: "Let's clear things up",
         items: [

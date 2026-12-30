@@ -658,6 +658,7 @@ These are starting prices in US dollars. The final price depends on the service 
 - **Movimiento:** suave, de 0.25 s. Se apaga si la persona lo prefiere así en su equipo.
 - **Contraste:** el dorado nunca va en texto pequeño sobre fondo claro. El logo dorado se oscurece un poco para leerse sobre arena.
 - **Testimonios:** tarjetas crema con comillas doradas. Sin carrusel automático.
+- **Reseñas de Google (inicio):** tarjetas blancas con flechas y foto con la calificación sobre vidrio, como Dermato. Texto literal en `content/resenas.ts`, con nombre público, mes y aviso de que es una selección.
 - **Reviews:** foto del spa con overlay claro y una tarjeta de vidrio con la calificación grande en bronce.
 - **Preguntas:** líneas finas y texto amplio. Una respuesta se abre con un toque.
 
