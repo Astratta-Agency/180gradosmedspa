@@ -381,7 +381,7 @@ Preguntas:
 - **Servicios:** "Todo lo que hacemos, explicado fácil." / "Elige por dónde empezar. Si quieres ver cada opción y precio, pasa a nuestro menú de reservas."
 - **Equipo:** "Hola, somos tu equipo." / "Nos gusta escuchar primero y explicar bien después."
 - **Alejandra Torrealba**, dueña y esteticista principal: "Alejandra cree que cuidarse empieza por sentirse escuchada. Le gusta explicar cada paso y resolver tus dudas sin prisa." ⚠ que lo apruebe
-- **Kenamii Larez**, esteticista licenciada (solo en Nosotros; se quita desde `site/src/content/colaboradora.ts`): "Kenamii recibe a cada persona con calma y atención a los detalles. Su meta es que te sientas a gusto desde el primer minuto." ⚠ que lo apruebe
+- **Kenamii Larez**, esteticista licenciada y técnico en láser (solo en Nosotros; se quita desde `site/src/content/colaboradora.ts`): "Kenamii recibe a cada persona con calma y atención a los detalles. Su meta es que te sientas a gusto desde el primer minuto." ⚠ que lo apruebe
 - **Contacto:** "¿Hablamos?" / "Escríbenos, llámanos o ven a visitarnos."
 - **WhatsApp, mensaje inicial:** "¡Hola! Vi su página y me gustaría saber más sobre [tratamiento]."
 - **Error:** "Esta página se tomó un descanso." / [Volver al inicio]
@@ -564,7 +564,7 @@ Mismo tono cálido. Es una adaptación, no una traducción literal.
 - **Services:** "Everything we do, made simple." / "Pick a place to start. For every option and price, head to our booking menu."
 - **Team:** "Hi, we're your team." / "We like to listen first and explain things well."
 - **Alejandra Torrealba**, Owner and Lead Esthetician: "Alejandra believes self-care starts with feeling heard, and enjoys explaining each step without rushing."
-- **Kenamii Larez**, Licensed Esthetician: "Kenamii welcomes everyone with calm and an eye for detail. The goal: that you feel at ease from the first minute."
+- **Kenamii Larez**, Licensed Esthetician and Laser Technician: "Kenamii welcomes everyone with calm and an eye for detail. The goal: that you feel at ease from the first minute."
 - **Contact:** "Let's talk." / "Message us, call us or come see us."
 - **WhatsApp message:** "Hi! I saw your website and I'd like to know more about [treatment]."
 - **Error:** "This page is taking a break." / [Back to home]
