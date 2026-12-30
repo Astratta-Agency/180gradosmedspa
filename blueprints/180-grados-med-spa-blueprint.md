@@ -1,6 +1,6 @@
 # 180° Med Spa · Blueprint del sitio web
 
-Versión 5 · 30 de diciembre de 2026 · **Aprobado y construido en `site/`. Sin publicar.**
+Versión 5 · 30 de diciembre de 2026 · **Diseño aprobado el 30 de diciembre de 2026. Construido en `site/`. Sin publicar.**
 
 **Cambios de esta versión**
 
@@ -874,4 +874,4 @@ Si algo falla, se vuelve a la versión anterior desde Vercel.
 - [ ] Acceso al dominio nuevo y al anterior, `180beautymedspa.com`
 - [ ] Aprobación del plan de Vercel
 
-**Estado:** construido en `site/`, 12 páginas por idioma. Cambios pedidos tras la primera vista previa: hero claro con la foto de Alejandra y una clienta, rueda de tratamientos centrada que gira a 4.5° por segundo, barra de navegación fija y animaciones al bajar como en Dermato. Falta: aprobar la vista previa, confirmar los datos marcados con ⚠, conectar la medición sin cookies y publicar.
+**Estado:** construido en `site/`, 12 páginas por idioma. Cambios pedidos tras la primera vista previa: hero claro con la foto de Alejandra y una clienta, rueda de tratamientos centrada que gira a 4.5° por segundo, barra de navegación fija y animaciones al bajar como en Dermato. Falta: confirmar los datos marcados con ⚠, conectar la medición sin cookies y publicar.
