@@ -21,7 +21,7 @@ export function Servicios({ idioma }: { idioma: Idioma }) {
       <ul className="caja grid gap-4 md:grid-cols-6">
         {publicados.map((x, i) => (
           <li key={x.id} data-a={i % 2 ? "der" : "izq"} className={`group relative flex flex-col overflow-hidden rounded-[32px] border border-borde bg-white md:col-span-3 ${[0, 3, 4].includes(i) ? "lg:col-span-4 lg:min-h-[420px] lg:flex-row" : "lg:col-span-2"}`}>
-            <div className={`relative h-72 ${[0, 3, 4].includes(i) ? "lg:h-auto lg:w-[54%]" : ""}`}><Foto id={x.foto} idioma={idioma} sizes="(min-width: 1024px) 780px, (min-width: 768px) 50vw, 94vw" /></div>
+            <div className={`relative h-72 ${[0, 3, 4].includes(i) ? "lg:h-auto lg:w-[54%]" : ""}`}><Foto tarjeta id={x.foto} idioma={idioma} sizes="(min-width: 1024px) 780px, (min-width: 768px) 50vw, 94vw" /></div>
             <div className={`flex flex-1 flex-col p-7 ${[0, 3, 4].includes(i) ? "lg:justify-center" : ""}`}>
               <h2 className="!text-3xl"><Link href={x.ruta[idioma]} className="after:absolute after:inset-0 after:rounded-[32px] group-hover:text-bronce">{x[idioma].nombre}</Link></h2>
               <p className="mt-2 text-suave">{x[idioma].frase}</p>

@@ -97,7 +97,7 @@ export function Inicio({ idioma }: { idioma: Idioma }) {
                 <p className="col-span-2 lg:col-span-1"><span className="text-suave">{x[idioma].frase}</span><br /><span className="font-medium">{mayuscula(x[idioma].precio)}</span></p>
               </summary>
               <div className="grid gap-6 px-6 pb-8 lg:grid-cols-2 lg:px-10 lg:pb-10">
-                <div className="relative h-64 overflow-hidden rounded-3xl lg:h-96"><Foto id={x.foto} idioma={idioma} sizes="(min-width: 1024px) 540px, 90vw" /></div>
+                <div className="relative h-64 overflow-hidden rounded-3xl lg:h-96"><Foto tarjeta id={x.foto} idioma={idioma} sizes="(min-width: 1024px) 540px, 90vw" /></div>
                 <div className="flex flex-col justify-center">
                   <p>{mayuscula(x[idioma].queEs)}</p>
                   <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2"><a href={reservar(x.id)} className="boton oro">{t.reservar}</a><Link href={x.ruta[idioma]} className="enlace">{t.ver} {x[idioma].nombre.toLowerCase()}</Link></div>

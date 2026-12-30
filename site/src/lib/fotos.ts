@@ -1,5 +1,10 @@
 import type { StaticImageData } from "next/image";
 import type { Idioma } from "@/content/tratamientos";
+import facialAlta from "@/fotos/facial-alta-frecuencia.webp";
+import laser from "@/fotos/laser.webp";
+import consultaPeso from "@/fotos/consulta-peso.webp";
+import consultaRellenos from "@/fotos/consulta-rellenos.webp";
+import consultaToxina from "@/fotos/consulta-toxina.webp";
 import alejandra from "@/fotos/alejandra-torrealba.webp";
 import cabina from "@/fotos/cabina.webp";
 import facial from "@/fotos/cuidado-facial.webp";
@@ -9,7 +14,7 @@ import pedicure from "@/fotos/pedicure-clinico.webp";
 import portada from "@/fotos/portada.webp";
 import cafe from "@/fotos/rincon-cafe.webp";
 
-type Foto = { src: StaticImageData; alt: Record<Idioma, string>; pos: string };
+type Foto = { src: StaticImageData; alt: Record<Idioma, string>; pos: string; posTarjeta?: string };
 
 export const fotos: Record<string, Foto> = {
   portada: { src: portada, pos: "15% 40%", alt: { es: "Alejandra marca la frente de una clienta con un lápiz mientras ella se mira en un espejo, en 180° Med Spa", en: "Alejandra marks a client's forehead with a pencil while she looks in a mirror at 180° Med Spa" } },
@@ -20,4 +25,9 @@ export const fotos: Record<string, Foto> = {
   pasillo: { src: pasillo, pos: "50% 32%", alt: { es: "Pasillo y sala de espera de 180° Med Spa", en: "Hallway and waiting area at 180° Med Spa" } },
   "pedicure-clinico": { src: pedicure, pos: "50% 45%", alt: { es: "Alejandra sonríe mientras cuida el pie de una persona durante un pedicure clínico", en: "Alejandra smiling while caring for a client's foot during a clinical pedicure" } },
   "cuidado-facial": { src: facial, pos: "50% 45%", alt: { es: "Clienta relajada durante un facial con Alejandra", en: "Client relaxing during a facial with Alejandra" } },
+  "facial-alta-frecuencia": { src: facialAlta, pos: "50% 42%", posTarjeta: "50% 80%", alt: { es: "Esteticista de 180° Med Spa pasa un aparato con punta de vidrio por la mejilla de una clienta durante un facial", en: "Esthetician at 180° Med Spa passing a glass-tipped device over a client's cheek during a facial" } },
+  laser: { src: laser, pos: "50% 23%", posTarjeta: "50% 88%", alt: { es: "Especialista de 180° Med Spa usa un equipo láser; ella y la clienta llevan protección en los ojos", en: "180° Med Spa specialist using a laser device; both she and the client wear eye protection" } },
+  "consulta-toxina": { src: consultaToxina, pos: "50% 70%", posTarjeta: "50% 38%", alt: { es: "Consulta en 180° Med Spa: una especialista explica los músculos del rostro con un modelo anatómico", en: "Consultation at 180° Med Spa: a specialist explains the facial muscles with an anatomical model" } },
+  "consulta-rellenos": { src: consultaRellenos, pos: "70% 50%", alt: { es: "Una especialista señala el pómulo de una clienta con un lápiz mientras ella se mira en un espejo", en: "A specialist points to a client's cheek with a pencil while she looks in a mirror" } },
+  "consulta-peso": { src: consultaPeso, pos: "50% 28%", posTarjeta: "50% 20%", alt: { es: "Especialista de 180° Med Spa toma notas mientras conversa con una clienta", en: "180° Med Spa specialist taking notes while talking with a client" } },
 };
