@@ -4,7 +4,7 @@ type Texto = {
   nav: { servicios: string; equipo: string; preguntas: string; contacto: string; inicio: string; todos: string; menu: string; cerrar: string; otroIdioma: string; saltar: string; principal: string };
   reservar: string; reservarCita: string; whatsapp: string; llamar: string; comoLlegar: string; ver: string; en: string;
   inicio: {
-    titulo: [string, string]; sub: string; bienvenida: string; calificacion: string;
+    titulo: [string, string]; sub: string; explorar: string; pausar: string; bienvenida: string; calificacion: string;
     trat: { h: string; p: string }; equipo: { h: string; p: string; cta: string };
     mosaico: { h: string; decides: [string, string]; idioma: [string, string]; pausa: [string, string]; lugar: [string, string] };
     visita: { h: string; pasos: [string, string][] };
@@ -32,6 +32,8 @@ export const textos: Record<Idioma, Texto> = {
     inicio: {
       titulo: ["Salud primero,", "belleza después"],
       sub: "Ven como eres. Te escuchamos, te explicamos todo con calma y elegimos juntos lo que va contigo.",
+    explorar: "Explora los tratamientos",
+    pausar: "Pausar la animación",
       bienvenida: "180° Med Spa es un med spa en el norte de Dallas donde te atendemos en español e inglés. Aquí encuentras pedicure clínico, faciales, depilación láser, toxina, rellenos y control de peso.",
       calificacion: "en Google, con 48 reseñas",
       trat: { h: "¿Qué te gustaría cuidar hoy?", p: "Si no lo tienes claro, no pasa nada. Cuéntanos y te orientamos." },
@@ -71,6 +73,8 @@ export const textos: Record<Idioma, Texto> = {
     inicio: {
       titulo: ["Health first,", "beauty second"],
       sub: "Come as you are. We'll listen, walk you through everything and find what feels right for you, together.",
+    explorar: "Explore our treatments",
+    pausar: "Pause the animation",
       bienvenida: "180° Med Spa is a med spa in North Dallas where we care for you in English and Spanish. You'll find clinical pedicures, facials, laser hair removal, wrinkle relaxers, dermal fillers and weight management.",
       calificacion: "on Google, from 48 reviews",
       trat: { h: "What would you like to take care of today?", p: "Not sure yet? That's okay. Tell us what's on your mind and we'll point you in the right direction." },

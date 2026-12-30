@@ -21,21 +21,21 @@ export function Tratamiento({ t: x, idioma }: { t: T; idioma: Idioma }) {
               <li aria-current="page">{c.nombre}</li>
             </ol>
           </nav>
-          <h1 className="mt-4">{c.nombre} {t.en}</h1>
+          <h1 className="entra mt-4">{c.nombre} {t.en}</h1>
           <p className="mt-5 max-w-[36ch] font-serif text-2xl leading-snug text-bronce">{c.frase}</p>
           <p className="mt-5 text-lg font-medium">{mayuscula(c.precio)}</p>
           <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-2"><a href={reservar(x.id)} className="boton oro">{t.reservarCita}</a><a href={whatsapp(idioma, c.nombre)} className="enlace">{t.whatsapp}</a></div>
         </div>
-        <div className="relative h-[340px] overflow-hidden rounded-[200px_200px_32px_32px] lg:h-[560px]"><Foto id={x.foto} idioma={idioma} principal sizes="(min-width: 1024px) 560px, 92vw" /></div>
+        <div className="entra relative h-[400px] overflow-hidden rounded-[200px_200px_32px_32px] lg:h-[560px]"><Foto id={x.foto} idioma={idioma} principal sizes="(min-width: 1024px) 560px, 92vw" /></div>
       </section>
 
       <section className="bg-crema">
         <div className="caja seccion grid gap-10 lg:grid-cols-[1.5fr_1fr] lg:gap-20">
           <div className="grid gap-10">
-            <div><h2>{t.trat.queEs}</h2><p className="mt-4 max-w-[60ch] text-lg">{mayuscula(c.queEs)}</p></div>
-            <div><h2>{t.trat.paraQuien}</h2><p className="mt-4 max-w-[60ch] text-lg">{mayuscula(c.paraQuien)}</p></div>
+            <div data-a="sube"><h2>{t.trat.queEs}</h2><p className="mt-4 max-w-[60ch] text-lg">{mayuscula(c.queEs)}</p></div>
+            <div data-a="sube"><h2>{t.trat.paraQuien}</h2><p className="mt-4 max-w-[60ch] text-lg">{mayuscula(c.paraQuien)}</p></div>
           </div>
-          <dl className="self-start rounded-[32px] bg-negro p-8 text-hueso">
+          <dl data-a="der" className="self-start rounded-[32px] bg-negro p-8 text-hueso">
             <div><dt className="text-humo">{t.trat.precio}</dt><dd className="mt-1 text-lg">{mayuscula(c.precio)}</dd></div>
             {c.opciones && <div className="mt-6"><dt className="text-humo">{t.trat.opciones}</dt><dd className="mt-1">{c.opciones.replace(/\.$/, "").split(" · ").map((o) => <span key={o} className="block">{mayuscula(o)}</span>)}</dd></div>}
             <div className="mt-6"><dt className="text-humo">{t.trat.idiomas}</dt><dd className="mt-1">{t.trat.idiomasV}</dd></div>
@@ -45,13 +45,13 @@ export function Tratamiento({ t: x, idioma }: { t: T; idioma: Idioma }) {
       </section>
 
       <section className="caja seccion grid gap-12 lg:grid-cols-2 lg:gap-20">
-        <div><h2>{t.trat.cita}</h2><p className="mt-4 max-w-[56ch]">{mayuscula(c.cita)}</p></div>
-        <div><h2>{t.trat.cuidados}</h2><p className="mt-4 max-w-[56ch]">{mayuscula(c.cuidados)}</p><p className="mt-5 max-w-[56ch] text-sm text-suave">{t.trat.nota}</p></div>
+        <div data-a="sube"><h2>{t.trat.cita}</h2><p className="mt-4 max-w-[56ch]">{mayuscula(c.cita)}</p></div>
+        <div data-a="sube"><h2>{t.trat.cuidados}</h2><p className="mt-4 max-w-[56ch]">{mayuscula(c.cuidados)}</p><p className="mt-5 max-w-[56ch] text-sm text-suave">{t.trat.nota}</p></div>
       </section>
 
       {x.id === "faciales" && (
         <section className="caja pb-[clamp(56px,8vw,104px)]">
-          <div className="grid items-center gap-8 rounded-[32px] border border-borde p-5 sm:grid-cols-[220px_1fr] sm:gap-12">
+          <div data-a="sube" className="grid items-center gap-8 rounded-[32px] border border-borde p-5 sm:grid-cols-[220px_1fr] sm:gap-12">
             <div className="relative h-72 overflow-hidden rounded-3xl sm:h-64"><Foto id="alejandra-torrealba" idioma={idioma} sizes="(min-width: 640px) 220px, 90vw" /></div>
             <div className="px-2 pb-3 sm:px-0"><h2>{t.trat.quien}</h2><h3 className="mt-4">Alejandra Torrealba</h3><p className="text-bronce">{t.equipo.cargo}</p><p className="mt-2 max-w-[56ch]">{t.equipo.alejandra}</p></div>
           </div>
@@ -59,7 +59,7 @@ export function Tratamiento({ t: x, idioma }: { t: T; idioma: Idioma }) {
       )}
 
       <section className="caja grid gap-10 pb-[clamp(56px,8vw,104px)] lg:grid-cols-[1fr_1.7fr] lg:gap-20">
-        <div><h2>{t.trat.preguntas}</h2></div>
+        <div data-a="sube"><h2>{t.trat.preguntas}</h2></div>
         <Preguntas items={c.preguntas} />
       </section>
 

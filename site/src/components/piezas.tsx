@@ -6,7 +6,7 @@ import { llamar, mapa, whatsapp } from "@/lib/enlaces";
 
 export function Preguntas({ items }: { items: { p: string; r: string }[] }) {
   return (
-    <div className="border-t border-borde">
+    <div data-a="sube" className="border-t border-borde">
       {items.map((q) => (
         <details key={q.p} className="border-b border-borde">
           <summary className="flex items-center justify-between gap-6 py-5">
@@ -48,7 +48,7 @@ export function Visitanos({ idioma }: { idioma: Idioma }) {
 export function Reviews({ idioma }: { idioma: Idioma }) {
   const r = textos[idioma].inicio.reviews;
   return (
-    <div className="oscuro grid items-center gap-8 rounded-[32px] bg-negro px-6 py-10 text-hueso sm:px-12 sm:py-14 lg:grid-cols-[auto_1fr_auto] lg:gap-14">
+    <div data-a="sube" className="oscuro grid items-center gap-8 rounded-[32px] bg-negro px-6 py-10 text-hueso sm:px-12 sm:py-14 lg:grid-cols-[auto_1fr_auto] lg:gap-14">
       <p className="flex items-baseline gap-3"><span className="font-serif text-[clamp(5rem,11vw,8.5rem)] leading-[0.9] text-champagne">{negocio.google.calificacion}</span> {r.de}</p>
       <div><h2>{r.h}</h2><p className="mt-3 text-humo">{r.cuantas}</p></div>
       <div className="flex flex-wrap gap-3 lg:flex-col">
@@ -76,7 +76,7 @@ export function Testimonios({ idioma, tratamiento }: { idioma: Idioma; tratamien
 
 export function Ayuda({ idioma, titulo, texto, nombre }: { idioma: Idioma; titulo: string; texto: string; nombre?: string }) {
   return (
-    <div className="rounded-[4px_28px_28px_28px] bg-arena p-8">
+    <div data-a="sube" className="rounded-[4px_28px_28px_28px] bg-arena p-8">
       <h3>{titulo}</h3><p className="mt-2">{texto}</p>
       <a href={whatsapp(idioma, nombre)} className="boton linea mt-6">{textos[idioma].whatsapp}</a>
     </div>

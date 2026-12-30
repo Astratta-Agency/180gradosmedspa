@@ -1,6 +1,6 @@
 // Arma una copia del sitio para revisarla en privado, sin publicarlo.
 // Uso: con el sitio corriendo, node scripts/vista-previa.mjs http://localhost:3000 carpeta-de-salida
-import { mkdir, writeFile } from "node:fs/promises";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
 
 const [base, salida] = process.argv.slice(2);
 const baja = async (u) => {
@@ -25,6 +25,7 @@ const guarda = async (url, archivo) => {
 const mapa = await (await baja("/sitemap.xml")).text();
 const rutas = [...new Set([...mapa.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => new URL(m[1]).pathname))];
 const paginas = {};
+const animar = (await readFile(new URL("../src/lib/animar.js", import.meta.url), "utf8")).replace("export ", "");
 let css = "";
 let clases = "";
 
@@ -47,6 +48,7 @@ for (const ruta of rutas) {
     if (Number(url.searchParams.get("w")) > 1200) url.searchParams.set("w", "1200");
     cuerpo = cuerpo.replaceAll(todo, `src="${await guarda(url.pathname + url.search, `${original.split("/").pop().split(".")[0]}-${url.searchParams.get("w")}.webp`)}"`);
   }
+  cuerpo = cuerpo.replace(/href="#(?!contenido)([^"]+)"/g, (_, x) => `href="${nombre(ruta)}--${x}"`);
   cuerpo = cuerpo.replace(/href="(\/[^"]*)"/g, (_, r) => `href="${nombre(r)}"`);
   paginas[nombre(ruta).slice(1)] = { lang: ruta === "/en" || ruta.startsWith("/en/") ? "en" : "es", cuerpo };
 }
@@ -65,14 +67,16 @@ await writeFile(`${salida}/index.html`, `<!DOCTYPE html>
 <body>
 <div id="sitio">${paginas.es.cuerpo}</div>
 <script>
+${animar.replaceAll("\\", "\\\\")}
 const sitio = document.getElementById("sitio");
 const paginas = fetch("paginas.json").then((r) => r.json());
 let actual = "es";
+let limpiar = animar();
 async function ver() {
   const [id, ancla] = (location.hash.slice(1) || "es").split("--");
   const p = (await paginas)[id];
   if (!p) return;
-  if (id !== actual) { sitio.innerHTML = p.cuerpo; document.documentElement.lang = p.lang; actual = id; scrollTo(0, 0); }
+  if (id !== actual) { limpiar(); sitio.innerHTML = p.cuerpo; document.documentElement.lang = p.lang; actual = id; scrollTo(0, 0); limpiar = animar(); }
   if (ancla) document.getElementById(ancla)?.scrollIntoView();
 }
 addEventListener("hashchange", ver);
@@ -85,7 +89,7 @@ addEventListener("click", (e) => {
   if (!e.target.closest("#menu-celular, #sub-servicios") || e.target.closest("a")) cierra();
   const saltar = e.target.closest('a[href="#contenido"]');
   if (saltar) { e.preventDefault(); document.getElementById("contenido").focus(); return; }
-  const copiar = e.target.closest("main button");
+  const copiar = e.target.closest("main button:not([data-pausa])");
   if (copiar) navigator.clipboard.writeText(document.querySelector("main blockquote").textContent).then(() => { copiar.nextElementSibling.textContent = document.documentElement.lang === "es" ? "Copiado" : "Copied"; }, () => {});
 });
 </script>

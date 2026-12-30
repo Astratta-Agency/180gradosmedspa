@@ -6,6 +6,7 @@ import { textos } from "@/content/textos";
 import type { Idioma } from "@/content/tratamientos";
 import { aJson, datosNegocio } from "@/lib/datos-google";
 import { llamar, mapa, reservar, whatsapp } from "@/lib/enlaces";
+import { Animaciones } from "./animaciones";
 import { Encabezado } from "./encabezado";
 
 const redes = ["Instagram", "TikTok", "Facebook"];
@@ -34,12 +35,13 @@ export function Marco({ id, idioma, datos = [], children }: { id: string; idioma
       <a href="#contenido" className="boton oro absolute left-4 top-3 z-50 -translate-y-24 focus:translate-y-0">{t.nav.saltar}</a>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: aJson([datosNegocio, ...datos]) }} />
       <Encabezado inicio={inicio} reservar={{ texto: t.reservar, href: reservar(id) }} otro={{ texto: t.nav.otroIdioma, href: pagina.ruta[otro], lang: otro }} servicios={[...servicios, { texto: t.nav.todos, href: ruta("servicios", idioma) }]} enlaces={enlaces} t={t.nav} />
-      <main id="contenido" tabIndex={-1} className="outline-none">{children}</main>
+      <Animaciones key={`${idioma}-${id}`} />
+      <main id="contenido" tabIndex={-1} className="overflow-x-clip outline-none">{children}</main>
 
       <footer className="oscuro bg-negro pb-28 text-hueso lg:pb-0">
         {id !== "for-ai" && id !== "privacidad" && (
           <div className="caja flex flex-col gap-8 py-16 lg:flex-row lg:items-end lg:justify-between lg:py-24">
-            <div>
+            <div data-a="sube">
               <h2 className="max-w-[14ch] !text-[clamp(2.3rem,5vw,4rem)] text-champagne">{t.inicio.cierre[0]}</h2>
               <p className="mt-4">{t.inicio.cierre[1]}</p>
             </div>

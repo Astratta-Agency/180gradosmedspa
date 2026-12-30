@@ -41,7 +41,7 @@ export function Encabezado({ inicio, reservar, otro, servicios, enlaces, t }: Pr
   const cerrar = () => { setSub(false); setMenu(false); };
 
   return (
-    <header className="oscuro relative z-30 bg-negro text-hueso">
+    <header className="oscuro sticky top-0 z-30 bg-negro text-hueso">
       <div className="caja flex min-h-[76px] items-center justify-between gap-4 lg:grid lg:min-h-[92px] lg:grid-cols-[1fr_auto_1fr]">
         <nav aria-label={t.principal} className="hidden items-center gap-5 lg:flex xl:gap-7">
           <div ref={caja} className="relative">
