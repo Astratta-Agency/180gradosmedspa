@@ -1,18 +1,18 @@
 import type { StaticImageData } from "next/image";
 import type { Idioma } from "@/content/tratamientos";
-import facialAlta from "@/fotos/facial-alta-frecuencia.webp";
-import laser from "@/fotos/laser.webp";
-import consultaPeso from "@/fotos/consulta-peso.webp";
-import consultaRellenos from "@/fotos/consulta-rellenos.webp";
-import consultaToxina from "@/fotos/consulta-toxina.webp";
-import alejandra from "@/fotos/alejandra-torrealba.webp";
-import cabina from "@/fotos/cabina.webp";
-import facial from "@/fotos/cuidado-facial.webp";
-import letrero from "@/fotos/letrero-recepcion.webp";
-import pasillo from "@/fotos/pasillo.webp";
-import pedicure from "@/fotos/pedicure-clinico.webp";
-import portada from "@/fotos/portada.webp";
-import cafe from "@/fotos/rincon-cafe.webp";
+import facialAlta from "@/fotos/facial-alta-frecuencia-dallas.webp";
+import laser from "@/fotos/depilacion-laser-dallas.webp";
+import consultaPeso from "@/fotos/control-de-peso-consulta-dallas.webp";
+import consultaRellenos from "@/fotos/rellenos-faciales-consulta-dallas.webp";
+import consultaToxina from "@/fotos/toxina-botulinica-consulta-dallas.webp";
+import alejandra from "@/fotos/alejandra-torrealba-esteticista-dallas.webp";
+import cabina from "@/fotos/cabina-med-spa-dallas.webp";
+import facial from "@/fotos/facial-med-spa-dallas.webp";
+import letrero from "@/fotos/recepcion-180-med-spa-dallas.webp";
+import pasillo from "@/fotos/sala-de-espera-med-spa-dallas.webp";
+import pedicure from "@/fotos/pedicure-clinico-dallas.webp";
+import portada from "@/fotos/med-spa-dallas-consulta.webp";
+import cafe from "@/fotos/rincon-cafe-med-spa-dallas.webp";
 
 type Foto = { src: StaticImageData; alt: Record<Idioma, string>; pos: string; posTarjeta?: string };
 
