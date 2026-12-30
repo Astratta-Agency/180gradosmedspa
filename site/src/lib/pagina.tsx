@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { Inicio } from "@/components/inicio";
 import { Marco } from "@/components/marco";
 import { Nosotros } from "@/components/nosotros";
-import { Contacto, Privacidad, Servicios } from "@/components/paginas";
+import { Contacto, Privacidad, Servicios, Terminos } from "@/components/paginas";
 import { ParaIa } from "@/components/para-ia";
 import { Tratamiento } from "@/components/tratamiento";
 import { negocio } from "@/content/negocio";
@@ -15,7 +15,7 @@ import { datosNosotros, datosPreguntas, datosTratamiento } from "./datos-google"
 type Params = { params: Promise<{ ruta?: string[] }> };
 
 const base = { es: "", en: "/en" };
-const simples: Record<string, (p: { idioma: Idioma }) => React.ReactNode> = { inicio: Inicio, servicios: Servicios, nosotros: Nosotros, contacto: Contacto, privacidad: Privacidad, "for-ai": ParaIa };
+const simples: Record<string, (p: { idioma: Idioma }) => React.ReactNode> = { inicio: Inicio, servicios: Servicios, nosotros: Nosotros, contacto: Contacto, privacidad: Privacidad, terminos: Terminos, "for-ai": ParaIa };
 
 // Las mismas páginas se generan en español y en inglés a partir de content/paginas.ts.
 export function crearPagina(idioma: Idioma) {

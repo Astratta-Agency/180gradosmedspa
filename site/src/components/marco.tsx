@@ -34,7 +34,7 @@ export function Marco({ id, idioma, datos = [], children }: { id: string; idioma
     { texto: t.nav.preguntas, href: `${inicio}#preguntas` },
     { texto: t.nav.contacto, href: ruta("contacto", idioma) },
   ];
-  const conCierre = id !== "for-ai" && id !== "privacidad";
+  const conCierre = !["for-ai", "privacidad", "terminos"].includes(id);
   const contacto: [NombreIcono, string, ReactNode][] = [
     ["lugar", mapa, <><span className="whitespace-nowrap">{negocio.calle}</span><br />{negocio.ciudad}, {negocio.estado} {negocio.cp}</>],
     ["telefono", llamar, negocio.telefono],
@@ -90,6 +90,7 @@ export function Marco({ id, idioma, datos = [], children }: { id: string; idioma
             <ul className="mt-2">
               {enlaces.map((e) => <li key={e.href}><Link href={e.href} className={linkPie}>{e.texto}</Link></li>)}
               <li><Link href={ruta("privacidad", idioma)} className={linkPie}>{t.pie.privacidad}</Link></li>
+              <li><Link href={ruta("terminos", idioma)} className={linkPie}>{t.pie.terminos}</Link></li>
               <li><Link href={ruta("for-ai", idioma)} className={linkPie}>{t.pie.ia}</Link></li>
             </ul>
           </nav>

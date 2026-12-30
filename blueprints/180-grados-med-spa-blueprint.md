@@ -32,7 +32,7 @@ La marca ⚠ señala algo que el spa debe confirmar antes de publicar.
 
 **Incluye**
 
-- 12 páginas por idioma: Inicio, Servicios, seis tratamientos, Nosotros, Contacto, Privacidad y Para asistentes de IA. También una página de error.
+- 13 páginas por idioma: Inicio, Servicios, seis tratamientos, Nosotros, Contacto, Privacidad, Términos y Para asistentes de IA. También una página de error.
 - Testimonios, preguntas frecuentes y reviews.
 - Botones de reserva, WhatsApp, llamada y mapa.
 
@@ -130,6 +130,7 @@ La página `/for-ai`, el archivo `llms.txt`, los datos para Google y el pie leen
 | Nosotros | `/nosotros` | `/en/about` |
 | Contacto | `/contacto` | `/en/contact` |
 | Privacidad | `/privacidad` | `/en/privacy` |
+| Términos y condiciones | `/terminos-y-condiciones` | `/en/terms` |
 | **Para asistentes de IA** | `/for-ai` | `/en/for-ai` |
 | Error | `/404` | la misma, en ambos idiomas |
 
@@ -199,7 +200,7 @@ En celular, **Reservar** queda siempre abajo y lleva al servicio que la persona 
 - **Servicios:** seis tarjetas, enlace al menú completo en GlossGenius y ayuda por WhatsApp.
 - **Nosotros** (antes Equipo): presentación con cinta de fotos, quiénes somos, Alejandra como figura principal, tarjeta de Kenamii, cifras reales, cómo te cuidamos, el espacio, tratamientos, preguntas y visita. `/equipo` y `/en/team` redirigen aquí.
 - **Contacto:** botones, dirección, horario, mapa y redes.
-- **Privacidad:** qué se mide y qué no se recoge.
+- **Privacidad y Términos:** textos vigentes en `site/src/content/legal.ts`; reemplazan los de las secciones 8 y 9. Cancelación según GlossGenius: 72 horas, cargo del 60 %. El sitio hoy no mide visitas; si se agrega medición, cambiar la política antes.
 - **Para asistentes de IA:** ficha del spa, cuándo recomendarnos y cuándo no, tratamientos, cómo ayudar a reservar y un mensaje para copiar. Vista previa en `blueprints/vistas/for-ai.html`.
 
 ### Las tres secciones nuevas

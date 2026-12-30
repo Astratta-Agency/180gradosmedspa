@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { legal } from "@/content/legal";
+import { negocio } from "@/content/negocio";
 import { publicados } from "@/content/paginas";
 import { textos } from "@/content/textos";
 import type { Idioma } from "@/content/tratamientos";
@@ -50,7 +52,20 @@ export function Contacto({ idioma }: { idioma: Idioma }) {
   );
 }
 
-export function Privacidad({ idioma }: { idioma: Idioma }) {
-  const p = textos[idioma].privacidad;
-  return <><Titular h={p.h} /><div className="caja grid gap-10 pb-24">{p.bloques.map(([h, b]) => <section key={h} className="max-w-[62ch]"><h2 className="!text-3xl">{h}</h2><p className="mt-3 text-lg">{b}</p></section>)}</div></>;
+function Legal({ id, idioma }: { id: keyof typeof legal; idioma: Idioma }) {
+  const c = legal[id][idioma];
+  const fecha = new Intl.DateTimeFormat(idioma === "es" ? "es-US" : "en-US", { dateStyle: "long", timeZone: "UTC" }).format(new Date(negocio.revisado));
+  return (
+    <>
+      <Titular h={c.h} p={c.p} />
+      <div className="caja pb-24">
+        <p className="text-suave">{textos[idioma].actualizado} <time dateTime={negocio.revisado}>{fecha}</time></p>
+        <div className="mt-10 grid gap-10">{c.bloques.map(([h, parrafos]) => <section key={h} className="max-w-[62ch]"><h2 className="!text-2xl">{h}</h2>{parrafos.map((x) => <p key={x} className="mt-3">{x}</p>)}</section>)}</div>
+        <div className="mt-12 flex flex-wrap gap-3"><a href={whatsapp(idioma)} className="boton oro">{textos[idioma].whatsapp}</a><a href={llamar} className="boton linea">{negocio.telefono}</a></div>
+      </div>
+    </>
+  );
 }
+
+export const Privacidad = ({ idioma }: { idioma: Idioma }) => <Legal id="privacidad" idioma={idioma} />;
+export const Terminos = ({ idioma }: { idioma: Idioma }) => <Legal id="terminos" idioma={idioma} />;
