@@ -12,7 +12,7 @@ type Nosotros = {
   visita: { h: string; p: string };
 };
 
-// Solo datos confirmados por el spa. Los años y los casos se confirmaron el 30 de diciembre de 2026: revisarlos cada año.
+// Solo datos confirmados por el spa. Apertura, experiencia y casos se confirmaron el 30 de diciembre de 2026.
 export const nosotros: Record<Idioma, Nosotros> = {
   es: {
     h: "El med spa en Dallas donde primero te escuchamos",
@@ -23,7 +23,7 @@ export const nosotros: Record<Idioma, Nosotros> = {
       parrafos: [
         "Esa frase guía todo lo que hacemos. Antes de hablar de un tratamiento, queremos saber cómo estás, qué te preocupa y qué te gustaría lograr.",
         "En 180° Med Spa reunimos en un solo lugar cuidados estéticos como faciales, depilación láser y pedicure clínico, y tratamientos que empiezan con una evaluación médica, como toxina botulínica, rellenos y control de peso.",
-        "Llevamos 3 años abiertos en Dallas y hemos atendido más de 100 casos. Alejandra suma más de 20 años de experiencia.",
+        "Abrimos en Dallas en julio de 2023 y ya hemos atendido más de 100 casos. Alejandra suma más de 20 años de experiencia.",
         "Aquí el cuidado es para ellas, ellos y elles. Ven con dudas, con prisa o con nervios. Te explicamos todo con palabras sencillas y tú decides.",
       ],
       cta: "Ver tratamientos y precios",
@@ -32,7 +32,7 @@ export const nosotros: Record<Idioma, Nosotros> = {
       h: "Las personas que te reciben", p: "Dos esteticistas licenciadas y una misma forma de cuidar: con calma y sin presión.",
       datos: ["Más de 20 años de experiencia", "Te escucha antes de recomendar", "Te explica cada paso", "Resuelve tus dudas sin prisa"],
     },
-    cifras: { h: "180° Med Spa en números", anos: "años de experiencia de Alejandra", abiertos: "años abiertos en Dallas", casos: "casos atendidos", google: "de 5 en Google, con 48 reseñas", fecha: "Calificación y reseñas al 21 de diciembre de 2026.", leer: "Leer las reseñas" },
+    cifras: { h: "180° Med Spa en números", anos: "años de experiencia de Alejandra", abiertos: "abiertos en Dallas desde julio", casos: "casos atendidos", google: "de 5 en Google, con 48 reseñas", fecha: "Calificación y reseñas al 21 de diciembre de 2026.", leer: "Leer las reseñas" },
     cuidado: {
       h: "Así te cuidamos", p: "Cuatro cosas que puedes esperar en cada visita.",
       puntos: [
@@ -65,7 +65,7 @@ export const nosotros: Record<Idioma, Nosotros> = {
       parrafos: [
         "That idea guides everything we do. Before we talk about a treatment, we want to know how you are, what's on your mind and what you'd like to achieve.",
         "180° Med Spa brings aesthetic care like facials, laser hair removal and clinical pedicures together with treatments that start with a medical evaluation, such as wrinkle relaxers, dermal fillers and weight management.",
-        "We've been open in Dallas for 3 years and have cared for more than 100 cases. Alejandra brings more than 20 years of experience.",
+        "We opened in Dallas in July 2023 and have already cared for more than 100 cases. Alejandra brings more than 20 years of experience.",
         "Everyone is welcome here. Come with questions, in a hurry or a little nervous. We'll explain things in plain words, and you decide.",
       ],
       cta: "See treatments and prices",
@@ -74,7 +74,7 @@ export const nosotros: Record<Idioma, Nosotros> = {
       h: "The people who welcome you", p: "Two licensed estheticians who share one way of caring: calmly and without pressure.",
       datos: ["More than 20 years of experience", "Listens before recommending", "Explains every step", "Takes time for your questions"],
     },
-    cifras: { h: "180° Med Spa in numbers", anos: "years of experience, Alejandra", abiertos: "years open in Dallas", casos: "cases cared for", google: "out of 5 on Google, from 48 reviews", fecha: "Rating and reviews as of December 21, 2026.", leer: "Read the reviews" },
+    cifras: { h: "180° Med Spa in numbers", anos: "years of experience, Alejandra", abiertos: "open in Dallas since July", casos: "cases cared for", google: "out of 5 on Google, from 48 reviews", fecha: "Rating and reviews as of December 21, 2026.", leer: "Read the reviews" },
     cuidado: {
       h: "How we care for you", p: "Four things you can expect at every visit.",
       puntos: [

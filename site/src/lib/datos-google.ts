@@ -14,6 +14,7 @@ export const datosNegocio = {
   image: `${negocio.url}/redes.jpg`,
   telephone: negocio.telefonoE164,
   address: { "@type": "PostalAddress", streetAddress: negocio.calle, addressLocality: negocio.ciudad, addressRegion: negocio.estado, postalCode: negocio.cp, addressCountry: "US" },
+  foundingDate: "2023-07",
   knowsLanguage: ["es", "en"],
   openingHoursSpecification: negocio.horario.map((h) => ({ "@type": "OpeningHoursSpecification", dayOfWeek: h.dias, opens: h.abre, closes: h.cierra })),
   sameAs: negocio.redes,

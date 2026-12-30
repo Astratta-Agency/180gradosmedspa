@@ -35,11 +35,11 @@ export function Tratamiento({ t: x, idioma }: { t: T; idioma: Idioma }) {
             <div data-a="sube"><h2>{t.trat.queEs}</h2><p className="mt-4 max-w-[60ch] text-lg">{mayuscula(c.queEs)}</p></div>
             <div data-a="sube"><h2>{t.trat.paraQuien}</h2><p className="mt-4 max-w-[60ch] text-lg">{mayuscula(c.paraQuien)}</p></div>
           </div>
-          <dl data-a="der" className="self-start rounded-[32px] bg-negro p-8 text-hueso">
-            <div><dt className="text-humo">{t.trat.precio}</dt><dd className="mt-1 text-lg">{mayuscula(c.precio)}</dd></div>
-            {c.opciones && <div className="mt-6"><dt className="text-humo">{t.trat.opciones}</dt><dd className="mt-1">{c.opciones.replace(/\.$/, "").split(" · ").map((o) => <span key={o} className="block">{mayuscula(o)}</span>)}</dd></div>}
-            <div className="mt-6"><dt className="text-humo">{t.trat.idiomas}</dt><dd className="mt-1">{t.trat.idiomasV}</dd></div>
-            <div className="mt-6"><dt className="text-humo">{t.inicio.lugar.direccion}</dt><dd className="mt-1">Campbell Rd, Suite 108, Dallas</dd></div>
+          <dl data-a="der" className="self-start rounded-[32px] border border-borde bg-white p-8">
+            <div><dt className="text-suave">{t.trat.precio}</dt><dd className="mt-1 text-lg">{mayuscula(c.precio)}</dd></div>
+            {c.opciones && <div className="mt-6"><dt className="text-suave">{t.trat.opciones}</dt><dd className="mt-1">{c.opciones.replace(/\.$/, "").split(" · ").map((o) => <span key={o} className="block">{mayuscula(o)}</span>)}</dd></div>}
+            <div className="mt-6"><dt className="text-suave">{t.trat.idiomas}</dt><dd className="mt-1">{t.trat.idiomasV}</dd></div>
+            <div className="mt-6"><dt className="text-suave">{t.inicio.lugar.direccion}</dt><dd className="mt-1">Campbell Rd, Suite 108, Dallas</dd></div>
           </dl>
         </div>
       </section>

@@ -3,6 +3,7 @@ import { textos } from "@/content/textos";
 import { testimonios } from "@/content/testimonios";
 import type { Idioma } from "@/content/tratamientos";
 import { llamar, mapa, whatsapp } from "@/lib/enlaces";
+import { Foto } from "./foto";
 
 export function Preguntas({ items }: { items: { p: string; r: string }[] }) {
   return (
@@ -48,12 +49,16 @@ export function Visitanos({ idioma }: { idioma: Idioma }) {
 export function Reviews({ idioma }: { idioma: Idioma }) {
   const r = textos[idioma].inicio.reviews;
   return (
-    <div data-a="sube" className="oscuro grid items-center gap-8 rounded-[32px] bg-negro px-6 py-10 text-hueso sm:px-12 sm:py-14 lg:grid-cols-[auto_1fr_auto] lg:gap-14">
-      <p className="flex items-baseline gap-3"><span className="font-serif text-[clamp(5rem,11vw,8.5rem)] leading-[0.9] text-champagne">{negocio.google.calificacion}</span> {r.de}</p>
-      <div><h2>{r.h}</h2><p className="mt-3 text-humo">{r.cuantas}</p></div>
-      <div className="flex flex-wrap gap-3 lg:flex-col">
-        <a href={negocio.google.enlace} className="boton linea text-champagne">{r.leer}</a>
-        <a href={negocio.google.enlace} className="enlace justify-center text-champagne lg:self-center">{r.cuentanos}</a>
+    <div data-a="sube" className="relative overflow-hidden rounded-[32px] p-3 sm:p-8 lg:p-12">
+      <Foto id="cabina" idioma={idioma} sizes="(min-width: 1240px) 1160px, 94vw" />
+      <div className="absolute inset-0 bg-[linear-gradient(120deg,rgb(243_225_180/.55),rgb(251_250_247/.2))]" />
+      <div className="vidrio relative grid items-center gap-8 rounded-[24px] px-6 py-9 sm:px-10 lg:grid-cols-[auto_1fr_auto] lg:gap-12">
+        <p className="flex items-baseline gap-3"><span className="font-serif text-[clamp(5rem,10vw,8rem)] leading-[0.9] text-bronce [font-variant-numeric:lining-nums]">{negocio.google.calificacion}</span> {r.de}</p>
+        <div><h2>{r.h}</h2><p className="mt-3">{r.cuantas}</p></div>
+        <div className="flex flex-wrap gap-3 lg:flex-col">
+          <a href={negocio.google.enlace} className="boton oro">{r.leer}</a>
+          <a href={negocio.google.enlace} className="enlace justify-center lg:self-center">{r.cuentanos}</a>
+        </div>
       </div>
     </div>
   );

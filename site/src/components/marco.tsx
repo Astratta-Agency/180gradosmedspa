@@ -8,6 +8,7 @@ import { aJson, datosNegocio } from "@/lib/datos-google";
 import { llamar, mapa, reservar, whatsapp } from "@/lib/enlaces";
 import { Animaciones } from "./animaciones";
 import { Encabezado } from "./encabezado";
+import { Foto } from "./foto";
 
 const redes = ["Instagram", "TikTok", "Facebook"];
 
@@ -28,7 +29,7 @@ export function Marco({ id, idioma, datos = [], children }: { id: string; idioma
     { texto: t.nav.preguntas, href: `${inicio}#preguntas` },
     { texto: t.nav.contacto, href: ruta("contacto", idioma) },
   ];
-  const linkPie = "flex min-h-11 items-center hover:text-champagne";
+  const linkPie = "flex min-h-11 items-center hover:text-bronce";
 
   return (
     <>
@@ -38,32 +39,34 @@ export function Marco({ id, idioma, datos = [], children }: { id: string; idioma
       <Animaciones key={`${idioma}-${id}`} />
       <main id="contenido" tabIndex={-1} className="overflow-x-clip outline-none">{children}</main>
 
-      <footer className="oscuro bg-negro pb-28 text-hueso lg:pb-0">
+      <footer className="bg-arena pb-28 lg:pb-0">
         {id !== "for-ai" && id !== "privacidad" && (
-          <div className="caja flex flex-col gap-8 py-16 lg:flex-row lg:items-end lg:justify-between lg:py-24">
-            <div data-a="sube">
-              <h2 className="max-w-[14ch] !text-[clamp(2.3rem,5vw,4rem)] text-champagne">{t.inicio.cierre[0]}</h2>
+          <div className="px-2 pt-2 sm:px-4 sm:pt-4"><div className="relative mx-auto flex min-h-[560px] max-w-[1560px] items-end overflow-hidden rounded-[32px] p-3 sm:p-6 lg:min-h-[600px] lg:items-center lg:rounded-[56px] lg:p-16">
+            <Foto id="cuidado-facial" idioma={idioma} sizes="96vw" className="!object-[50%_38%]" />
+            <div className="absolute inset-0 bg-[linear-gradient(to_top,rgb(237_231_220/.75),transparent_60%)] lg:bg-[linear-gradient(to_right,rgb(237_231_220/.85),transparent_65%)]" />
+            <div data-a="sube" className="vidrio relative w-full rounded-[28px] p-6 sm:p-10 lg:w-auto">
+              <h2 className="max-w-[14ch] !text-[clamp(2.1rem,4.4vw,3.6rem)]">{t.inicio.cierre[0]}</h2>
               <p className="mt-4">{t.inicio.cierre[1]}</p>
-            </div>
-            <div className="flex flex-wrap gap-3">
+            <div className="mt-7 flex flex-wrap gap-3">
               <a href={reservar(id)} className="boton oro">{t.reservarCita}</a>
-              <a href={whatsapp(idioma, tratamiento?.[idioma].nombre)} className="boton linea text-champagne">{t.whatsapp}</a>
+              <a href={whatsapp(idioma, tratamiento?.[idioma].nombre)} className="boton linea">{t.whatsapp}</a>
             </div>
-          </div>
+            </div>
+          </div></div>
         )}
-        <div className="caja grid gap-10 border-t border-white/15 py-12 sm:grid-cols-2 lg:grid-cols-[1.3fr_1fr_1fr_1fr]">
+        <div className="caja grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-[1.3fr_1fr_1fr_1fr]">
           <div>
-            <p className="font-serif text-xl text-champagne">{t.pie.visitanos}</p>
+            <p className="font-serif text-xl text-bronce">{t.pie.visitanos}</p>
             <address className="mt-3 not-italic">{negocio.nombre}<br />{negocio.calle}<br />{negocio.ciudad}, {negocio.estado} {negocio.cp}</address>
             <a href={llamar} className={linkPie}>{negocio.telefono}</a>
             <a href={mapa} className={linkPie}>{t.comoLlegar}</a>
           </div>
           <nav aria-label={t.nav.servicios}>
-            <p className="font-serif text-xl text-champagne">{t.nav.servicios}</p>
+            <p className="font-serif text-xl text-bronce">{t.nav.servicios}</p>
             <ul className="mt-2">{servicios.map((s) => <li key={s.href}><Link href={s.href} className={linkPie}>{s.texto}</Link></li>)}</ul>
           </nav>
           <nav aria-label={t.pie.explora}>
-            <p className="font-serif text-xl text-champagne">{t.pie.explora}</p>
+            <p className="font-serif text-xl text-bronce">{t.pie.explora}</p>
             <ul className="mt-2">
               {enlaces.map((e) => <li key={e.href}><Link href={e.href} className={linkPie}>{e.texto}</Link></li>)}
               <li><Link href={ruta("privacidad", idioma)} className={linkPie}>{t.pie.privacidad}</Link></li>
@@ -71,16 +74,16 @@ export function Marco({ id, idioma, datos = [], children }: { id: string; idioma
             </ul>
           </nav>
           <div>
-            <p className="font-serif text-xl text-champagne">{t.contacto.redes}</p>
+            <p className="font-serif text-xl text-bronce">{t.contacto.redes}</p>
             <div className="mt-2"><Redes className={linkPie} /></div>
           </div>
         </div>
-        <p className="caja pb-10 text-sm text-humo">{t.pie.aviso}</p>
+        <p className="caja pb-10 text-sm">{t.pie.aviso}</p>
       </footer>
 
-      <div className="oscuro fixed inset-x-0 bottom-0 z-20 flex gap-2 border-t border-white/15 bg-negro px-4 pt-3 pb-[calc(12px+env(safe-area-inset-bottom))] lg:hidden">
+      <div className="vidrio denso fixed inset-x-0 bottom-0 z-20 flex gap-2 px-4 pt-3 pb-[calc(12px+env(safe-area-inset-bottom))] lg:hidden">
         <a href={reservar(id)} className="boton oro flex-1">{t.reservar}</a>
-        <a href={whatsapp(idioma, tratamiento?.[idioma].nombre)} className="boton linea flex-1 text-champagne">WhatsApp</a>
+        <a href={whatsapp(idioma, tratamiento?.[idioma].nombre)} className="boton linea flex-1">WhatsApp</a>
       </div>
     </>
   );

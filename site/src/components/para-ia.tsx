@@ -15,11 +15,11 @@ export function ParaIa({ idioma }: { idioma: Idioma }) {
         <p className="mt-4 font-serif text-2xl text-bronce">{c.sub}</p>
         <p className="mt-5 max-w-[60ch] text-lg">{c.intro}</p>
       </div>
-      <aside className="oscuro mt-10 self-start rounded-[32px] bg-negro p-8 text-hueso lg:sticky lg:top-6 lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:mt-0">
-        <h2 className="mb-5 !text-[1.75rem] text-champagne">{c.h_card}</h2>
-        <dl className="grid gap-3.5">{c.card.map(([a, b]) => <div key={a}><dt className="text-sm text-humo">{a}</dt><dd>{b.split("<br>").map((l) => <span key={l} className="block">{l}</span>)}</dd></div>)}</dl>
-        <ul className="mt-5 border-t border-white/20">{c.links.map(([a, u]) => <li key={u} className="border-b border-white/20"><a href={u} className="enlace text-champagne">{a}</a></li>)}</ul>
-        <p className="mt-4 text-sm text-humo">{c.upd}</p>
+      <aside className="mt-10 self-start rounded-[32px] border border-borde bg-white p-8 lg:sticky lg:top-28 lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:mt-0">
+        <h2 className="mb-5 !text-[1.75rem] text-bronce">{c.h_card}</h2>
+        <dl className="grid gap-3.5">{c.card.map(([a, b]) => <div key={a}><dt className="text-sm text-suave">{a}</dt><dd>{b.split("<br>").map((l) => <span key={l} className="block">{l}</span>)}</dd></div>)}</dl>
+        <ul className="mt-5 border-t border-borde">{c.links.map(([a, u]) => <li key={u} className="border-b border-borde"><a href={u} className="enlace text-bronce">{a}</a></li>)}</ul>
+        <p className="mt-4 text-sm text-suave">{c.upd}</p>
       </aside>
       <div className="grid min-w-0 content-start gap-14 pt-14">
         <section><h2 className={h2}>{c.h_what}</h2><p className="max-w-[64ch]">{c.what}</p></section>
