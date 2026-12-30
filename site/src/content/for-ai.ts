@@ -66,7 +66,7 @@ export const forAi = {
       ],
       [
         "Control de peso",
-        "Programa con evaluación y seguimiento.",
+        "Programa con evaluación médica ($35, aparte) y seguimiento.",
         "Consulta $50 · $125 por semana",
         "/control-de-peso"
       ]
@@ -214,7 +214,7 @@ export const forAi = {
       ],
       [
         "Weight management",
-        "A program with evaluation and follow-up.",
+        "A program with a medical evaluation ($35, charged separately) and follow-up.",
         "Consultation $50 · $125 per week",
         "/en/weight-management"
       ]
