@@ -82,6 +82,9 @@
   .cinta > div:hover, .pausada .cinta > div { animation-play-state: paused; }
   @keyframes avanzar { to { transform: translateX(-50%); } }
 
+  /* Lo que se anima no sirve de ancla: si no, al recargar el navegador compensa los 80px y baja la página */
+  .portada, .lectura, [data-a] { overflow-anchor: none; }
+
   /* Entradas: suben 80px y crecen, como en la referencia */
   .entra { animation: entrar 1.8s var(--salida) 0.2s backwards; }
   @keyframes entrar { from { opacity: 0; transform: translateY(80px) scale(0.9); } }
@@ -91,7 +94,9 @@
   [data-a="izq"].espera { transform: translateX(-60px) scale(0.94); }
   [data-a="der"].espera { transform: translateX(60px) scale(0.94); }
 
-  /* Texto que se ilumina palabra por palabra al bajar */
+  /* Texto que se ilumina palabra por palabra al bajar. Cambia el color y no la opacidad: así no parpadea */
+  [data-palabra] { transition: color 260ms linear; }
+  @media (scripting: enabled) and (prefers-reduced-motion: no-preference) { [data-palabra] { color: rgb(26 26 26 / var(--luz, 0.16)); } }
   .lectura { min-height: 180svh; }
   .lectura > div { position: sticky; top: 0; min-height: 100svh; display: flex; flex-direction: column; justify-content: center; padding-block: 100px 80px; }
 
