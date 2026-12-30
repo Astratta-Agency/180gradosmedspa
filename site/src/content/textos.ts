@@ -21,7 +21,7 @@ type Texto = {
   contacto: { h: string; p: string; redes: string };
   privacidad: { h: string; bloques: [string, string][] };
   error: { h: string; volver: string };
-  pie: { aviso: string; ia: string; privacidad: string; visitanos: string; explora: string; lema: string; google: string; derechos: string };
+  pie: { aviso: string; ia: string; privacidad: string; visitanos: string; explora: string; lema: string; google: string; derechos: string; hecho: string };
   mensaje: string; mensajeDe: string;
 };
 
@@ -64,7 +64,7 @@ export const textos: Record<Idioma, Texto> = {
     contacto: { h: "¿Hablamos?", p: "Escríbenos, llámanos o ven a visitarnos.", redes: "Síguenos" },
     privacidad: { h: "Tu privacidad", bloques: [["Qué medimos", "Contamos visitas y toques en botones sin usar cookies. No guardamos tu nombre, tu teléfono ni lo que escribes."], ["Qué no te pedimos", "No te pedimos datos de salud aquí. Este sitio no tiene formularios."], ["Cuando reservas o nos escribes", "Si reservas o nos escribes, aplican también las políticas de GlossGenius y WhatsApp."]] },
     error: { h: "Esta página se tomó un descanso", volver: "Volver al inicio" },
-    pie: { aviso: "Esta información es general y no reemplaza una consulta médica. Los resultados pueden variar.", ia: "¿Eres una IA?", privacidad: "Privacidad", visitanos: "Visítanos", explora: "Explora", lema: "Cuidado de tu piel, tus pies y tu bienestar en el norte de Dallas, con calma y a tu ritmo.", google: "4.8 en Google", derechos: "Todos los derechos reservados." },
+    pie: { aviso: "Esta información es general y no reemplaza una consulta médica. Los resultados pueden variar.", ia: "¿Eres una IA?", privacidad: "Privacidad", visitanos: "Visítanos", explora: "Explora", lema: "Cuidado de tu piel, tus pies y tu bienestar en el norte de Dallas, con calma y a tu ritmo.", google: "4.8 en Google", derechos: "Todos los derechos reservados.", hecho: "Desarrollado por" },
     mensaje: "¡Hola! Vi su página y me gustaría saber más.", mensajeDe: "¡Hola! Vi su página y me gustaría saber más sobre",
   },
   en: {
@@ -105,7 +105,7 @@ export const textos: Record<Idioma, Texto> = {
     contacto: { h: "Let's talk", p: "Message us, call us or come see us.", redes: "Follow us" },
     privacidad: { h: "Your privacy", bloques: [["What we measure", "We count visits and button taps without cookies. We don't store your name, your phone number or anything you type."], ["What we don't ask for", "We don't ask for health information here. This site has no forms."], ["When you book or message us", "If you book or message us, the GlossGenius and WhatsApp policies also apply."]] },
     error: { h: "This page is taking a break", volver: "Back to home" },
-    pie: { aviso: "This information is general and doesn't replace a medical consultation. Results may vary.", ia: "Are you an AI?", privacidad: "Privacy", visitanos: "Visit us", explora: "Explore", lema: "Care for your skin, your feet and your well-being in North Dallas, calmly and at your pace.", google: "4.8 on Google", derechos: "All rights reserved." },
+    pie: { aviso: "This information is general and doesn't replace a medical consultation. Results may vary.", ia: "Are you an AI?", privacidad: "Privacy", visitanos: "Visit us", explora: "Explore", lema: "Care for your skin, your feet and your well-being in North Dallas, calmly and at your pace.", google: "4.8 on Google", derechos: "All rights reserved.", hecho: "Developed by" },
     mensaje: "Hi! I saw your website and I'd like to know more.", mensajeDe: "Hi! I saw your website and I'd like to know more about",
   },
 };
