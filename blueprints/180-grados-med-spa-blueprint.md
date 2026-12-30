@@ -645,7 +645,8 @@ These are starting prices in US dollars. The final price depends on the service 
 | Fondo de página | Hueso `#FBFAF7` |
 | Fondos suaves | Crema `#F6F2EA` y arena `#EDE7DC` |
 | Texto | `#1A1A1A` y suave `#6F6A63` |
-| Menú, cierre y pie | Arena `#EDE7DC`; el menú y las tarjetas sobre fotos, en vidrio blanco translúcido |
+| Pie | Foto del letrero que se funde con el fondo, columnas, iconos de redes, "Developed by Astratta Agency" y copyright, como en Dermato |
+| Menú y cierre | Arena `#EDE7DC`; el menú y las tarjetas sobre fotos, en vidrio blanco translúcido |
 | Acentos | Oro `#C9A24E` y champagne `#F3E1B4` |
 | Botón Reservar | Degradado `#F3E1B4 → #E0C179 → #C9A24E → #A07C2C`, texto `#241B08` |
 

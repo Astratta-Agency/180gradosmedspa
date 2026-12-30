@@ -44,7 +44,7 @@ export function Contacto({ idioma }: { idioma: Idioma }) {
       <div className="caja -mt-2 flex flex-wrap gap-3 pb-14"><a href={whatsapp(idioma)} className="boton oro">{t.whatsapp}</a><a href={llamar} className="boton linea">{t.llamar}</a><a href={mapa} className="boton linea">{t.comoLlegar}</a></div>
       <section className="bg-crema"><div className="caja seccion grid gap-10 lg:grid-cols-[1fr_1.4fr] lg:items-center lg:gap-20">
         <div data-a="izq" className="relative h-80 overflow-hidden rounded-[32px] lg:h-[460px]"><Foto id="letrero-recepcion" idioma={idioma} sizes="(min-width: 1024px) 460px, 92vw" /></div>
-        <div><Visitanos idioma={idioma} /><h2 className="mt-12 !text-2xl">{t.contacto.redes}</h2><div className="flex flex-wrap gap-x-6"><Redes className="enlace" /></div></div>
+        <div><Visitanos idioma={idioma} /><h2 className="mt-12 !text-2xl">{t.contacto.redes}</h2><div className="mt-4"><Redes idioma={idioma} /></div></div>
       </div></section>
     </>
   );

@@ -43,6 +43,11 @@
 
   /* Vidrio: translúcido y con desenfoque. "denso" es para menús, donde hay más texto */
   .barra::before { content: ""; position: absolute; inset: 0; z-index: -1; background: rgb(237 231 220 / 0.78); backdrop-filter: blur(16px) saturate(1.4); }
+  /* La foto del pie se funde con el fondo, como en Dermato */
+  .funde { mask-image: linear-gradient(to bottom, #000 70%, transparent 98%); }
+  .funde-lado { mask-image: linear-gradient(to bottom, transparent, #000 35%); }
+  @media (min-width: 1024px) { .funde-lado { mask-image: linear-gradient(to right, transparent, #000 34%); } }
+  .red { transition: background-color 180ms var(--ease-out), color 180ms var(--ease-out); }
   .logo { filter: brightness(0.74) saturate(1.2); }
 
   .mas { position: relative; flex: none; width: 44px; height: 44px; border-radius: 50%; background: var(--color-champagne); color: #4a370c; transition: transform 240ms var(--ease-out); }
@@ -110,6 +115,7 @@
   .boton.oro:hover { filter: brightness(1.05); }
   .boton.linea:hover { background: rgb(201 162 78 / 0.14); }
   .rueda a:hover { background: var(--color-champagne); border-color: var(--color-champagne); color: #241b08; }
+  .red:hover { background: var(--color-champagne); color: #4a370c; }
   .enlace:hover { text-decoration-thickness: 2px; }
 }
 
