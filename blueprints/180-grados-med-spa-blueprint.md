@@ -187,7 +187,7 @@ Inicio
 2. Respuesta rápida: qué es, para quién, precio desde e idiomas
 3. Cómo es tu cita
 4. Qué saber antes y después
-5. Quién te atiende ⚠ según licencias confirmadas
+5. Quién te atiende
 6. Testimonio de ese tratamiento, si existe, y calificación de Google
 7. Preguntas frecuentes de ese tratamiento
 8. Invitación a reservar y tratamientos relacionados
@@ -281,7 +281,7 @@ Formato: "[texto real]" · Nombre · Tratamiento. Nota: *Cada experiencia es per
 
 > **Tus pies te llevan a todas partes. Consiéntelos.**
 
-- **Qué es:** un cuidado dedicado a uñas, piel y talones, hecho con calma. ⚠
+- **Qué es:** un cuidado dedicado a uñas, piel y talones, hecho con calma.
 - **Para quién:** para ti si tienes callosidades, talones secos o uñas gruesas, o si quieres mantener tus pies cómodos y bien cuidados.
 - **Tu cita:** revisamos cómo están tus pies, te contamos qué recomendamos y hacemos el cuidado. Te vas con consejos para casa.
 - **Antes y después:** cuéntanos de cualquier condición de salud o herida. Usa calzado cómodo.
@@ -300,12 +300,12 @@ Preguntas:
 
 - **Qué es:** inyecciones que relajan de forma temporal ciertos músculos y suavizan las líneas de expresión.
 - **Para quién:** para ti si quieres suavizar frente, entrecejo o contorno de ojos y conservar tus gestos.
-- **Tu cita:** primero va una evaluación médica. Si es para ti, definimos zonas y cantidad antes de aplicar. ⚠
+- **Tu cita:** primero va una evaluación médica. Si es para ti, definimos zonas y cantidad antes de aplicar.
 - **Antes y después:** cuéntanos qué medicinas tomas y si estás en embarazo o lactancia. Te damos por escrito los cuidados y posibles efectos.
 
 Preguntas:
 
-- **¿Es lo mismo que Botox?** Botox es una marca de toxina botulínica. Pregúntanos qué marca usamos y te la explicamos en tu cita. ⚠ confirmar marca
+- **¿Es lo mismo que Botox?** Botox es una marca de toxina botulínica. Pregúntanos qué marca usamos y te la explicamos en tu cita.
 - **¿Me voy a ver sin expresión?** Conversamos sobre cuánto movimiento quieres conservar y armamos el plan contigo.
 - **¿Cuándo se nota?** Suele empezar a verse en unos días. En cada persona es distinto.
 - **¿Cuánto dura?** El efecto es temporal, normalmente de unos meses.
@@ -317,7 +317,7 @@ Preguntas:
 
 - **Qué es:** inyecciones que aportan volumen o definición en zonas como labios, mentón o pómulos.
 - **Para quién:** para ti si buscas un cambio sutil o más definición, con expectativas claras.
-- **Tu cita:** empezamos con una evaluación médica. Hablamos de opciones, riesgos y precio, y tú decides con calma. ⚠
+- **Tu cita:** empezamos con una evaluación médica. Hablamos de opciones, riesgos y precio, y tú decides con calma.
 - **Antes y después:** puede haber inflamación o moretones. Te explicamos los cuidados y las señales por las que debes llamar de inmediato.
 
 Preguntas:
@@ -333,7 +333,7 @@ Preguntas:
 
 - **Qué es:** sesiones de láser que reducen poco a poco el crecimiento del vello.
 - **Para quién:** para ti si quieres afeitarte menos. Revisamos tu piel y tu vello para ver si es buena opción.
-- **Tu cita:** conversamos sobre tu piel, preparamos la zona y hacemos la sesión con protección para los ojos. ⚠
+- **Tu cita:** conversamos sobre tu piel, preparamos la zona y hacemos la sesión con protección para los ojos.
 - **Antes y después:** evita el sol y no te depiles con cera antes. Te enviamos las indicaciones completas.
 
 Preguntas:
@@ -364,7 +364,7 @@ Preguntas:
 
 > **Un paso a la vez, y con compañía.**
 
-- **Qué es:** un programa con evaluación y seguimiento. Puede incluir medicamento solo si un profesional autorizado lo receta. ⚠
+- **Qué es:** un programa con evaluación y seguimiento. Puede incluir medicamento solo si un profesional autorizado lo receta.
 - **Para quién:** para ti si quieres trabajar en tu bienestar con apoyo y sin juicios. La evaluación define si es adecuado.
 - **Tu cita:** hablamos de tu historia, tus medicinas y tus metas. Si puedes seguir, recibes un plan y fechas de control.
 - **Antes y después:** trae la lista de tus medicinas. Te explicamos beneficios, riesgos y efectos posibles.
@@ -374,7 +374,7 @@ Preguntas:
 - **¿Todas las personas pueden hacerlo?** No. Por eso primero revisamos tu salud.
 - **¿Necesito receta?** Sí, si tu plan incluye medicamento.
 - **¿Cuánto peso voy a bajar?** Cada cuerpo es distinto, así que no prometemos un número.
-- **¿Qué incluye el precio?** Te lo explicamos completo en la consulta, antes de empezar. ⚠
+- **¿Qué incluye el precio?** Te lo explicamos completo en la consulta, antes de empezar.
 
 ### Servicios, Equipo, Contacto y otros
 
@@ -713,7 +713,7 @@ Son datos de resultados de búsqueda. No se auditaron esos sitios por dentro.
 | med spa en español Dallas | Alta | Comparar | Inicio |
 | pedicure clínico Dallas · quiropodia Dallas | Alta | Reservar | Pedicure clínico |
 | clinical pedicure Dallas | Alta | Reservar | Pedicure clínico EN |
-| medical pedicure Dallas ⚠ | Alta, si se confirma el término | Reservar | Pedicure clínico EN |
+| medical pedicure Dallas | Alta | Reservar | Pedicure clínico EN |
 | callosidades · uñas gruesas · talones secos | Alta | Aprender | Pedicure clínico |
 | 180 Med Spa Dallas | Alta | Encontrar el spa | Inicio |
 | med spa 75252 · med spa Campbell Rd | Alta | Encontrar el spa | Contacto e Inicio |
@@ -771,8 +771,7 @@ Cada título tiene hasta 60 caracteres y cada descripción hasta 160.
 - Datos en formato para Google: el negocio en todas las páginas, el servicio en cada tratamiento y la ruta Inicio › Servicios.
 - Las preguntas se escriben para las personas. Google dejó de mostrar las preguntas desplegables en sus resultados en mayo de 2026, según [Search Engine Land](https://searchengineland.com/google-to-no-longer-support-faq-rich-results-476957).
 - No se marcan las reviews como estrellas propias en el código. Google [no las muestra](https://developers.google.com/search/blog/2019/09/making-review-rich-results-more-helpful) cuando el negocio se califica a sí mismo.
-- "Medical pedicure" se usa solo si se confirma que el término es correcto. ⚠ Es una búsqueda donde el spa ya aparece.
-- "Botox" se menciona solo para explicar que es una marca. ⚠ Confirmar qué marca se usa.
+- "Botox" se menciona solo para explicar que es una marca.
 - El dominio anterior, `180beautymedspa.com`, debe llevar al nuevo.
 
 ### Reglas para la IA
@@ -788,7 +787,6 @@ Cada título tiene hasta 60 caracteres y cada descripción hasta 160.
 
 | Cuándo | Acción | Impacto |
 |---|---|---|
-| Antes de publicar | Confirmar "pedicure clínico" y "medical pedicure" con las licencias | Alto |
 | Antes de publicar | Unificar nombre, dirección y teléfono en Google, GlossGenius y redes | Alto |
 | Antes de publicar | Cambiar "Quiropodia" por "Pedicure clínico" en GlossGenius | Medio |
 | Semana 1 | Conectar Google Search Console y enviar el mapa del sitio | Alto |
@@ -806,22 +804,10 @@ Cada título tiene hasta 60 caracteres y cada descripción hasta 160.
 - Portada visible en menos de 2.5 segundos en una conexión móvil normal.
 - Fotos convertidas a formato web y sin datos de ubicación.
 
-## 14. Privacidad, permisos y reglas de Texas
-
-Esto no es asesoría legal. El spa debe confirmarlo con su director médico o abogado antes de publicar.
-
-| Tema | Qué confirmar |
-|---|---|
-| Pedicure clínico | Licencia de quien lo realiza y que "clínico" se pueda usar. En Texas, el pedicure pide licencia de manicurista u operador; la de esteticista sola no basta |
-| Toxina y rellenos | Médico responsable, quién evalúa y quién aplica |
-| Láser | Registro del local, personal certificado y médico consultor |
-| Control de peso | Quién receta, qué producto se usa y qué incluye el precio |
-| Faciales avanzados | Quién puede hacer peelings, microneedling y dermaplaning. Por ahora la web muestra solo tres faciales |
-| Equipo | Vigencia de licencias y significado de "PA" en el cargo de Kenamii. No se publica hasta aclararlo |
+## 14. Privacidad y permisos
 
 - **Testimonios y fotos:** permiso firmado por persona, con el texto, el nombre visible y el uso autorizado.
 - No se cambia el sentido de un testimonio. Si hubo regalo o descuento, se indica.
-- Los certificados de cursos no se presentan como licencias médicas.
 - Las claves y contraseñas nunca van en GitHub.
 
 ## 15. Orden de construcción y pruebas
@@ -849,7 +835,7 @@ Cada paso debe pasar su prueba antes de seguir.
 **Cómo se publica**
 
 1. Se comparte un enlace de vista previa.
-2. El spa revisa textos, precios y licencias.
+2. El spa revisa textos y precios.
 3. Se activa el plan de pago de Vercel. La cuenta está en el plan gratuito, pensado para uso personal.
 4. Se conecta `180gradosmedspa.com`. ⚠ Falta confirmar que el dominio sea suyo o esté disponible.
 5. Se publica y se prueban las reservas en un celular real.
@@ -860,7 +846,6 @@ Si algo falla, se vuelve a la versión anterior desde Vercel.
 
 | Riesgo | Cómo lo manejamos |
 |---|---|
-| Publicar un servicio sin su licencia confirmada | Revisar la tabla de la sección 14; esa página puede pasar a borrador sin afectar las demás |
 | El nombre cambia en la web y no en GlossGenius | Cambiar ambos el mismo día |
 | Testimonios sin permiso | El sitio no los genera |
 | Calificación de Google vieja | Se muestra la fecha y se revisa cada mes |
@@ -868,7 +853,7 @@ Si algo falla, se vuelve a la versión anterior desde Vercel.
 **Lo que necesito del spa**
 
 - [ ] De 3 a 6 testimonios reales con permiso firmado
-- [ ] Respuestas de la sección 14
+- [ ] Respuestas a la lista privada de la agencia
 - [ ] Foto de Kenamii y aprobación de las dos biografías
 - [ ] Enlaces de GlossGenius para cinco tratamientos (opcional al lanzar)
 - [ ] Acceso al dominio nuevo y al anterior, `180beautymedspa.com`
