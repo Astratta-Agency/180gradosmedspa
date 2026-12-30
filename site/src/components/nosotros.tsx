@@ -11,7 +11,7 @@ import { Foto } from "./foto";
 import { Titular } from "./paginas";
 import { Preguntas, Visitanos } from "./piezas";
 
-const cinta = ["portada", "letrero-recepcion", "pedicure-clinico", "rincon-cafe", "cuidado-facial"];
+const cinta = ["portada", "analisis-piel", "pedicure-clinico", "letrero-recepcion", "cuidado-facial", "rincon-cafe"];
 
 export function Nosotros({ idioma }: { idioma: Idioma }) {
   const t = textos[idioma];

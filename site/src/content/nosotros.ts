@@ -42,7 +42,7 @@ export const nosotros: Record<Idioma, Nosotros> = {
         ["En tu idioma", "Te atendemos en español o inglés, con el que te sientas más a gusto."],
       ],
     },
-    espacio: { h: "Un espacio para bajar el ritmo", p: "Un lugar tranquilo, con cabina de tratamiento, sala de espera y un rincón de café para ti.", fotos: [["cabina", "Cabina de tratamiento"], ["pasillo", "Sala de espera"], ["rincon-cafe", "Rincón de café"]] },
+    espacio: { h: "Un espacio para bajar el ritmo", p: "Un lugar tranquilo, con cabina de tratamiento, sala de espera y un rincón de café para ti.", fotos: [["cabina", "Cabina de tratamiento"], ["visita", "Sala de espera"], ["rincon-cafe", "Rincón de café"]] },
     trat: { h: "Lo que hacemos en Dallas", p: "Seis tratamientos, con precios desde y explicaciones sencillas." },
     preguntas: {
       h: "Preguntas sobre el spa",
@@ -84,7 +84,7 @@ export const nosotros: Record<Idioma, Nosotros> = {
         ["In your language", "We speak English and Spanish. Use whichever feels most comfortable."],
       ],
     },
-    espacio: { h: "A place to slow down", p: "A quiet space with a treatment room, a waiting area and a coffee corner for you.", fotos: [["cabina", "Treatment room"], ["pasillo", "Waiting area"], ["rincon-cafe", "Coffee corner"]] },
+    espacio: { h: "A place to slow down", p: "A quiet space with a treatment room, a waiting area and a coffee corner for you.", fotos: [["cabina", "Treatment room"], ["visita", "Waiting area"], ["rincon-cafe", "Coffee corner"]] },
     trat: { h: "What we do in Dallas", p: "Six treatments, with starting prices and simple explanations." },
     preguntas: {
       h: "Questions about the spa",
