@@ -1,6 +1,6 @@
 # 180° Med Spa · Blueprint del sitio web
 
-Versión 5 · 30 de diciembre de 2026 · **Diseño aprobado el 30 de diciembre de 2026. Construido en `site/`. Sin publicar.**
+Versión 5 · 30 de diciembre de 2026 · **Diseño claro con vidrio aprobado el 30 de diciembre de 2026. Construido en `site/`. Sin publicar.**
 
 **Cambios de esta versión**
 
@@ -645,19 +645,19 @@ These are starting prices in US dollars. The final price depends on the service 
 | Fondo de página | Hueso `#FBFAF7` |
 | Fondos suaves | Crema `#F6F2EA` y arena `#EDE7DC` |
 | Texto | `#1A1A1A` y suave `#6F6A63` |
-| Menú, cierre y pie | Negro `#0D0D0D` |
+| Menú, cierre y pie | Arena `#EDE7DC`; el menú y las tarjetas sobre fotos, en vidrio blanco translúcido |
 | Acentos | Oro `#C9A24E` y champagne `#F3E1B4` |
 | Botón Reservar | Degradado `#F3E1B4 → #E0C179 → #C9A24E → #A07C2C`, texto `#241B08` |
 
-- **Proporción:** 70% claro, 20% negro, 10% dorado.
+- **Proporción:** 90% claro, 10% dorado. Sin bloques negros.
 - **Letras:** Playfair Display en títulos y Poppins en textos, servidas desde el propio sitio.
 - **Tamaños:** título principal de 40 a 50 px en computadora y de 32 a 36 px en celular. Texto de 16 px.
 - **Forma:** botones redondeados, tarjetas con esquinas de 16 a 20 px y sombra suave.
 - **Espacio:** contenido de hasta 1080 px y 88 px entre secciones en computadora.
 - **Movimiento:** suave, de 0.25 s. Se apaga si la persona lo prefiere así en su equipo.
-- **Contraste:** el dorado nunca va en texto pequeño sobre fondo claro. El logo dorado va sobre negro.
+- **Contraste:** el dorado nunca va en texto pequeño sobre fondo claro. El logo dorado se oscurece un poco para leerse sobre arena.
 - **Testimonios:** tarjetas crema con comillas doradas. Sin carrusel automático.
-- **Reviews:** bloque negro con la calificación grande en dorado.
+- **Reviews:** foto del spa con overlay claro y una tarjeta de vidrio con la calificación grande en bronce.
 - **Preguntas:** líneas finas y texto amplio. Una respuesta se abre con un toque.
 
 **Fotos**
@@ -874,4 +874,4 @@ Si algo falla, se vuelve a la versión anterior desde Vercel.
 - [ ] Acceso al dominio nuevo y al anterior, `180beautymedspa.com`
 - [ ] Aprobación del plan de Vercel
 
-**Estado:** construido en `site/`, 12 páginas por idioma. Cambios pedidos tras la primera vista previa: hero claro con la foto de Alejandra y una clienta, rueda de tratamientos centrada que gira a 4.5° por segundo, barra de navegación fija y animaciones al bajar como en Dermato. Falta: confirmar los datos marcados con ⚠, conectar la medición sin cookies y publicar.
+**Estado:** construido en `site/`, 12 páginas por idioma. Cambios pedidos tras la primera vista previa: hero claro con la foto de Alejandra y una clienta, rueda de tratamientos centrada que gira a 4.5° por segundo, barra de navegación fija y animaciones al bajar como en Dermato. Después: página Nosotros en lugar de Equipo, y diseño claro con overlays y vidrio (desenfoque de 5 y 16 px). Falta: confirmar los datos marcados con ⚠, conectar la medición sin cookies y publicar.
