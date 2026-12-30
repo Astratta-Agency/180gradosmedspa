@@ -1,4 +1,6 @@
+import Image from "next/image";
 import Link from "next/link";
+import { colaboradora } from "@/content/colaboradora";
 import { negocio } from "@/content/negocio";
 import { nosotros } from "@/content/nosotros";
 import { publicados, ruta } from "@/content/paginas";
@@ -49,9 +51,14 @@ export function Nosotros({ idioma }: { idioma: Idioma }) {
             <h3 className="!text-[clamp(1.9rem,3.6vw,2.9rem)]">Alejandra Torrealba</h3><p className="mt-1 text-bronce">{t.equipo.cargo}</p>
             <p className="mt-5 max-w-[48ch] text-lg">{t.equipo.alejandra}</p>
             <ul className="mt-6">{n.equipo.datos.slice(1).map((d) => <li key={d} className="flex items-center gap-4 border-t border-borde py-3"><svg width="20" height="17" viewBox="0 0 26 22" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinejoin="round" className="flex-none text-bronce"><path d="M6 1h14l5 6-12 14L1 7zM1 7h24" /></svg>{d}</li>)}</ul>
-            <div className="mt-8 rounded-[4px_32px_32px_32px] bg-white p-8"><h3>Kenamii Larez</h3><p className="text-bronce">{t.equipo.cargo}</p><p className="mt-3 max-w-[48ch]">{t.equipo.kenamii}</p></div>
           </div>
         </div>
+        {colaboradora && (
+          <div data-a="sube" className="mt-10 grid items-center gap-6 rounded-[32px] bg-white p-4 sm:grid-cols-[260px_1fr] sm:gap-10 lg:mt-14">
+            <div className="relative h-80 overflow-hidden rounded-[20px]"><Image src={colaboradora.foto} alt={colaboradora.textos[idioma].alt} fill sizes="(min-width: 640px) 260px, 88vw" className="object-cover object-[55%_0%]" /></div>
+            <div className="px-3 pb-4 sm:p-0"><h3>{colaboradora.nombre}</h3><p className="text-bronce">{colaboradora.textos[idioma].cargo}</p><p className="mt-3 max-w-[52ch]">{colaboradora.textos[idioma].bio}</p></div>
+          </div>
+        )}
       </div></section>
 
       <section className="caja seccion !pb-0">

@@ -17,7 +17,7 @@ type Texto = {
   horario: [string, string][];
   trat: { queEs: string; paraQuien: string; precio: string; idiomas: string; idiomasV: string; opciones: string; cita: string; cuidados: string; quien: string; preguntas: string; relacionados: string; cierre: string; nota: string };
   servicios: { h: string; p: string; menu: string; duda: [string, string] };
-  equipo: { cargo: string; alejandra: string; kenamii: string };
+  equipo: { cargo: string; alejandra: string };
   contacto: { h: string; p: string; redes: string };
   privacidad: { h: string; bloques: [string, string][] };
   error: { h: string; volver: string };
@@ -60,7 +60,7 @@ export const textos: Record<Idioma, Texto> = {
     horario: [["Miércoles a viernes", "10 a. m. a 7 p. m."], ["Sábado", "10 a. m. a 6 p. m."], ["Domingo", "11 a. m. a 4 p. m."], ["Lunes y martes", "Cerrado"]],
     trat: { queEs: "Qué es", paraQuien: "Para quién es", precio: "Precio", idiomas: "Idiomas", idiomasV: "Español e inglés", opciones: "Opciones", cita: "Cómo es tu cita", cuidados: "Antes y después", quien: "Quién te atiende", preguntas: "Preguntas frecuentes", relacionados: "También te puede interesar", cierre: "Cuando quieras, aquí te esperamos.", nota: "Esta información es general y no reemplaza una consulta médica. Los resultados pueden variar." },
     servicios: { h: "Todo lo que hacemos, explicado fácil", p: "Elige por dónde empezar. Si quieres ver cada opción y precio, pasa a nuestro menú de reservas.", menu: "Ver el menú completo", duda: ["¿No sabes cuál elegir?", "Cuéntanos qué te gustaría lograr y te orientamos."] },
-    equipo: { cargo: "Esteticista licenciada", alejandra: "Alejandra cree que cuidarse empieza por sentirse escuchada. Le gusta explicar cada paso y resolver tus dudas sin prisa.", kenamii: "Kenamii recibe a cada persona con calma y atención a los detalles. Su meta es que te sientas a gusto desde el primer minuto." },
+    equipo: { cargo: "Dueña y esteticista principal", alejandra: "Alejandra cree que cuidarse empieza por sentirse escuchada. Le gusta explicar cada paso y resolver tus dudas sin prisa." },
     contacto: { h: "¿Hablamos?", p: "Escríbenos, llámanos o ven a visitarnos.", redes: "Síguenos" },
     privacidad: { h: "Tu privacidad", bloques: [["Qué medimos", "Contamos visitas y toques en botones sin usar cookies. No guardamos tu nombre, tu teléfono ni lo que escribes."], ["Qué no te pedimos", "No te pedimos datos de salud aquí. Este sitio no tiene formularios."], ["Cuando reservas o nos escribes", "Si reservas o nos escribes, aplican también las políticas de GlossGenius y WhatsApp."]] },
     error: { h: "Esta página se tomó un descanso", volver: "Volver al inicio" },
@@ -101,7 +101,7 @@ export const textos: Record<Idioma, Texto> = {
     horario: [["Wednesday to Friday", "10 a.m. to 7 p.m."], ["Saturday", "10 a.m. to 6 p.m."], ["Sunday", "11 a.m. to 4 p.m."], ["Monday and Tuesday", "Closed"]],
     trat: { queEs: "What it is", paraQuien: "Who it's for", precio: "Price", idiomas: "Languages", idiomasV: "English and Spanish", opciones: "Options", cita: "What your visit is like", cuidados: "Before and after", quien: "Who you'll see", preguntas: "Common questions", relacionados: "You might also like", cierre: "We're here whenever you're ready.", nota: "This information is general and doesn't replace a medical consultation. Results may vary." },
     servicios: { h: "Everything we do, made simple", p: "Pick a place to start. For every option and price, head to our booking menu.", menu: "See the full menu", duda: ["Not sure which to choose?", "Tell us what you'd like to achieve and we'll point you in the right direction."] },
-    equipo: { cargo: "Licensed Esthetician", alejandra: "Alejandra believes self-care starts with feeling heard, and enjoys explaining each step without rushing.", kenamii: "Kenamii welcomes everyone with calm and an eye for detail. The goal: that you feel at ease from the first minute." },
+    equipo: { cargo: "Owner and Lead Esthetician", alejandra: "Alejandra believes self-care starts with feeling heard, and enjoys explaining each step without rushing." },
     contacto: { h: "Let's talk", p: "Message us, call us or come see us.", redes: "Follow us" },
     privacidad: { h: "Your privacy", bloques: [["What we measure", "We count visits and button taps without cookies. We don't store your name, your phone number or anything you type."], ["What we don't ask for", "We don't ask for health information here. This site has no forms."], ["When you book or message us", "If you book or message us, the GlossGenius and WhatsApp policies also apply."]] },
     error: { h: "This page is taking a break", volver: "Back to home" },

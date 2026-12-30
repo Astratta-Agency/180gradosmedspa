@@ -1,3 +1,4 @@
+import { colaboradora } from "@/content/colaboradora";
 import { negocio } from "@/content/negocio";
 import type { Idioma, Tratamiento } from "@/content/tratamientos";
 import { textos } from "@/content/textos";
@@ -23,12 +24,15 @@ export const datosNegocio = {
 const u = (r: string) => `${negocio.url}${r === "/" ? "" : r}`;
 const migas = (pasos: string[][]) => ({ "@type": "BreadcrumbList", itemListElement: pasos.map(([name, r], i) => ({ "@type": "ListItem", position: i + 1, name, item: u(r) })) });
 
+const persona = (name: string, jobTitle: string) => ({ "@type": "Person", name, jobTitle, worksFor: { "@id": idNegocio } });
+
 export const datosNosotros = (p: Pagina, idioma: Idioma) => {
   const t = textos[idioma];
   const url = u(p.ruta[idioma]);
   return [
     { "@type": "AboutPage", "@id": url, url, name: p.seo[idioma].titulo, description: p.seo[idioma].descripcion, inLanguage: idioma, about: { "@id": idNegocio } },
-    ...["Alejandra Torrealba", "Kenamii Larez"].map((name) => ({ "@type": "Person", name, jobTitle: t.equipo.cargo, worksFor: { "@id": idNegocio } })),
+    persona("Alejandra Torrealba", t.equipo.cargo),
+    ...(colaboradora ? [persona(colaboradora.nombre, colaboradora.textos[idioma].cargo)] : []),
     migas([[t.nav.inicio, ruta("inicio", idioma)], [t.nav.nosotros, p.ruta[idioma]]]),
   ];
 };

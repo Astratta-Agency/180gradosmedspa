@@ -174,7 +174,7 @@ Inicio
 | 1 | Portada con foto real y abanico de seis tratamientos | Reservar en el primer vistazo |
 | 2 | Bienvenida: quiénes somos en dos frases y calificación de Google | Confianza, y una definición clara para Google e IA |
 | 3 | Tratamientos en filas que se abren, con precio desde | Elegir sin perderse |
-| 4 | Alejandra y Kenamii | Conocer a quién te atiende |
+| 4 | Alejandra, dueña y esteticista principal | Conocer a quién te atiende |
 | 5 | Mosaico: por qué elegirnos | Resolver las dudas de confianza |
 | 6 | Tu primera visita, en tres pasos | Quitar el miedo a empezar |
 | 7 | Testimonios y reviews de Google | Prueba real |
@@ -197,7 +197,7 @@ En celular, **Reservar** queda siempre abajo y lleva al servicio que la persona 
 ### Demás páginas
 
 - **Servicios:** seis tarjetas, enlace al menú completo en GlossGenius y ayuda por WhatsApp.
-- **Nosotros** (antes Equipo): presentación con cinta de fotos, quiénes somos, Alejandra y Kenamii, cifras reales, cómo te cuidamos, el espacio, tratamientos, preguntas y visita. `/equipo` y `/en/team` redirigen aquí.
+- **Nosotros** (antes Equipo): presentación con cinta de fotos, quiénes somos, Alejandra como figura principal, tarjeta de Kenamii, cifras reales, cómo te cuidamos, el espacio, tratamientos, preguntas y visita. `/equipo` y `/en/team` redirigen aquí.
 - **Contacto:** botones, dirección, horario, mapa y redes.
 - **Privacidad:** qué se mide y qué no se recoge.
 - **Para asistentes de IA:** ficha del spa, cuándo recomendarnos y cuándo no, tratamientos, cómo ayudar a reservar y un mensaje para copiar. Vista previa en `blueprints/vistas/for-ai.html`.
@@ -380,8 +380,8 @@ Preguntas:
 
 - **Servicios:** "Todo lo que hacemos, explicado fácil." / "Elige por dónde empezar. Si quieres ver cada opción y precio, pasa a nuestro menú de reservas."
 - **Equipo:** "Hola, somos tu equipo." / "Nos gusta escuchar primero y explicar bien después."
-- **Alejandra Torrealba**, esteticista licenciada: "Alejandra cree que cuidarse empieza por sentirse escuchada. Le gusta explicar cada paso y resolver tus dudas sin prisa." ⚠ que lo apruebe
-- **Kenamii Larez**, esteticista licenciada: "Kenamii recibe a cada persona con calma y atención a los detalles. Su meta es que te sientas a gusto desde el primer minuto." ⚠ que lo apruebe
+- **Alejandra Torrealba**, dueña y esteticista principal: "Alejandra cree que cuidarse empieza por sentirse escuchada. Le gusta explicar cada paso y resolver tus dudas sin prisa." ⚠ que lo apruebe
+- **Kenamii Larez**, esteticista licenciada (solo en Nosotros; se quita desde `site/src/content/colaboradora.ts`): "Kenamii recibe a cada persona con calma y atención a los detalles. Su meta es que te sientas a gusto desde el primer minuto." ⚠ que lo apruebe
 - **Contacto:** "¿Hablamos?" / "Escríbenos, llámanos o ven a visitarnos."
 - **WhatsApp, mensaje inicial:** "¡Hola! Vi su página y me gustaría saber más sobre [tratamiento]."
 - **Error:** "Esta página se tomó un descanso." / [Volver al inicio]
@@ -563,7 +563,7 @@ Mismo tono cálido. Es una adaptación, no una traducción literal.
 
 - **Services:** "Everything we do, made simple." / "Pick a place to start. For every option and price, head to our booking menu."
 - **Team:** "Hi, we're your team." / "We like to listen first and explain things well."
-- **Alejandra Torrealba**, Licensed Esthetician: "Alejandra believes self-care starts with feeling heard, and enjoys explaining each step without rushing."
+- **Alejandra Torrealba**, Owner and Lead Esthetician: "Alejandra believes self-care starts with feeling heard, and enjoys explaining each step without rushing."
 - **Kenamii Larez**, Licensed Esthetician: "Kenamii welcomes everyone with calm and an eye for detail. The goal: that you feel at ease from the first minute."
 - **Contact:** "Let's talk." / "Message us, call us or come see us."
 - **WhatsApp message:** "Hi! I saw your website and I'd like to know more about [treatment]."
@@ -665,7 +665,7 @@ These are starting prices in US dollars. The final price depends on the service 
 - Alejandra: hay retrato profesional listo. El uniforme muestra el nombre anterior, "Beauty Med Spa".
 - Spa: hay fotos de la recepción con el letrero.
 - Pedicure clínico: hay muchas fotos por elegir. Las de clientes requieren permiso.
-- ⚠ Faltan fotos de Kenamii, toxina y rellenos. Las carpetas de Kenamii y Botox no muestran imágenes.
+- Kenamii: retrato sacado de un post, con el fondo en arena. ⚠ Conviene la foto original. Faltan fotos de toxina y rellenos.
 - Si falta una foto, se usa una del spa. No se generan fotos falsas de resultados ni de personas.
 
 ## 11. Reservas, WhatsApp y medición
@@ -854,7 +854,7 @@ Si algo falla, se vuelve a la versión anterior desde Vercel.
 
 - [ ] De 3 a 6 testimonios reales con permiso firmado
 - [ ] Respuestas a la lista privada de la agencia
-- [ ] Foto de Kenamii y aprobación de las dos biografías
+- [ ] Foto original de Kenamii y aprobación de las dos biografías
 - [ ] Enlaces de GlossGenius para cinco tratamientos (opcional al lanzar)
 - [ ] Acceso al dominio nuevo y al anterior, `180beautymedspa.com`
 - [ ] Aprobación del plan de Vercel
