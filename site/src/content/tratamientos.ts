@@ -355,11 +355,12 @@ export const tratamientos: Tratamiento[] = [
       ],
       "queEs": "inyecciones que aportan volumen o definición en zonas como labios, mentón o pómulos.",
       "paraQuien": "para ti si buscas un cambio sutil o más definición, con expectativas claras.",
+      "opciones": "mentón $350 · pómulos $350 · mandíbula $350 · labios $550.",
       "cita": "empezamos con una evaluación médica. Hablamos de opciones, riesgos y precio, y tú decides con calma.",
       "cuidados": "puede haber inflamación o moretones. Te explicamos los cuidados y las señales por las que debes llamar de inmediato.",
       "seo": {
         "titulo": "Rellenos faciales en Dallas, TX | 180° Med Spa",
-        "descripcion": "Rellenos para labios, mentón o pómulos en Dallas, desde $350. Primero va una evaluación médica y tú decides con calma. Reserva en línea."
+        "descripcion": "Rellenos en Dallas: mentón o pómulos desde $350 y labios por $550. Primero va una evaluación médica y tú decides con calma. Reserva en línea."
       }
     },
     "en": {
@@ -386,11 +387,12 @@ export const tratamientos: Tratamiento[] = [
       ],
       "queEs": "injections that add volume or definition to areas such as lips, chin or cheeks.",
       "paraQuien": "you, if you want a subtle change or more definition, with clear expectations.",
+      "opciones": "chin $350 · cheeks $350 · jawline $350 · lips $550.",
       "cita": "we begin with a medical evaluation. We go over options, risks and price, and you take your time deciding.",
       "cuidados": "swelling or bruising can happen. We'll explain aftercare and the signs that mean you should call right away.",
       "seo": {
         "titulo": "Dermal Fillers in Dallas, TX | 180° Med Spa",
-        "descripcion": "Fillers for lips, chin or cheeks in Dallas, from $350. A medical evaluation comes first, and you take your time deciding. Book online."
+        "descripcion": "Dermal fillers in Dallas: chin or cheeks from $350, lips $550. A medical evaluation comes first, and you take your time deciding. Book online."
       }
     }
   },

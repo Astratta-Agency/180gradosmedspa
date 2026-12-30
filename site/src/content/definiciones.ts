@@ -7,8 +7,8 @@ export const definiciones: Record<string, Record<Idioma, { p: string; r: string 
     en: { p: "What is a clinical pedicure?", r: "A clinical pedicure is unhurried care for your nails, skin and heels, focused on your feet more than on polish. It suits people with calluses, dry heels or thick nails. At 180° Med Spa in North Dallas, consultations start at $50 and the service at $90." },
   },
   faciales: {
-    es: { p: "¿Qué es un facial?", r: "Un facial es un cuidado que limpia, hidrata y consiente tu rostro según lo que necesite tu piel ese día. En 180° Med Spa, en el norte de Dallas, hay tres opciones: básico por $100, limpieza profunda de poros por $145 y premium por $180. También es para quien viene por primera vez." },
-    en: { p: "What is a facial?", r: "A facial is care that cleanses, hydrates and pampers your face based on what your skin needs that day. 180° Med Spa in North Dallas offers three: basic for $100, deep pore cleansing for $145 and premium for $180. First-timers are welcome." },
+    es: { p: "¿Qué es un facial?", r: "Un facial es un cuidado que limpia, hidrata y consiente tu rostro según lo que necesite tu piel ese día. En 180° Med Spa, en el norte de Dallas, puedes elegir, entre otros, el básico por $100, la limpieza profunda de poros por $145 o el premium por $180. También es para quien viene por primera vez." },
+    en: { p: "What is a facial?", r: "A facial is care that cleanses, hydrates and pampers your face based on what your skin needs that day. 180° Med Spa in North Dallas offers several, including basic for $100, deep pore cleansing for $145 and premium for $180. First-timers are welcome." },
   },
   "depilacion-laser": {
     es: { p: "¿Qué es la depilación láser?", r: "La depilación láser es una serie de sesiones que reducen poco a poco el crecimiento del vello. Es una opción para quien quiere afeitarse menos. En 180° Med Spa, en el norte de Dallas, primero revisamos tu piel y tu vello para ver si te conviene. Cuesta desde $20 por zona." },
@@ -19,8 +19,8 @@ export const definiciones: Record<string, Record<Idioma, { p: string; r: string 
     en: { p: "What are wrinkle relaxers?", r: "Wrinkle relaxers are botulinum toxin injections that temporarily relax certain muscles and soften expression lines on the forehead, between the brows or around the eyes. They require an evaluation first. At 180° Med Spa in North Dallas, prices start at $10 per unit." },
   },
   "rellenos-faciales": {
-    es: { p: "¿Qué son los rellenos faciales?", r: "Los rellenos faciales son inyecciones que aportan volumen o definición en zonas como los labios, el mentón o los pómulos. Requieren una evaluación previa para hablar de opciones y expectativas. En 180° Med Spa, en el norte de Dallas, el precio va desde $350." },
-    en: { p: "What are dermal fillers?", r: "Dermal fillers are injections that add volume or definition to areas such as the lips, chin or cheeks. They require an evaluation first, to talk through options and expectations. At 180° Med Spa in North Dallas, prices start at $350." },
+    es: { p: "¿Qué son los rellenos faciales?", r: "Los rellenos faciales son inyecciones que aportan volumen o definición en zonas como los labios, el mentón o los pómulos. Requieren una evaluación previa para hablar de opciones y expectativas. En 180° Med Spa, en el norte de Dallas, el precio va desde $350 en mentón o pómulos y es de $550 en labios." },
+    en: { p: "What are dermal fillers?", r: "Dermal fillers are injections that add volume or definition to areas such as the lips, chin or cheeks. They require an evaluation first, to talk through options and expectations. At 180° Med Spa in North Dallas, prices start at $350 for chin or cheeks and are $550 for lips." },
   },
   "control-de-peso": {
     es: { p: "¿Qué es el control de peso?", r: "El control de peso es un programa con evaluación y seguimiento. Puede incluir medicamento solo si un profesional autorizado lo receta, y la evaluación define si es adecuado para ti. En 180° Med Spa, en el norte de Dallas, la consulta cuesta $50 y el programa va desde $125 por semana." },
