@@ -431,6 +431,10 @@ export const tratamientos: Tratamiento[] = [
       "frase": "Un paso a la vez, y con compañía.",
       "preguntas": [
         {
+          "p": "¿La evaluación médica está incluida?",
+          "r": "No. Cuesta $35 y se cobra aparte de la consulta y del programa."
+        },
+        {
           "p": "¿Todas las personas pueden hacerlo?",
           "r": "No. Por eso primero revisamos tu salud."
         },
@@ -449,7 +453,8 @@ export const tratamientos: Tratamiento[] = [
       ],
       "queEs": "un programa con evaluación y seguimiento. Puede incluir medicamento solo si un profesional autorizado lo receta.",
       "paraQuien": "para ti si quieres trabajar en tu bienestar con apoyo y sin juicios. La evaluación define si es adecuado.",
-      "cita": "hablamos de tu historia, tus medicinas y tus metas. Si puedes seguir, recibes un plan y fechas de control.",
+      "opciones": "consulta $50 · evaluación médica $35, se cobra aparte · programa desde $125 por semana.",
+      "cita": "hablamos de tu historia, tus medicinas y tus metas, y haces la evaluación médica, que cuesta $35. Si puedes seguir, recibes un plan y fechas de control.",
       "cuidados": "trae la lista de tus medicinas. Te explicamos beneficios, riesgos y efectos posibles.",
       "seo": {
         "titulo": "Control de peso en Dallas, TX | 180° Med Spa",
@@ -461,6 +466,10 @@ export const tratamientos: Tratamiento[] = [
       "precio": "consultation $50, from $125 per week",
       "frase": "One step at a time, with company.",
       "preguntas": [
+        {
+          "p": "Is the medical evaluation included?",
+          "r": "No. It costs $35 and is charged separately from the consultation and the program."
+        },
         {
           "p": "Can anyone do it?",
           "r": "No. That's why we look at your health first."
@@ -480,7 +489,8 @@ export const tratamientos: Tratamiento[] = [
       ],
       "queEs": "a program with evaluation and follow-up. It may include medication only if a licensed professional prescribes it.",
       "paraQuien": "you, if you want support with your wellness, free of judgment. The evaluation decides if it's a fit.",
-      "cita": "we talk about your history, medications and goals. If you can go ahead, you get a plan and check-in dates.",
+      "opciones": "consultation $50 · medical evaluation $35, charged separately · program from $125 per week.",
+      "cita": "we talk about your history, medications and goals, and you have the medical evaluation, for $35. If you can go ahead, you get a plan and check-in dates.",
       "cuidados": "bring a list of your medications. We'll explain benefits, risks and possible side effects.",
       "seo": {
         "titulo": "Weight Management in Dallas, TX | 180° Med Spa",

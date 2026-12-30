@@ -23,7 +23,7 @@ export const definiciones: Record<string, Record<Idioma, { p: string; r: string 
     en: { p: "What are dermal fillers?", r: "Dermal fillers are injections that add volume or definition to areas such as the lips, chin or cheeks. They require an evaluation first, to talk through options and expectations. At 180° Med Spa in North Dallas, prices start at $350 for chin or cheeks and are $550 for lips. The evaluation is $35, charged separately." },
   },
   "control-de-peso": {
-    es: { p: "¿Qué es el control de peso?", r: "El control de peso es un programa con evaluación y seguimiento. Puede incluir medicamento solo si un profesional autorizado lo receta, y la evaluación define si es adecuado para ti. En 180° Med Spa, en el norte de Dallas, la consulta cuesta $50 y el programa va desde $125 por semana." },
-    en: { p: "What is the weight management program?", r: "Weight management is a program with evaluation and follow-up. It may include medication only if a licensed professional prescribes it, and the evaluation decides whether it's right for you. At 180° Med Spa in North Dallas, the consultation is $50 and the program starts at $125 per week." },
+    es: { p: "¿Qué es el control de peso?", r: "El control de peso es un programa con evaluación y seguimiento. Puede incluir medicamento solo si un profesional autorizado lo receta, y la evaluación define si es adecuado para ti. En 180° Med Spa, en el norte de Dallas, la consulta cuesta $50, la evaluación médica $35 aparte y el programa va desde $125 por semana." },
+    en: { p: "What is the weight management program?", r: "Weight management is a program with evaluation and follow-up. It may include medication only if a licensed professional prescribes it, and the evaluation decides whether it's right for you. At 180° Med Spa in North Dallas, the consultation is $50, the medical evaluation is $35 extra and the program starts at $125 per week." },
   },
 };
